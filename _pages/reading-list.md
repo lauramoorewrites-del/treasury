@@ -3,7 +3,7 @@ layout: default
 id: 9
 title: "Reading list"
 created: "26 June 2026"
-updated: "23 November 2026"
+updated: "30 November 2026"
 topics: [reading lists, reading]
 related:
   - title: "My favorite essays"
@@ -33,3 +33,4 @@ Running list of texts to read, with source and date recorded.
 - William James, [*The Principles of Psychology*](https://bookshop.org/a/113685/9780674705593), ed. Frederick H. Burkhardt, Fredson Bowers, and Ignas K. Skrupskelis, The Works of William James (Harvard University Press, 1981). The authoritative critical edition, in three volumes (first published 1890). Recorded 31 October 2026.
 - John Carey, [*What Good Are the Arts?*](https://bookshop.org/a/113685/9780571226023) (Faber and Faber, 2005). A literary critic asks whether the arts make people better, finds no evidence that they do, and rejects the idea that there is an absolute standard of artistic value. The book’s second half then makes a case for literature’s special place, which tests whether a critic can hold to that skepticism about his own art. Relevant to ideas I’ve developed around [“Artists’ belief in their own primacy”](/treasury/artists-belief-in-their-own-primacy/), as a direct challenge to the idea that non-readers live lesser lives. Recorded 23 November 2026.
 - John Dewey, [*Art as Experience*](https://bookshop.org/a/113685/9780399531972) (1934; TarcherPerigee, 2005). Dewey argues that aesthetic experience is continuous with ordinary life rather than confined to museums and books, and he finds it in the tense grace of a ballplayer, a mechanic absorbed in his work, a person tending a fire. That offers a theory of how the purposes art serves for some people might be served by other things for others, which is an idle belief I’ve come to, and relates to [“Artists’ belief in their own primacy”](/treasury/artists-belief-in-their-own-primacy/). Recorded 23 November 2026.
+- Gal Beckerman, [“What If Our Ancestors Didn’t Feel Anything Like We Do?”](https://www.theatlantic.com/magazine/2026/01/human-ancestors-emotion-history/684959/) *The Atlantic* (January 2026; in print as “You Had to Be There”). A profile of the historian of emotions Rob Boddice and his argument that people in the past did not feel as we do. Recorded 30 November 2026.
