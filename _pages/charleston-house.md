@@ -14,6 +14,8 @@ related:
     url: "/creators-who-began-late/"
   - title: "What individual literary style consists of"
     url: "/what-individual-literary-style-consists-of/"
+  - title: "Writers who didn’t like to write"
+    url: "/writers-who-didnt-like-to-write/"
 ---
 
 I like Quentin Bell’s turns of phrase in the book *Charleston: A Bloomsbury House & Garden*. Like:
