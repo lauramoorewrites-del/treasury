@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "Writers who didn’t like to write"
+    url: "/writers-who-didnt-like-to-write/"
+    date: "1 Dec"
   - title: "On the nature of understanding"
     url: "/on-the-nature-of-understanding/"
     date: "1 Dec"

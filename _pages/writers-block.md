@@ -16,6 +16,8 @@ related:
     url: "/how-creative-expression-relieves-pressure/"
   - title: "On projects as grown-up play"
     url: "/on-projects-as-grown-up-play/"
+  - title: "Writers who didn’t like to write"
+    url: "/writers-who-didnt-like-to-write/"
 ---
 
 ### Halldór Laxness

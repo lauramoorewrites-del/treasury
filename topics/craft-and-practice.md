@@ -5,6 +5,9 @@ topic: "craft and practice"
 permalink: /topics/craft-and-practice/
 description: "The deliberate side of making: routines, techniques, tools, and the work of shaping."
 notes:
+  - title: "Writers who didn’t like to write"
+    url: "/writers-who-didnt-like-to-write/"
+    date: "1 Dec"
   - title: "My theory of art and craft"
     url: "/my-theory-of-art-and-craft/"
     date: "14 Nov"

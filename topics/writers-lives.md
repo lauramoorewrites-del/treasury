@@ -5,6 +5,9 @@ topic: "writers’ lives"
 permalink: /topics/writers-lives/
 description: "Biography, livelihoods, friendships, and the material conditions of writing."
 notes:
+  - title: "Writers who didn’t like to write"
+    url: "/writers-who-didnt-like-to-write/"
+    date: "1 Dec"
   - title: "Charleston house"
     url: "/charleston-house/"
     date: "20 Nov"
