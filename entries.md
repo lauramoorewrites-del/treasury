@@ -5,6 +5,9 @@ topic: "all entries"
 permalink: /entries/
 description: "Every entry, most recently updated first."
 notes:
+  - title: "Jacques Rancière’s critiques of labor history and their broader applicability"
+    url: "/jacques-rancieres-critiques-of-labor-history-and-their-broader-applicability/"
+    date: "1 Dec"
   - title: "Reading list"
     url: "/reading-list/"
     date: "30 Nov"
