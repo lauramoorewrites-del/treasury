@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "On the nature of understanding"
+    url: "/on-the-nature-of-understanding/"
+    date: "1 Dec"
   - title: "On the difference between explication and emancipation (à la Rancière)"
     url: "/on-the-difference-between-explication-and-emancipation-a-la-ranciere/"
     date: "1 Dec"

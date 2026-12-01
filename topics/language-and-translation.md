@@ -5,6 +5,9 @@ topic: "language and translation"
 permalink: /topics/language-and-translation/
 description: "Moving thought into words, and words between languages."
 notes:
+  - title: "On the nature of understanding"
+    url: "/on-the-nature-of-understanding/"
+    date: "1 Dec"
   - title: "Collected reflections on translating thought into words"
     url: "/translating-thought-into-words/"
     date: "31 Oct"
