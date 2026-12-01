@@ -7,7 +7,7 @@ description: "Seeing, hearing, and the senses as filters on the world."
 notes:
   - title: "List of people with sensitivity to sound"
     url: "/people-with-sensitivity-to-sound/"
-    date: "26 Nov"
+    date: "1 Dec"
   - title: "On solitude"
     url: "/on-solitude/"
     date: "26 Oct"
