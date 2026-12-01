@@ -3,7 +3,7 @@ layout: default
 id: 33
 title: "Collected reflections on translating thought into words"
 created: "28 June 2026"
-updated: "31 October 2026"
+updated: "1 December 2026"
 topics: [language and translation, consciousness]
 related:
   - title: "On the failure of language to describe certain art forms"
@@ -39,3 +39,7 @@ related:
 > There is a moment that arises where I have a sense of knowing something — a solution, an answer — before I can put what I know into words. I feel the knowingness but I can't see what it's made of. And the ability to see inside it, to articulate it, doesn't always follow. Sometimes it eludes me permanently, like the dream you sense only in fragmentary relief upon waking, and that evaporates when you reach for it. I think this feeling is the mental experience of a thought beginning to lift from the subconscious depths to the mind's main stage, but doesn't complete its emergence.
 
 — Laura Cecile Moore, [*Strange Clarity* note](https://substack.com/@strangeclarity/note/c-274467347?r=emcf2&utm_source=notes-share-action&utm_medium=web) (Substack, 2026).
+
+> The first prerequisite for fine literature is that the writer must see the language not as a transparent medium for self-expression or the representation of reality, but as a medium that one must struggle with to make it do one’s bidding.
+
+— Minae Mizumura, [*The Fall of Language in the Age of English*](https://bookshop.org/a/113685/9780231163033), trans. Mari Yoshihara and Juliet Winters Carpenter (Columbia University Press, 2015); quoted by Robert Minto in a [Substack Note](https://substack.com/@robertminto/note/c-401642708) (1 December 2026).
