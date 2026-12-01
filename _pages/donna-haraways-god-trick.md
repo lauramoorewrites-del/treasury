@@ -16,6 +16,8 @@ related:
     url: "/on-the-limits-of-truth-telling/"
   - title: "On recognition"
     url: "/on-recognition/"
+  - title: "Jacques Rancière’s critiques of labor history and their broader applicability"
+    url: "/jacques-rancieres-critiques-of-labor-history-and-their-broader-applicability/"
 ---
 
 I spoke about Haraway’s "god trick" [in this essay](https://www.strangeclarity.com/p/the-god-trick-and-how-we-read-authority), but the underlying work of philosophy deserves in-depth treatment; maybe I'll attempt that sometime.
