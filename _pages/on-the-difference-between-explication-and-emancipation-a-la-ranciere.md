@@ -14,6 +14,8 @@ related:
     url: "/how-nonconforming-adults-behaviors-are-infantilized/"
   - title: "Donna Haraway’s god trick"
     url: "/donna-haraways-god-trick/"
+  - title: "On the nature of understanding"
+    url: "/on-the-nature-of-understanding/"
 ---
 
 I encountered these readings within 24 hours of each other, quite by chance, and noticed they bear a pleasing relation.
