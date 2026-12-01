@@ -16,6 +16,8 @@ related:
     url: "/the-permission-to-criticize/"
   - title: "On the critical form of the takedown"
     url: "/the-literary-takedown/"
+  - title: "On the difference between explication and emancipation (à la Rancière)"
+    url: "/on-the-difference-between-explication-and-emancipation-a-la-ranciere/"
 ---
 
 ### Rancière’s critiques of conventional labor history
