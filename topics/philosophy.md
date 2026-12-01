@@ -5,6 +5,9 @@ topic: "philosophy"
 permalink: /topics/philosophy/
 description: "Entries drawing directly on philosophers and philosophical arguments."
 notes:
+  - title: "Jacques Rancière’s critiques of labor history and their broader applicability"
+    url: "/jacques-rancieres-critiques-of-labor-history-and-their-broader-applicability/"
+    date: "1 Dec"
   - title: "On the value of ignorance"
     url: "/on-the-value-of-ignorance/"
     date: "31 Oct"

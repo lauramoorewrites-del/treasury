@@ -5,6 +5,9 @@ topic: "ways of knowing"
 permalink: /topics/ways-of-knowing/
 description: "Indirect, negative, and situated forms of knowledge."
 notes:
+  - title: "Jacques Rancière’s critiques of labor history and their broader applicability"
+    url: "/jacques-rancieres-critiques-of-labor-history-and-their-broader-applicability/"
+    date: "1 Dec"
   - title: "On the value of ignorance"
     url: "/on-the-value-of-ignorance/"
     date: "31 Oct"

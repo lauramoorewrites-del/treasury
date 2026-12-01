@@ -69,6 +69,8 @@ def today_str():
 
 
 def slugify(t):
+    import unicodedata
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode()
     t = t.lower().replace("’", "").replace("'", "")
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 

@@ -5,6 +5,9 @@ topic: "criticism"
 permalink: /topics/criticism/
 description: "What critics do, how judgment is communicated, and the forms criticism takes."
 notes:
+  - title: "Jacques Rancière’s critiques of labor history and their broader applicability"
+    url: "/jacques-rancieres-critiques-of-labor-history-and-their-broader-applicability/"
+    date: "1 Dec"
   - title: "Critics’ claims of objectivity"
     url: "/critics-claims-of-objectivity/"
     date: "30 Oct"
