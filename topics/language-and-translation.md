@@ -10,7 +10,7 @@ notes:
     date: "1 Dec"
   - title: "Collected reflections on translating thought into words"
     url: "/translating-thought-into-words/"
-    date: "31 Oct"
+    date: "1 Dec"
   - title: "On the failure of language to describe certain art forms"
     url: "/on-the-failure-of-language-to-describe-certain-art-forms/"
     date: "19 Oct"
