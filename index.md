@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "On the difference between explication and emancipation (à la Rancière)"
+    url: "/on-the-difference-between-explication-and-emancipation-a-la-ranciere/"
+    date: "1 Dec"
   - title: "Jacques Rancière’s critiques of labor history and their broader applicability"
     url: "/jacques-rancieres-critiques-of-labor-history-and-their-broader-applicability/"
     date: "1 Dec"
