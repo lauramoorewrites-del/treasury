@@ -3,7 +3,7 @@ layout: default
 id: 23
 title: "My favorite essays"
 created: "27 June 2026"
-updated: "16 October 2026"
+updated: "8 December 2026"
 topics: [the essay, reading lists]
 related:
   - title: "Zadie Smith’s rectangle essays"
@@ -26,3 +26,4 @@ related:
 - [Zadie Smith](/treasury/topics/zadie-smith/), "Fascinated to Presume: In Defense of Fiction," *The New York Review of Books* (2019); collected in [*Dead and Alive*](https://bookshop.org/p/books/dead-and-alive-essays-zadie-smith/22461582?ean=9780593834688) (Penguin Press, 2025).
 - James Miller, ["Is Bad Writing Necessary?"](http://linguafranca.mirror.theinfo.org/9912/writing.html) *Lingua Franca* (1999).
 - Katie Bennett, ["What Is a Mother Allowed to Write?"](https://electricliterature.com/what-is-a-mother-allowed-to-write/) *Electric Literature* (2026).
+- Karolina Watroba, [“The Anxiety of Difficulty,”](https://thepointmag.com/criticism/the-anxiety-of-difficulty/) *The Point*, Issue 27 (2022). Essentially, I’m in awe — it’s a perfect essay, scratching every itch I have for the genre. And on the topic of difficulty in art, how could I hope to provide any better illumination than this?
