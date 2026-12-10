@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Word mirror of Silva Culta entries: Laura edits .docx files, this script carries
+"""Word mirror of Thought Binder entries: Laura edits .docx files, this script carries
 the changes into _pages/*.md and publishes them.
 
 Usage (from anywhere):
@@ -11,7 +11,7 @@ Usage (from anywhere):
   python3 _tools/mirror.py publish           import, run sync.py + --check, commit, push
   python3 _tools/mirror.py roundtrip         self-test: md -> docx -> md for every entry
 
-The .docx folder is ../writing/00 silva culta/ (relative to the treasury repo).
+The .docx folder is ../writing/00 thought binder/ (relative to the treasury repo).
 Needs python-docx. State (hashes at last sync) lives in that folder's .mirror-state.json.
 """
 import copy
@@ -34,7 +34,7 @@ from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DOCS = os.path.normpath(os.path.join(ROOT, "..", "writing", "00 silva culta"))
+DOCS = os.path.normpath(os.path.join(ROOT, "..", "writing", "00 thought binder"))
 STATE = os.path.join(DOCS, ".mirror-state.json")
 TEMPLATE_NAME = "00 New entry (duplicate me).docx"
 LIVE = "https://lauramoorewrites-del.github.io/treasury"
