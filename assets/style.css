@@ -1,7 +1,16 @@
-/* Thought Binder. One typeface (Outfit, a geometric sans close to Rigidica). Colours follow the Strange Clarity
-   palette: chalk-blue ground, chocolate ink, burnt-orange links, marigold ornament. */
+/* Thought Binder. Typeface: TeX Gyre Schola (GUST's digitization of Century Schoolbook, GUST Font License,
+   self-hosted in assets/fonts/schola), chosen Dec 2026 over ET Book. Typography after Butterick's Practical
+   Typography and Tufte CSS; footnotes become margin sidenotes on wide screens (script in _layouts/default.html).
+   Colours follow the Strange Clarity palette: chalk-blue ground, chocolate ink, burnt-orange links, marigold ornament. */
 
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+@font-face{ font-family: "Schola"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/schola/texgyreschola-regular.woff2") format("woff2"); }
+@font-face{ font-family: "Schola"; font-style: italic; font-weight: 400; font-display: swap;
+  src: url("fonts/schola/texgyreschola-italic.woff2") format("woff2"); }
+@font-face{ font-family: "Schola"; font-style: normal; font-weight: 600 700; font-display: swap;
+  src: url("fonts/schola/texgyreschola-bold.woff2") format("woff2"); }
+@font-face{ font-family: "Schola"; font-style: italic; font-weight: 600 700; font-display: swap;
+  src: url("fonts/schola/texgyreschola-bolditalic.woff2") format("woff2"); }
 
 :root{
   color-scheme: light;
@@ -13,21 +22,25 @@
   --ornament:     #E08A3C; /* marigold: drop cap and fleurons only */
   --rule:         #A8C4D8; /* powder blue: dividers, rules */
   --card:         #F4EBDD; /* cream paper: optional cards */
-  --measure-read:  37rem;
-  --measure-index: 33rem;
+  --measure-read:  33rem;
+  --measure-index: 31rem;
+  --sidenote-w:    13.5rem;
+  --sidenote-gap:  2.2rem;
   --mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
 }
 
 *{ box-sizing: border-box; }
-html{ font-size: 103.125%; -webkit-text-size-adjust: 100%; }
+html{ font-size: 106%; -webkit-text-size-adjust: 100%; }
 body{
   margin: 0;
   background: var(--paper);
   color: var(--ink);
-  font-family: "Outfit", "Helvetica Neue", Arial, sans-serif;
-  font-weight: 350;
-  font-variant-numeric: normal;
-  line-height: 1.62;
+  font-family: "Schola", "Century Schoolbook", "New Century Schoolbook", Georgia, serif;
+  font-weight: 400;
+  font-kerning: normal;
+  font-variant-ligatures: common-ligatures;
+  line-height: 1.5;
+  hanging-punctuation: first;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -46,11 +59,11 @@ body{
 .card-index{ max-width: var(--measure-index); }
 
 /* headings */
-h1{ font-weight: 300; font-size: clamp(2rem, 5.5vw, 2.7rem); line-height: 1.06;
-    letter-spacing: -0.01em; margin: 0 0 0.9rem; }
-h2{ font-weight: 300; font-style: italic; font-size: 1.15rem;
+h1{ font-weight: 400; font-size: clamp(1.9rem, 5.5vw, 2.5rem); line-height: 1.1;
+    letter-spacing: 0; margin: 0 0 0.9rem; }
+h2{ font-weight: 400; font-style: italic; font-size: 1.2rem;
     color: var(--muted-ink); margin: 2.6rem 0 1rem; }
-h3{ font-weight: 500; font-size: 1.05rem; margin: 2rem 0 0.6rem; }
+h3{ font-weight: 400; font-style: italic; font-size: 1.1rem; margin: 2rem 0 0.6rem; }
 p{ margin: 0 0 1.15rem; }
 
 /* links */
@@ -63,11 +76,12 @@ a:focus-visible{ outline: 2px solid var(--accent); outline-offset: 3px; border-r
 /* blockquotes */
 blockquote{ margin: 1.7rem 0; padding-left: 1.15rem;
   border-left: 2px solid var(--rule); font-style: normal; color: var(--muted-ink);
-  font-size: 0.93rem; line-height: 1.5; }
+  font-size: 0.93rem; line-height: 1.45; }
 
 hr{ border: 0; border-top: 1px solid var(--rule); margin: 2.4rem 0; }
 img{ max-width: 100%; height: auto; }
 strong, b{ font-weight: 600; }
+abbr, .smallcaps{ font-variant-caps: all-small-caps; letter-spacing: 0.04em; }
 code, pre{ font-family: var(--mono); font-size: 0.9em; }
 pre{ overflow-x: auto; padding: 0.9rem 1rem; border: 1px solid var(--rule); border-radius: 3px; }
 ::selection{ background: color-mix(in srgb, var(--accent) 22%, transparent); }
@@ -98,7 +112,7 @@ pre{ overflow-x: auto; padding: 0.9rem 1rem; border: 1px solid var(--rule); bord
 /* homepage intro + drop cap */
 .intro{ font-size: 1.06rem; }
 .card-index .intro:first-of-type::first-letter{ float: left; font-size: 3.15em; line-height: 0.82;
-  padding: 0.06em 0.09em 0 0; color: var(--ornament); font-weight: 500; }
+  padding: 0.06em 0.09em 0 0; color: var(--ornament); font-weight: 400; }
 
 /* section labels (italic serif, no mono/caps) */
 .section-label{ font-family: inherit; font-style: italic; font-weight: 400; font-size: 1.12rem;
@@ -166,6 +180,32 @@ pre{ overflow-x: auto; padding: 0.9rem 1rem; border: 1px solid var(--rule); bord
 /* footer */
 footer{ max-width: var(--measure-read); width: 100%; margin: 0 auto;
   padding: 2rem 1.5rem 2rem; font-size: 0.85rem; color: var(--muted); }
+
+/* footnotes and sidenotes. Kramdown renders [^n] as sup.footnote refs plus div.footnotes; the layout script
+   copies each note into a span.sidenote beside its reference. Wide screens show the margin notes and hide the
+   list; narrow screens (and no-JS) keep the list at the foot of the entry. */
+sup{ line-height: 0; }
+a.footnote{ border: 0; padding: 0 0.08em; font-size: 0.8em; color: var(--accent); }
+.footnotes{ margin-top: 2.6rem; padding-top: 1rem; border-top: 1px solid var(--rule);
+  font-size: 0.85rem; line-height: 1.4; color: var(--muted-ink); }
+.footnotes ol{ padding-left: 1.2rem; margin: 0; }
+.footnotes li{ margin: 0 0 0.6rem; }
+.footnotes li p{ margin: 0; }
+a.reversefootnote{ border: 0; margin-left: 0.25em; }
+.sidenote{ display: none; }
+@media (min-width: 1100px){
+  body.has-sidenotes .card,
+  body.has-sidenotes .site-header,
+  body.has-sidenotes footer{
+    margin-left: max(1.5rem, calc((100vw - var(--measure-read) - var(--sidenote-w) - var(--sidenote-gap)) / 2));
+    margin-right: auto; }
+  body.has-sidenotes .footnotes{ display: none; }
+  .sidenote{ display: block; float: right; clear: right; position: relative;
+    width: var(--sidenote-w); margin: 0.25rem calc(-1 * (var(--sidenote-w) + var(--sidenote-gap))) 0.9rem 0;
+    font-size: 0.78rem; line-height: 1.35; color: var(--muted-ink); font-style: normal; text-align: left; }
+  .sidenote-number{ color: var(--accent); margin-right: 0.3em; font-size: 0.85em; vertical-align: 0.35em; }
+  blockquote .sidenote{ margin-right: calc(-1 * (var(--sidenote-w) + var(--sidenote-gap) + 1.15rem)); }
+}
 
 @media (max-width: 780px){
   .topics-list{ columns: 1; }

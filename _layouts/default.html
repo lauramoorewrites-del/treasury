@@ -6,9 +6,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>{% if page.title %}{{ page.title }} &mdash; {% endif %}{{ site.title }}</title>
   {% seo title=false %}
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
@@ -80,5 +77,26 @@
   <footer>
     <p>&copy; Laura Cecile Moore</p>
   </footer>
+  <script>
+  /* Footnotes to sidenotes: copy each kramdown footnote beside its reference. CSS shows them in the margin on
+     wide screens and keeps the foot-of-page list everywhere else. */
+  (function(){
+    var refs=document.querySelectorAll('.body-content sup[id^="fnref"]');
+    if(!refs.length) return;
+    refs.forEach(function(sup){
+      var a=sup.querySelector('a'); if(!a) return;
+      var li=document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1))); if(!li) return;
+      var c=li.cloneNode(true);
+      c.querySelectorAll('a.reversefootnote').forEach(function(x){x.remove();});
+      var note=document.createElement('span'); note.className='sidenote'; note.setAttribute('role','note');
+      var num=document.createElement('span'); num.className='sidenote-number'; num.textContent=a.textContent;
+      note.appendChild(num);
+      var ps=c.querySelectorAll('p'), parts=ps.length?Array.prototype.map.call(ps,function(p){return p.innerHTML;}):[c.innerHTML];
+      var body=document.createElement('span'); body.innerHTML=parts.join('<br>'); note.appendChild(body);
+      sup.insertAdjacentElement('afterend',note);
+    });
+    document.body.classList.add('has-sidenotes');
+  })();
+  </script>
 </body>
 </html>
