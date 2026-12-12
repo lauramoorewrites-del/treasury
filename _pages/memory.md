@@ -18,7 +18,7 @@ related:
 
 ---
 
-- [What this is](/treasury/what-this-is/)
+- [What this is](/what-this-is/)
 
 ---
 

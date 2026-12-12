@@ -24,7 +24,7 @@ related:
 
 > But I love fiction. I love the way it lies to tell the truth.
 
-— [Zadie Smith](/treasury/topics/zadie-smith/), *Dead and Alive* (Penguin Press, 2025).
+— [Zadie Smith](/topics/zadie-smith/), *Dead and Alive* (Penguin Press, 2025).
 
 > Art is the nearest thing to life; it is a mode of amplifying experience and extending our contact with our fellow-men beyond the bounds of our personal lot.
 

@@ -18,7 +18,7 @@ The *Saga of the Sons of Droplaug* embeds an authority claim for the oral teller
 
 > A further reference used to argue the case for the sagas of Icelanders having existed in oral form occurs at the end of Droplaugarsona saga ('Saga of the Sons of Droplaug'), where it is said that the saga was told by a descendant of one of the main characters, Grímr Droplaugarson.
 
-— Gísli Sigurðsson, [*The Medieval Icelandic Saga and Oral Tradition*](/treasury/reference-works-on-oral-storytelling-tradition/) (Harvard University Press, 2004), p. 36.
+— Gísli Sigurðsson, [*The Medieval Icelandic Saga and Oral Tradition*](/reference-works-on-oral-storytelling-tradition/) (Harvard University Press, 2004), p. 36.
 
 On narrative perspective:
 

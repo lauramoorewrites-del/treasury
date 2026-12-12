@@ -39,7 +39,7 @@ A reading list built on the ideas in Smith's essay:
 
 - Leibniz, [Preface to the *New Essays on Human Understanding*](https://www.earlymoderntexts.com/assets/pdfs/leibniz1705a.pdf) — petites perceptions, the minute sub-threshold perceptions that accumulate below awareness.
 - Spinoza, [*Ethics*](https://www.gutenberg.org/files/3800/3800-h/3800-h.htm) Part III (the affects) — we don't choose what moves us; affect precedes and governs the reasons we give.
-- Aristotle, [*Nicomachean Ethics*](https://classics.mit.edu/Aristotle/nicomachaen.html) Book VII on akrasia (based on a connection I sensed with Gil Morejón's discussion of akrasia in his [book](/treasury/the-unconscious-of-thought/)). Potentially consult Donald Davidson's "How Is Weakness of the Will Possible?" for the modern statement.
+- Aristotle, [*Nicomachean Ethics*](https://classics.mit.edu/Aristotle/nicomachaen.html) Book VII on akrasia (based on a connection I sensed with Gil Morejón's discussion of akrasia in his [book](/the-unconscious-of-thought/)). Potentially consult Donald Davidson's "How Is Weakness of the Will Possible?" for the modern statement.
 
 ### The self in time
 

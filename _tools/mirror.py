@@ -37,7 +37,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.normpath(os.path.join(ROOT, "..", "writing", "00 thought binder"))
 STATE = os.path.join(DOCS, ".mirror-state.json")
 TEMPLATE_NAME = "00 New entry (duplicate me).docx"
-LIVE = "https://lauramoorewrites-del.github.io/treasury"
+LIVE = "https://thoughtbinder.net"
+OLD_LIVE = "https://lauramoorewrites-del.github.io/treasury"  # before 12 Dec 2026
 MONTHS = ["January", "February", "March", "April", "May", "June", "July",
           "August", "September", "October", "November", "December"]
 FLEURON_MD = '<p class="fleuron" aria-hidden="true">❧</p>'
@@ -362,8 +363,10 @@ def add_run(container_el, p, text, b, i, link):
 
 
 def to_word_url(u):
-    if u.startswith("/treasury/"):
-        return LIVE + u[len("/treasury"):]
+    if u.startswith("/treasury/"):  # legacy site-relative link
+        u = u[len("/treasury"):]
+    if u.startswith("/") and not u.startswith("//"):
+        return LIVE + u
     return u
 
 
@@ -557,8 +560,9 @@ def read_paragraph(p_el, part):
 
 
 def to_md_url(u):
-    if u and u.startswith(LIVE + "/"):
-        return "/treasury" + u[len(LIVE):]
+    for base in (LIVE, OLD_LIVE, "http://thoughtbinder.net", "https://www.thoughtbinder.net"):
+        if u and u.startswith(base + "/"):
+            return u[len(base):]
     return u
 
 
@@ -761,13 +765,13 @@ def meta_values(meta):
     for t, u in meta.get("Related", []):
         slug = None
         if u:
-            m = re.search(r"/treasury/([^/]+)/?$", u) or re.search(r"/([^/]+)/?$", u)
+            m = re.search(r"/([^/]+)/?$", to_md_url(u))
             slug = m.group(1) if m else None
         related.append((t, slug))
     live = meta.get("Live page", [])
     slug = None
     if live:
-        m = re.search(r"/treasury/([^/]+)/?", live[0][1] or live[0][0])
+        m = re.search(r"^/([^/]+)/?$", to_md_url(live[0][1] or live[0][0]))
         slug = m.group(1) if m else None
     return {"topics": topics, "related": related, "figuring": texts("Figuring out"), "slug": slug}
 

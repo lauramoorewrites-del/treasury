@@ -53,7 +53,7 @@ He cites Frank Tallis' *Hidden Minds: A History of the Unconscious* for the idea
 
 > Of course, none of the figures I treat have the word 'unconscious' in their vocabularies. The term itself seems to have been coined later, by F.W.J. Schelling, and several recent studies have traced the concept back to his work.
 
-(Here, you might jump to: [Talking about a latent conceptual presence](/treasury/talking-about-a-latent-conceptual-presence/).)
+(Here, you might jump to: [Talking about a latent conceptual presence](/talking-about-a-latent-conceptual-presence/).)
 
 **(4)**
 
@@ -81,6 +81,6 @@ In a separate passage, Morejón continues: "It makes possible, in other words, a
 
 Discussed in:
 
-- [Talking about a latent conceptual presence](/treasury/talking-about-a-latent-conceptual-presence/)
-- [Definitions of consciousness](/treasury/definitions-of-consciousness/)
-- [Split brain experiments](/treasury/split-brain-experiments/)
+- [Talking about a latent conceptual presence](/talking-about-a-latent-conceptual-presence/)
+- [Definitions of consciousness](/definitions-of-consciousness/)
+- [Split brain experiments](/split-brain-experiments/)

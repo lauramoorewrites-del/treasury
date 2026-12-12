@@ -40,7 +40,7 @@ Had the walls of his bedroom at 102 boulevard Haussmann, Paris, lined with cork 
 
 ### Arthur Schopenhauer
 
-Apparently measured a person’s intelligence by their “sensitivity to noise.” Via [Zadie Smith](/treasury/topics/zadie-smith/):
+Apparently measured a person’s intelligence by their “sensitivity to noise.” Via [Zadie Smith](/topics/zadie-smith/):
 
 > Schopenhauer apparently measured a person’s intelligence by their ‘sensitivity to noise’—or so a colleague informs Tár during one of her many meetings—and back at the loft she is woken in the night by strange noises she can’t identify.
 

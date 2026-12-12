@@ -18,7 +18,7 @@ related:
     url: "/on-the-limits-of-truth-telling/"
 ---
 
-In [“Critical Communication,”](/treasury/critical-communication-by-arnold-isenberg/) Arnold Isenberg says that reading criticism without the work in view is “a blank and senseless employment.” Criticism only carries meaning when considered in the work’s context, which must be immediately accessible. Isenberg is specifically talking about art criticism, but his logic would extend naturally to other kinds. Yet heeding his rule is more difficult when it comes to works that take more time to consume, which is especially true for books. 
+In [“Critical Communication,”](/critical-communication-by-arnold-isenberg/) Arnold Isenberg says that reading criticism without the work in view is “a blank and senseless employment.” Criticism only carries meaning when considered in the work’s context, which must be immediately accessible. Isenberg is specifically talking about art criticism, but his logic would extend naturally to other kinds. Yet heeding his rule is more difficult when it comes to works that take more time to consume, which is especially true for books. 
 
 Further, literary criticism in general, and book reviews in particular, are often read by someone who never read the work in question, and doesn’t plan to. Heeding Isenberg’s logic, the book critic or reviewer has an especial obligation to describe the book accurately. Yet many negative reviews breach this ethical obligation by parading a series of faults, which compress and skew the original work, in deceptive fashion.
 
