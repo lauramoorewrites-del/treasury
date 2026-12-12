@@ -109,10 +109,9 @@ pre{ overflow-x: auto; padding: 0.9rem 1rem; border: 1px solid var(--rule); bord
 /* dek / standfirst */
 .dek{ font-size: 1.12rem; font-style: italic; color: var(--muted-ink); margin: 0 0 1.8rem; }
 
-/* homepage intro + drop cap */
+/* homepage intro */
 .intro{ font-size: 1.06rem; }
-.card-index .intro:first-of-type::first-letter{ float: left; font-size: 3.15em; line-height: 0.82;
-  padding: 0.06em 0.09em 0 0; color: var(--ornament); font-weight: 400; }
+
 
 /* section labels (italic serif, no mono/caps) */
 .section-label{ font-family: inherit; font-style: italic; font-weight: 400; font-size: 1.12rem;
