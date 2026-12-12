@@ -8,7 +8,7 @@ topics: [science, craft and practice]
 related:
   - title: "Writing as a physical practice"
     url: "/writing-as-a-physical-practice/"
-  - title: "Virginia Woolf's real-life room"
+  - title: "Virginia Woolf’s real-life room"
     url: "/virginia-woolfs-real-life-room/"
   - title: "List of people with sensitivity to sound"
     url: "/people-with-sensitivity-to-sound/"

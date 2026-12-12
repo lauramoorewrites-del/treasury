@@ -1,7 +1,7 @@
 ---
 layout: default
 id: 56
-title: "'Radiation from that narrow circle' and other accounts of borrowed vision"
+title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
 created: "29 July 2026"
 updated: "26 October 2026"
 topics: [taste and judgment, criticism, george eliot, zadie smith, somerset maugham]
@@ -12,9 +12,9 @@ related:
     url: "/hospitality-as-a-framework-for-receiving-art/"
   - title: "Critical Communication by Arnold Isenberg"
     url: "/critical-communication-by-arnold-isenberg/"
-  - title: "Reading list derived from Zadie Smith's essay 'Some Notes on Attunement'"
+  - title: "Reading list derived from Zadie Smith’s essay ‘Some Notes on Attunement’"
     url: "/reading-list-from-attunement/"
-  - title: "The nature of the critic's influence"
+  - title: "The nature of the critic’s influence"
     url: "/the-nature-of-the-critics-influence/"
 ---
 

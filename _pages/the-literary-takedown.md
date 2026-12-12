@@ -10,7 +10,7 @@ related:
     url: "/the-job-of-criticism/"
   - title: "The permission to criticize"
     url: "/the-permission-to-criticize/"
-  - title: "The nature of the critic's influence"
+  - title: "The nature of the critic’s influence"
     url: "/the-nature-of-the-critics-influence/"
   - title: "On the duty of criticism and reviews to depict a work accurately"
     url: "/on-the-duty-of-criticism-to-depict-a-work-accurately/"

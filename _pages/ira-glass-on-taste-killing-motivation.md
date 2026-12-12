@@ -6,7 +6,7 @@ created: "19 June 2026"
 updated: "19 June 2026"
 topics: [craft and practice, taste and judgment]
 related:
-  - title: "When another's writing obstructs your own"
+  - title: "When another’s writing obstructs your own"
     url: "/when-anothers-style-obstructs-your-own/"
   - title: "Writers who discount the importance of inspiration to their work"
     url: "/writers-who-discount-inspiration/"

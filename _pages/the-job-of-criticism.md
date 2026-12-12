@@ -8,11 +8,11 @@ topics: [criticism]
 related:
   - title: "The permission to criticize"
     url: "/the-permission-to-criticize/"
-  - title: "The nature of the critic's influence"
+  - title: "The nature of the critic’s influence"
     url: "/the-nature-of-the-critics-influence/"
   - title: "On the critical form of the takedown"
     url: "/the-literary-takedown/"
-  - title: "James Wood's critical signature"
+  - title: "James Wood’s critical signature"
     url: "/james-woods-critical-signature/"
   - title: "Critical Communication by Arnold Isenberg"
     url: "/critical-communication-by-arnold-isenberg/"

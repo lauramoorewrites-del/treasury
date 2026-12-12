@@ -20,7 +20,7 @@ notes:
   - title: "The style of portrait artist Michael Shane Neal"
     url: "/the-style-of-portrait-artist-michael-shane-neal/"
     date: "19 Aug"
-  - title: "When another's writing obstructs your own"
+  - title: "When another’s writing obstructs your own"
     url: "/when-anothers-style-obstructs-your-own/"
     date: "29 Jul"
   - title: "What individual literary style consists of"

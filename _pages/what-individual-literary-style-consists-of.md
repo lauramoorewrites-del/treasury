@@ -10,7 +10,7 @@ related:
     url: "/the-sensibility-of-writers/"
   - title: "Zadie Smith’s theories of fiction and writing"
     url: "/zadie-smiths-theories-of-fiction-and-writing/"
-  - title: "When another's writing obstructs your own"
+  - title: "When another’s writing obstructs your own"
     url: "/when-anothers-style-obstructs-your-own/"
   - title: "The style of portrait artist Michael Shane Neal"
     url: "/the-style-of-portrait-artist-michael-shane-neal/"

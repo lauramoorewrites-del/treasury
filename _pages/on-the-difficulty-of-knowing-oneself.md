@@ -14,7 +14,7 @@ related:
     url: "/emily-dickinson-seeking-external-endorsement/"
   - title: "On philosophy as motivated reasoning"
     url: "/on-philosophy-as-motivated-reasoning/"
-  - title: "James Wood's critical signature"
+  - title: "James Wood’s critical signature"
     url: "/james-woods-critical-signature/"
 ---
 

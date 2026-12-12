@@ -12,7 +12,7 @@ related:
     url: "/critics-on-what-makes-art-great/"
   - title: "Critical Communication by Arnold Isenberg"
     url: "/critical-communication-by-arnold-isenberg/"
-  - title: "Reading list derived from Zadie Smith's essay 'Some Notes on Attunement'"
+  - title: "Reading list derived from Zadie Smith’s essay ‘Some Notes on Attunement’"
     url: "/reading-list-from-attunement/"
   - title: "Critics’ claims of objectivity"
     url: "/critics-claims-of-objectivity/"

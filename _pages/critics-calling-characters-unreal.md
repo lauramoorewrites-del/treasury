@@ -6,9 +6,9 @@ created: "28 June 2026"
 updated: "28 June 2026"
 topics: [fiction and the novel, criticism, virginia woolf]
 related:
-  - title: "Dickens's caricatured characterizations"
+  - title: "Dickens’s caricatured characterizations"
     url: "/dickenss-caricatured-characterizations/"
-  - title: "James Wood's critical signature"
+  - title: "James Wood’s critical signature"
     url: "/james-woods-critical-signature/"
   - title: "The novel as a source of truth"
     url: "/the-novel-as-a-source-of-truth/"

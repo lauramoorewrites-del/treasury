@@ -1,14 +1,14 @@
 ---
 layout: default
 id: 76
-title: "Dickens's caricatured characterizations"
+title: "Dickens’s caricatured characterizations"
 created: "17 September 2026"
 updated: "17 September 2026"
 topics: [fiction and the novel, james wood, virginia woolf]
 related:
   - title: "Critics calling characters unreal, untrue, and unconvincing"
     url: "/critics-calling-characters-unreal/"
-  - title: "James Wood's critical signature"
+  - title: "James Wood’s critical signature"
     url: "/james-woods-critical-signature/"
   - title: "The tendency to see everything as connected"
     url: "/the-tendency-to-see-everything-as-connected/"

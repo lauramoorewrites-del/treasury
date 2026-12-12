@@ -12,7 +12,7 @@ related:
     url: "/critical-reviews-of-zadie-smith/"
   - title: "What individual literary style consists of"
     url: "/what-individual-literary-style-consists-of/"
-  - title: "Reading list derived from Zadie Smith's essay 'Some Notes on Attunement'"
+  - title: "Reading list derived from Zadie Smith’s essay ‘Some Notes on Attunement’"
     url: "/reading-list-from-attunement/"
   - title: "My favorite essays"
     url: "/my-favorite-essays/"

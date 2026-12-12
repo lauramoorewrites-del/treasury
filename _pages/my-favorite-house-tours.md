@@ -10,7 +10,7 @@ related:
     url: "/instinctual-preference-for-color-and-visual-aesthetics/"
   - title: "The style of portrait artist Michael Shane Neal"
     url: "/the-style-of-portrait-artist-michael-shane-neal/"
-  - title: "Virginia Woolf's real-life room"
+  - title: "Virginia Woolf’s real-life room"
     url: "/virginia-woolfs-real-life-room/"
   - title: "My favorite essays"
     url: "/my-favorite-essays/"

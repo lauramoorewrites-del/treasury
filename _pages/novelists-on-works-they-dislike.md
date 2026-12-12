@@ -1,7 +1,7 @@
 ---
 layout: default
 id: 11
-title: "Authors who disliked or didn't understand other authors' works"
+title: "Authors who disliked or didn’t understand other authors’ works"
 created: "27 June 2026"
 updated: "26 October 2026"
 topics: [taste and judgment, reading, leo tolstoy, virginia woolf]
@@ -12,7 +12,7 @@ related:
     url: "/epidemic-of-suggestion-of-the-literary-kind/"
   - title: "Woolf on reading other writers"
     url: "/woolf-on-reading-other-writers/"
-  - title: "When another's writing obstructs your own"
+  - title: "When another’s writing obstructs your own"
     url: "/when-anothers-style-obstructs-your-own/"
   - title: "On how readers make the book"
     url: "/on-how-readers-make-the-book/"

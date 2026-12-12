@@ -20,7 +20,7 @@ notes:
   - title: "The novel as a source of truth"
     url: "/the-novel-as-a-source-of-truth/"
     date: "26 Oct"
-  - title: "The dreadful real-life inspiration for Uncle Tom's Cabin"
+  - title: "The dreadful real-life inspiration for Uncle Tom’s Cabin"
     url: "/the-dreadful-real-life-inspiration-for-uncle-toms-cabin/"
     date: "8 Sep"
   - title: "Definitions of truth"

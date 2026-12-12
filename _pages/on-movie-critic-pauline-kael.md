@@ -8,11 +8,11 @@ topics: [criticism, style]
 related:
   - title: "On the critical form of the takedown"
     url: "/the-literary-takedown/"
-  - title: "James Wood's critical signature"
+  - title: "James Wood’s critical signature"
     url: "/james-woods-critical-signature/"
   - title: "What individual literary style consists of"
     url: "/what-individual-literary-style-consists-of/"
-  - title: "The nature of the critic's influence"
+  - title: "The nature of the critic’s influence"
     url: "/the-nature-of-the-critics-influence/"
 ---
 

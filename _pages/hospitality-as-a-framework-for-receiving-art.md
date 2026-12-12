@@ -8,7 +8,7 @@ topics: [taste and judgment, thinking tools, religion]
 related:
   - title: "The permission to criticize"
     url: "/the-permission-to-criticize/"
-  - title: "'Radiation from that narrow circle' and other accounts of borrowed vision"
+  - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"
   - title: "Critical Communication by Arnold Isenberg"
     url: "/critical-communication-by-arnold-isenberg/"

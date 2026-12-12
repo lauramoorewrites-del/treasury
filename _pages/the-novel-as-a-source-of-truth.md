@@ -6,7 +6,7 @@ created: "27 June 2026"
 updated: "26 October 2026"
 topics: [fiction and the novel, truth, george eliot, zadie smith]
 related:
-  - title: "The dreadful real-life inspiration for Uncle Tom's Cabin"
+  - title: "The dreadful real-life inspiration for Uncle Tom’s Cabin"
     url: "/the-dreadful-real-life-inspiration-for-uncle-toms-cabin/"
   - title: "On the limits of truth-telling"
     url: "/on-the-limits-of-truth-telling/"

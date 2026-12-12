@@ -6,7 +6,7 @@ created: "28 June 2026"
 updated: "28 June 2026"
 topics: [criticism, taste and judgment, leo tolstoy]
 related:
-  - title: "Authors who disliked or didn't understand other authors' works"
+  - title: "Authors who disliked or didn’t understand other authors’ works"
     url: "/novelists-on-works-they-dislike/"
   - title: "Epidemic of suggestion of the literary kind"
     url: "/epidemic-of-suggestion-of-the-literary-kind/"

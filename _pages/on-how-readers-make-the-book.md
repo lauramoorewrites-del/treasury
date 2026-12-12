@@ -10,7 +10,7 @@ related:
     url: "/on-recognition/"
   - title: "Woolf on reading other writers"
     url: "/woolf-on-reading-other-writers/"
-  - title: "Authors who disliked or didn't understand other authors' works"
+  - title: "Authors who disliked or didn’t understand other authors’ works"
     url: "/novelists-on-works-they-dislike/"
   - title: "An inability to remember the specifics of books and movies and other forms of narrative"
     url: "/an-inability-to-remember-the-specifics/"

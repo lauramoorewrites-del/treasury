@@ -1,7 +1,7 @@
 ---
 layout: default
 id: 51
-title: "When another's writing obstructs your own"
+title: "When another’s writing obstructs your own"
 created: "23 July 2026"
 updated: "29 July 2026"
 topics: [style, reading, george eliot, zadie smith]
@@ -12,7 +12,7 @@ related:
     url: "/ira-glass-on-taste-killing-motivation/"
   - title: "The sensibilities of writers"
     url: "/the-sensibility-of-writers/"
-  - title: "Authors who disliked or didn't understand other authors' works"
+  - title: "Authors who disliked or didn’t understand other authors’ works"
     url: "/novelists-on-works-they-dislike/"
   - title: "On imitation and influence"
     url: "/on-imitation-and-influence/"

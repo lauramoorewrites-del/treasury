@@ -6,9 +6,9 @@ created: "28 June 2026"
 updated: "28 June 2026"
 topics: [reading, virginia woolf]
 related:
-  - title: "When another's writing obstructs your own"
+  - title: "When another’s writing obstructs your own"
     url: "/when-anothers-style-obstructs-your-own/"
-  - title: "Authors who disliked or didn't understand other authors' works"
+  - title: "Authors who disliked or didn’t understand other authors’ works"
     url: "/novelists-on-works-they-dislike/"
   - title: "An inability to remember the specifics of books and movies and other forms of narrative"
     url: "/an-inability-to-remember-the-specifics/"

@@ -12,7 +12,7 @@ related:
     url: "/the-novel-as-a-source-of-truth/"
   - title: "Donna Haraway’s god trick"
     url: "/donna-haraways-god-trick/"
-  - title: "The dreadful real-life inspiration for Uncle Tom's Cabin"
+  - title: "The dreadful real-life inspiration for Uncle Tom’s Cabin"
     url: "/the-dreadful-real-life-inspiration-for-uncle-toms-cabin/"
   - title: "On who gets to write history"
     url: "/on-who-gets-to-write-history/"

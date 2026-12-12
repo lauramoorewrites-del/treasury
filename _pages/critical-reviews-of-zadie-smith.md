@@ -8,7 +8,7 @@ topics: [criticism, reading lists, zadie smith, james wood]
 related:
   - title: "Zadie Smith’s theories of fiction and writing"
     url: "/zadie-smiths-theories-of-fiction-and-writing/"
-  - title: "James Wood's critical signature"
+  - title: "James Wood’s critical signature"
     url: "/james-woods-critical-signature/"
   - title: "On the critical form of the takedown"
     url: "/the-literary-takedown/"

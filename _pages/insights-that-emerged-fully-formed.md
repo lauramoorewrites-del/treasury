@@ -14,7 +14,7 @@ related:
     url: "/unconscious-thought-and-creativity/"
   - title: "Writers who discount the importance of inspiration to their work"
     url: "/writers-who-discount-inspiration/"
-  - title: "The dreadful real-life inspiration for Uncle Tom's Cabin"
+  - title: "The dreadful real-life inspiration for Uncle Tom’s Cabin"
     url: "/the-dreadful-real-life-inspiration-for-uncle-toms-cabin/"
 ---
 

@@ -1,14 +1,14 @@
 ---
 layout: default
 id: 80
-title: "James Wood's critical signature"
+title: "James Wood’s critical signature"
 created: "21 September 2026"
 updated: "21 September 2026"
 topics: [criticism, james wood]
 related:
   - title: "The job of criticism"
     url: "/the-job-of-criticism/"
-  - title: "Dickens's caricatured characterizations"
+  - title: "Dickens’s caricatured characterizations"
     url: "/dickenss-caricatured-characterizations/"
   - title: "Selected critical reviews of Zadie Smith"
     url: "/critical-reviews-of-zadie-smith/"

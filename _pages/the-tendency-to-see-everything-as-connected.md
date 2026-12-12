@@ -8,9 +8,9 @@ topics: [ways of knowing, virginia woolf, james wood]
 related:
   - title: "Books that unfold through connection-making"
     url: "/books-that-makes-connections/"
-  - title: "Dickens's caricatured characterizations"
+  - title: "Dickens’s caricatured characterizations"
     url: "/dickenss-caricatured-characterizations/"
-  - title: "James Wood's critical signature"
+  - title: "James Wood’s critical signature"
     url: "/james-woods-critical-signature/"
   - title: "On the difficulty of knowing oneself"
     url: "/on-the-difficulty-of-knowing-oneself/"

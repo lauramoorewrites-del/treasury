@@ -1,7 +1,7 @@
 ---
 layout: default
 id: 83
-title: "The nature of the critic's influence"
+title: "The nature of the critic’s influence"
 created: "29 September 2026"
 updated: "26 October 2026"
 topics: [criticism, taste and judgment]
@@ -10,7 +10,7 @@ related:
     url: "/the-job-of-criticism/"
   - title: "Epidemic of suggestion of the literary kind"
     url: "/epidemic-of-suggestion-of-the-literary-kind/"
-  - title: "'Radiation from that narrow circle' and other accounts of borrowed vision"
+  - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"
   - title: "On the critical form of the takedown"
     url: "/the-literary-takedown/"

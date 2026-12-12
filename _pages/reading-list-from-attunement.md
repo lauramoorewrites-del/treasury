@@ -1,12 +1,12 @@
 ---
 layout: default
 id: 39
-title: Reading list derived from Zadie Smith's essay 'Some Notes on Attunement'
+title: "Reading list derived from Zadie Smith’s essay ‘Some Notes on Attunement’"
 created: "28 June 2026"
 updated: "28 June 2026"
 topics: [reading lists, taste and judgment, zadie smith]
 related:
-  - title: "'Radiation from that narrow circle' and other accounts of borrowed vision"
+  - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"
   - title: "Zadie Smith’s theories of fiction and writing"
     url: "/zadie-smiths-theories-of-fiction-and-writing/"

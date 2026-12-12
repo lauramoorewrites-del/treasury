@@ -12,7 +12,7 @@ related:
     url: "/the-practice-of-keeping-notebooks/"
   - title: "Unconscious thought and creativity"
     url: "/unconscious-thought-and-creativity/"
-  - title: "When another's writing obstructs your own"
+  - title: "When another’s writing obstructs your own"
     url: "/when-anothers-style-obstructs-your-own/"
 ---
 

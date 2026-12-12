@@ -1,7 +1,7 @@
 ---
 layout: default
 id: 68
-title: "The dreadful real-life inspiration for Uncle Tom's Cabin"
+title: "The dreadful real-life inspiration for Uncle Tom’s Cabin"
 created: "8 September 2026"
 updated: "8 September 2026"
 topics: [fiction and the novel, truth]

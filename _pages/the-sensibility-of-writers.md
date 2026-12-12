@@ -8,7 +8,7 @@ topics: [style, zadie smith]
 related:
   - title: "What individual literary style consists of"
     url: "/what-individual-literary-style-consists-of/"
-  - title: "When another's writing obstructs your own"
+  - title: "When another’s writing obstructs your own"
     url: "/when-anothers-style-obstructs-your-own/"
   - title: "Instinctual preference for color and visual aesthetics"
     url: "/instinctual-preference-for-color-and-visual-aesthetics/"

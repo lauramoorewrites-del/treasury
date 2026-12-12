@@ -6,7 +6,7 @@ created: "15 August 2026"
 updated: "15 August 2026"
 topics: [writers’ lives, george eliot]
 related:
-  - title: "George Eliot's uncertain path to writing fiction"
+  - title: "George Eliot’s uncertain path to writing fiction"
     url: "/george-eliots-uncertain-path-to-writing-fiction/"
   - title: "Leonardo’s vanishing drive"
     url: "/leonardos-vanishing-drive/"

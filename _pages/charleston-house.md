@@ -8,7 +8,7 @@ topics: [writers’ lives, style]
 related:
   - title: "My favorite house tours"
     url: "/my-favorite-house-tours/"
-  - title: "Virginia Woolf's real-life room"
+  - title: "Virginia Woolf’s real-life room"
     url: "/virginia-woolfs-real-life-room/"
   - title: "Creators who began late"
     url: "/creators-who-began-late/"

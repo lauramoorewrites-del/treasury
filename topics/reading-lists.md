@@ -35,7 +35,7 @@ notes:
   - title: "Reference works on oral storytelling tradition"
     url: "/reference-works-on-oral-storytelling-tradition/"
     date: "15 Jul"
-  - title: "Reading list derived from Zadie Smith's essay 'Some Notes on Attunement'"
+  - title: "Reading list derived from Zadie Smith’s essay ‘Some Notes on Attunement’"
     url: "/reading-list-from-attunement/"
     date: "28 Jun"
   - title: "Books that collect other people’s recollections about a historical figure"

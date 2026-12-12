@@ -138,15 +138,18 @@ pre{ overflow-x: auto; padding: 0.9rem 1rem; border: 1px solid var(--rule); bord
 
 /* wiki-list (recently updated, notes) */
 .wiki-list{ list-style: none; padding: 0; margin: 0.5rem 0 0; }
-.wiki-list li{ display: flex; align-items: baseline; gap: 0.55rem; padding: 0.12rem 0; font-size: 0.9rem; line-height: 1.4; color: var(--ink); }
+.wiki-list li{ display: flex; align-items: last baseline; gap: 0.55rem; padding: 0.12rem 0; font-size: 0.9rem; line-height: 1.4; color: var(--ink); }
 .wiki-list li::before{ content: none; }
 .wiki-list a{ color: var(--ink); border-bottom: 0; }
 .wiki-list a:hover{ color: var(--accent); border-bottom: 0; }
-.wiki-list .leader{ flex: 1 1 auto; align-self: flex-end; border-bottom: 1px dotted var(--rule);
-  transform: translateY(-0.28em); min-width: 1.5rem; }
+/* dotted leader: a baseline-aligned box (it holds a no-break space so it has a baseline), so the dots run along
+   the last line of a wrapped title and meet the date on that same line */
+.wiki-list .leader{ flex: 1 1 auto; align-self: last baseline; border-bottom: 1.5px dotted color-mix(in srgb, var(--muted) 45%, transparent);
+  transform: translateY(-0.3em); min-width: 1.5rem; line-height: 1; }
+.wiki-list .leader::before{ content: "\00a0"; }
 .wiki-list-date,
 .wiki-list li time,
-.wiki-list li .date{ flex: 0 0 auto; margin-left: auto; padding-left: 0.6rem;
+.wiki-list li .date{ flex: 0 0 auto; margin-left: auto; padding-left: 0.6rem; align-self: last baseline;
   color: var(--muted); font-size: 0.8rem; white-space: nowrap; }
 .wiki-list-item{ display: flex; align-items: baseline; gap: 0.55rem; width: 100%; }
 .wiki-list-item a{ flex: 0 1 auto; }
@@ -180,6 +183,7 @@ pre{ overflow-x: auto; padding: 0.9rem 1rem; border: 1px solid var(--rule); bord
 /* footer */
 footer{ max-width: var(--measure-read); width: 100%; margin: 0 auto;
   padding: 2rem 1.5rem 2rem; font-size: 0.85rem; color: var(--muted); }
+.card-index ~ footer{ max-width: var(--measure-index); }
 
 /* citation line after a quotation ("— Author, Title"): smaller, right-aligned under the quote, after Tufte
    CSS's blockquote footer. The layout script tags it .attribution (a paragraph after a blockquote that

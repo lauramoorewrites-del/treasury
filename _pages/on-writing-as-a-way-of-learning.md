@@ -12,7 +12,7 @@ related:
     url: "/writing-as-a-physical-practice/"
   - title: "On projects as grown-up play"
     url: "/on-projects-as-grown-up-play/"
-  - title: "Virginia Woolf's real-life room"
+  - title: "Virginia Woolf’s real-life room"
     url: "/virginia-woolfs-real-life-room/"
 ---
 

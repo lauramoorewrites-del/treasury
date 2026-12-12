@@ -1,7 +1,7 @@
 ---
 layout: default
 id: 53
-title: "George Eliot's uncertain path to writing fiction"
+title: "George Eliot’s uncertain path to writing fiction"
 created: "25 July 2026"
 updated: "25 July 2026"
 topics: [writers’ lives, fiction and the novel, george eliot]
@@ -12,7 +12,7 @@ related:
     url: "/emily-dickinson-seeking-external-endorsement/"
   - title: "The novel as a source of truth"
     url: "/the-novel-as-a-source-of-truth/"
-  - title: "'Radiation from that narrow circle' and other accounts of borrowed vision"
+  - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"
 ---
 

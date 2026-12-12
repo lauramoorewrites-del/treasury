@@ -14,7 +14,7 @@ notes:
   - title: "Donna Haraway’s god trick"
     url: "/donna-haraways-god-trick/"
     date: "26 Oct"
-  - title: "Virginia Woolf's real-life room"
+  - title: "Virginia Woolf’s real-life room"
     url: "/virginia-woolfs-real-life-room/"
     date: "3 Oct"
   - title: "Public domain books used for research"

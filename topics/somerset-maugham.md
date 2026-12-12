@@ -7,7 +7,7 @@ notes:
   - title: "On friendship"
     url: "/on-friendship/"
     date: "26 Oct"
-  - title: "'Radiation from that narrow circle' and other accounts of borrowed vision"
+  - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"
     date: "26 Oct"
   - title: "On philosophy as motivated reasoning"

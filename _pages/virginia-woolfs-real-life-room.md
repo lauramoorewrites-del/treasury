@@ -1,7 +1,7 @@
 ---
 layout: default
 id: 87
-title: "Virginia Woolf's real-life room"
+title: "Virginia Woolf’s real-life room"
 created: "3 October 2026"
 updated: "3 October 2026"
 topics: [writers’ lives, gender, virginia woolf]

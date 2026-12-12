@@ -6,11 +6,11 @@ created: "26 October 2026"
 updated: "26 October 2026"
 topics: [style, reading, science]
 related:
-  - title: "When another's writing obstructs your own"
+  - title: "When another’s writing obstructs your own"
     url: "/when-anothers-style-obstructs-your-own/"
   - title: "What individual literary style consists of"
     url: "/what-individual-literary-style-consists-of/"
-  - title: "'Radiation from that narrow circle' and other accounts of borrowed vision"
+  - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"
   - title: "Epidemic of suggestion of the literary kind"
     url: "/epidemic-of-suggestion-of-the-literary-kind/"
