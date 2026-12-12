@@ -202,9 +202,10 @@ a.footnote{ border: 0; padding: 0 0.08em; font-size: 0.8em; color: var(--accent)
 a.reversefootnote{ border: 0; margin-left: 0.25em; }
 .sidenote{ display: none; }
 @media (min-width: 1100px){
-  body.has-sidenotes .card,
-  body.has-sidenotes .site-header,
-  body.has-sidenotes footer{
+  /* every page sits left of centre, leaving the right margin for notes (Tufte layout), notes or not */
+  .card, .card-index,
+  .site-header,
+  footer{
     margin-left: max(1.5rem, calc((100vw - var(--measure-read) - var(--sidenote-w) - var(--sidenote-gap)) / 2));
     margin-right: auto; }
   body.has-sidenotes .footnotes{ display: none; }
