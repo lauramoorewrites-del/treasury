@@ -181,6 +181,14 @@ pre{ overflow-x: auto; padding: 0.9rem 1rem; border: 1px solid var(--rule); bord
 footer{ max-width: var(--measure-read); width: 100%; margin: 0 auto;
   padding: 2rem 1.5rem 2rem; font-size: 0.85rem; color: var(--muted); }
 
+/* citation line after a quotation ("— Author, Title"): smaller, right-aligned under the quote, after Tufte
+   CSS's blockquote footer. The layout script tags it .attribution (a paragraph after a blockquote that
+   starts with an em or en dash). */
+.body-content p.attribution{ font-size: 0.8rem; line-height: 1.4; color: var(--ink); text-align: right;
+  padding-left: 3rem; margin-top: -0.9rem; margin-bottom: 1.9rem; }
+.body-content p.attribution a{ color: var(--muted-ink);
+  border-bottom-color: color-mix(in srgb, var(--muted) 35%, transparent); }
+
 /* footnotes and sidenotes. Kramdown renders [^n] as sup.footnote refs plus div.footnotes; the layout script
    copies each note into a span.sidenote beside its reference. Wide screens show the margin notes and hide the
    list; narrow screens (and no-JS) keep the list at the foot of the entry. */

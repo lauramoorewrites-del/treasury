@@ -78,6 +78,12 @@
     <p>&copy; Laura Cecile Moore</p>
   </footer>
   <script>
+  /* Citation lines: a paragraph right after a quotation that starts with a dash gets the .attribution style. */
+  document.querySelectorAll('.body-content blockquote + p').forEach(function(p){
+    if(/^\s*[\u2014\u2013]/.test(p.textContent)) p.classList.add('attribution');
+  });
+  </script>
+  <script>
   /* Footnotes to sidenotes: copy each kramdown footnote beside its reference. CSS shows them in the margin on
      wide screens and keeps the foot-of-page list everywhere else. */
   (function(){
