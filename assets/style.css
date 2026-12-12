@@ -225,3 +225,17 @@ a.reversefootnote{ border: 0; margin-left: 0.25em; }
 }
 
 @media (prefers-reduced-motion: reduce){ *{ transition: none !important; } }
+
+/* reading trail (top bar; built by the trail script in the layouts) */
+.trail{ max-width: var(--measure-read); margin: 0 auto; padding: 1.1rem 1.5rem 0; font-size: 0.78rem;
+  line-height: 1.5; color: var(--muted); font-style: italic; }
+.trail a{ color: var(--muted-ink); border-bottom: 1px solid color-mix(in srgb, var(--muted) 30%, transparent); }
+.trail a:hover{ color: var(--accent); border-color: var(--accent); }
+.trail-sep{ margin: 0 0.45em; font-style: normal; color: var(--muted); }
+.trail-current{ color: var(--ink); }
+.trail-more{ cursor: help; }
+.trail + .site-header{ padding-top: 1.4rem; }
+.trail + .card, .trail + .card-index{ padding-top: 1.4rem; }
+@media (min-width: 1100px){
+  .trail{ margin-left: max(1.5rem, calc((100vw - var(--measure-read) - var(--sidenote-w) - var(--sidenote-gap)) / 2)); margin-right: auto; }
+}

@@ -104,5 +104,36 @@
     document.body.classList.add('has-sidenotes');
   })();
   </script>
+  <script>
+  /* Reading trail: remembers the entries this visitor has opened in this tab (sessionStorage only, nothing sent
+     anywhere) and shows them as a clickable path at the top of the page. Returning to an earlier step trims
+     the trail; the homepage, or arriving from another site, starts a new one. */
+  (function(){
+    var KEY='tb-trail', path=location.pathname.replace(/index\.html$/,''), trail=[];
+    try{ trail=JSON.parse(sessionStorage.getItem(KEY))||[]; }catch(e){}
+    var fromHere=document.referrer && new URL(document.referrer).host===location.host;
+    if(path==='/'||!fromHere&&!trail.some(function(s){return s.url===path;})){ trail=[]; }
+    if(path!=='/'){
+      var h1=document.querySelector('h1'), title=(h1?h1.textContent:document.title).trim();
+      var i=trail.findIndex(function(s){return s.url===path;});
+      if(i>=0) trail=trail.slice(0,i+1); else trail.push({url:path,title:title});
+      trail=trail.slice(-30);
+    }
+    try{ sessionStorage.setItem(KEY,JSON.stringify(trail)); }catch(e){}
+    if(trail.length<2) return;
+    var nav=document.createElement('nav'); nav.className='trail'; nav.setAttribute('aria-label','Your reading trail');
+    var shown=trail.slice(-5);
+    if(trail.length>5){ var more=document.createElement('span'); more.className='trail-more'; more.textContent='…'; more.title=trail.slice(0,-5).map(function(s){return s.title;}).join(' › '); nav.appendChild(more); }
+    shown.forEach(function(s,k){
+      if(k||trail.length>5){ var sep=document.createElement('span'); sep.className='trail-sep'; sep.textContent='›'; nav.appendChild(sep); }
+      var el;
+      if(k===shown.length-1){ el=document.createElement('span'); el.className='trail-current'; el.setAttribute('aria-current','page'); }
+      else { el=document.createElement('a'); el.href=s.url; }
+      el.textContent=s.title; nav.appendChild(el);
+    });
+    var anchor=document.querySelector('.site-header')||document.querySelector('.card');
+    anchor.parentNode.insertBefore(nav,anchor);
+  })();
+  </script>
 </body>
 </html>
