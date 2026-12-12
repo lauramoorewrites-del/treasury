@@ -32,6 +32,15 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Inches, Pt, RGBColor
+from docx.opc.packuri import PackURI
+from docx.opc.part import XmlPart
+from docx.oxml import parse_xml
+from docx.text.paragraph import Paragraph
+
+FOOTNOTES_CT = "application/vnd.openxmlformats-officedocument.wordprocessingml.footnotes+xml"
+FN_DEF = re.compile(r"^\[\^([^\]]+)\]:[ \t]*(.*)$", re.S)
+W_NS = 'xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" ' \
+       'xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships"'
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOCS = os.path.normpath(os.path.join(ROOT, "..", "writing", "00 thought binder"))
@@ -233,6 +242,13 @@ def parse_inline(s, b=False, i=False, url=None):
             buf.append(s[k + 1])
             k += 2
             continue
+        if c == "[" and url is None and s.startswith("[^", k):
+            m = re.match(r"\[\^([^\]\s]+)\]", s[k:])
+            if m:
+                flush()
+                out.append(("", False, False, "FN:" + m.group(1)))
+                k += m.end()
+                continue
         if c == "[" and url is None:
             m = INLINE_LINK.match(s, k)
             if m:
@@ -370,11 +386,15 @@ def to_word_url(u):
     return u
 
 
-def write_inline(p, md):
+def write_inline(p, md, notes=None):
     segs = parse_inline(md)
     k = 0
     while k < len(segs):
         url = segs[k][3]
+        if url and url.startswith("FN:") and notes is not None:
+            add_footnote_ref(p, url[3:], notes)
+            k += 1
+            continue
         if url:
             h = add_hyperlink(p, to_word_url(url))
             while k < len(segs) and segs[k][3] == url:
@@ -417,6 +437,64 @@ def meta_cell_paras(cell, items, linkify=None):
             add_run(p._p, p, it, False, False, False)
 
 
+def split_footnotes(body):
+    """Pull kramdown footnote definitions ([^x]: text) out of a body; return (body_without, {label: text})."""
+    keep, defs = [], {}
+    for blk in re.split(r"\n[ \t]*\n", body.strip("\n")):
+        m = FN_DEF.match(blk)
+        if m:
+            defs[m.group(1)] = " ".join(l.strip() for l in m.group(2).split("\n"))
+        else:
+            keep.append(blk)
+    return "\n\n".join(keep) + "\n", defs
+
+
+def footnotes_part(d):
+    for rel in d.part.rels.values():
+        if rel.reltype == RT.FOOTNOTES:
+            return rel.target_part
+    xml = (f'<w:footnotes {W_NS}>'
+           '<w:footnote w:type="separator" w:id="-1"><w:p><w:r><w:separator/></w:r></w:p></w:footnote>'
+           '<w:footnote w:type="continuationSeparator" w:id="0"><w:p><w:r><w:continuationSeparator/></w:r></w:p></w:footnote>'
+           '</w:footnotes>')
+    part = XmlPart(PackURI("/word/footnotes.xml"), FOOTNOTES_CT, parse_xml(xml), d.part.package)
+    d.part.relate_to(part, RT.FOOTNOTES)
+    st = d.styles
+    if "Footnote Text" not in [x.name for x in st]:
+        ft = st.add_style("Footnote Text", 1); ft.base_style = st["Normal"]; ft.font.size = Pt(9.5)
+        ft.paragraph_format.space_after = Pt(2)
+    if "Footnote Reference" not in [x.name for x in st]:
+        fr = st.add_style("Footnote Reference", 2); fr.font.superscript = True
+    return part
+
+
+class _PartHolder:
+    def __init__(self, part):
+        self.part = part
+
+
+def add_footnote_ref(p, label, notes):
+    d = notes["doc"]
+    if notes["part"] is None:
+        notes["part"] = footnotes_part(d)
+    part = notes["part"]
+    fid = notes["ids"].get(label)
+    if fid is None:
+        fid = len(notes["ids"]) + 1
+        notes["ids"][label] = fid
+        fn = parse_xml(f'<w:footnote {W_NS} w:id="{fid}"><w:p><w:pPr><w:pStyle w:val="FootnoteText"/></w:pPr>'
+                       '<w:r><w:rPr><w:rStyle w:val="FootnoteReference"/></w:rPr><w:footnoteRef/></w:r>'
+                       '<w:r><w:t xml:space="preserve"> </w:t></w:r></w:p></w:footnote>')
+        part.element.append(fn)
+        fp = Paragraph(fn.find(qn("w:p")), _PartHolder(part))
+        write_inline(fp, notes["defs"].get(label, ""), None)
+    r = OxmlElement("w:r")
+    rpr = OxmlElement("w:rPr"); rs = OxmlElement("w:rStyle"); rs.set(qn("w:val"), "FootnoteReference")
+    rpr.append(rs); r.append(rpr)
+    ref = OxmlElement("w:footnoteReference"); ref.set(qn("w:id"), str(fid)); r.append(ref)
+    p._p.append(r)
+
+
 def export_one(slug, e, path):
     d = docx.Document()
     build_styles(d)
@@ -446,32 +524,37 @@ def export_one(slug, e, path):
         else:
             meta_cell_paras(row.cells[1], vals[label])
     d.add_paragraph("")
-    for kind, val in parse_blocks(e["body"]):
+    body_md, defs = split_footnotes(e["body"])
+    notes = {"defs": defs, "doc": d, "ids": {}, "part": None}
+    _wi = write_inline
+    def write_inline_(p, md):  # noqa: E306
+        _wi(p, md, notes)
+    for kind, val in parse_blocks(body_md):
         if kind == "fleuron":
             d.add_paragraph("❧", style="Fleuron")
         elif kind == "divider":
             d.add_paragraph(DIVIDER, style="Divider")
         elif kind in ("h1", "h2", "h3"):
-            write_inline(d.add_paragraph(style=f"Heading {kind[1]}"), val)
+            write_inline_(d.add_paragraph(style=f"Heading {kind[1]}"), val)
         elif kind == "quote":
-            write_inline(d.add_paragraph(style="Quote"), val)
+            write_inline_(d.add_paragraph(style="Quote"), val)
         elif kind == "qnum":
-            write_inline(d.add_paragraph(style="Quote Numbered"), val)
+            write_inline_(d.add_paragraph(style="Quote Numbered"), val)
         elif kind == "qbullet":
-            write_inline(d.add_paragraph(style="Quote Bullet"), val)
+            write_inline_(d.add_paragraph(style="Quote Bullet"), val)
         elif kind == "endquote":
             continue
         elif kind == "bullet":
-            write_inline(d.add_paragraph(style="List Bullet"), val)
+            write_inline_(d.add_paragraph(style="List Bullet"), val)
         elif kind == "bullet_loose":
-            write_inline(d.add_paragraph(style="List Bullet Spaced"), val)
+            write_inline_(d.add_paragraph(style="List Bullet Spaced"), val)
         elif kind == "num":
-            write_inline(d.add_paragraph(style="Numbered Item"), val)
+            write_inline_(d.add_paragraph(style="Numbered Item"), val)
         elif kind in ("image", "image_cont"):
             add_image(d, "Image Under Item" if kind == "image_cont" else "Normal", *val)
         else:
             style = "Attribution" if val.startswith("— ") else "Normal"
-            write_inline(d.add_paragraph(style=style), val)
+            write_inline_(d.add_paragraph(style=style), val)
     d.core_properties.title = e["title"]
     d.core_properties.subject = slug or ""
     d.save(path)
@@ -533,6 +616,8 @@ def read_paragraph(p_el, part):
                             segs.append(("\n", b, i, url or field["url"]))
                     elif sub.tag == qn("w:noBreakHyphen"):
                         segs.append(("‑", b, i, url))
+                    elif sub.tag == qn("w:footnoteReference"):
+                        segs.append((f"\x00FN{sub.get(qn('w:id'))}\x00", False, False, None))
                     elif sub.tag == qn("w:drawing"):
                         dp = sub.find(".//" + qn("wp:docPr"))
                         blip = sub.find(".//" + qn("a:blip"))
@@ -750,7 +835,34 @@ def read_docx(path, slug_hint=None, new_image_dir=None):
             sep = "\n\n"
         out.append((sep if out else "") + text)
     body = "".join(out) + "\n"
+    body = attach_footnotes(body, d)
     return {"title": title or "", "meta": meta, "body": body, "new_images": new_images}
+
+
+def attach_footnotes(body, d):
+    """Turn Word footnote markers into kramdown [^n] refs (renumbered in reading order) plus definitions."""
+    ids = re.findall(r"\x00FN(-?\d+)\x00", body)
+    if not ids:
+        return body
+    fpart = None
+    for rel in d.part.rels.values():
+        if rel.reltype == RT.FOOTNOTES:
+            fpart = rel.target_part
+    el = parse_xml(fpart.blob) if fpart is not None and not hasattr(fpart, "element") else (fpart.element if fpart is not None else None)
+    texts, order = {}, []
+    for fid in ids:
+        if fid not in order:
+            order.append(fid)
+    for n, fid in enumerate(order, 1):
+        text = ""
+        if el is not None:
+            for fn in el.findall(qn("w:footnote")):
+                if fn.get(qn("w:id")) == fid:
+                    paras = [emit_inline(read_paragraph(p, fpart)[0]) for p in fn.findall(qn("w:p"))]
+                    text = " ".join(x for x in paras if x)
+        texts[n] = text
+        body = body.replace(f"\x00FN{fid}\x00", f"[^{n}]")
+    return body.rstrip("\n") + "\n\n" + "\n\n".join(f"[^{n}]: {t}" for n, t in texts.items()) + "\n"
 
 
 # ---------------------------------------------------------------- front matter merge
