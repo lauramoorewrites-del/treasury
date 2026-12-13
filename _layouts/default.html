@@ -78,6 +78,24 @@
     <p>&copy; Laura Cecile Moore</p>
   </footer>
   <script>
+  /* Gallery entries: pair each image paragraph with the caption paragraph after it, group runs into a grid. */
+  (function(){
+    var body=document.querySelector('.card.gallery .body-content'); if(!body) return;
+    var kids=Array.prototype.slice.call(body.children), grid=null;
+    for(var i=0;i<kids.length;i++){
+      var el=kids[i], img=el.tagName==='P'&&el.children.length===1&&el.querySelector('img')&&el.textContent.trim()===''?el.querySelector('img'):null;
+      if(!img){ grid=null; continue; }
+      if(!grid){ grid=document.createElement('div'); grid.className='gallery-grid'; body.insertBefore(grid,el); }
+      var fig=document.createElement('figure'), a=document.createElement('a'); a.href=img.getAttribute('src'); a.appendChild(img); fig.appendChild(a);
+      var next=kids[i+1];
+      if(next&&next.tagName==='P'&&!next.querySelector('img')&&!next.classList.contains('attribution')){
+        var cap=document.createElement('figcaption'); cap.innerHTML=next.innerHTML; fig.appendChild(cap); next.remove(); i++;
+      }
+      el.remove(); grid.appendChild(fig);
+    }
+  })();
+  </script>
+  <script>
   /* Citation lines: a paragraph right after a quotation that starts with a dash gets the .attribution style. */
   document.querySelectorAll('.body-content blockquote + p').forEach(function(p){
     if(/^\s*[\u2014\u2013]/.test(p.textContent)) p.classList.add('attribution');
