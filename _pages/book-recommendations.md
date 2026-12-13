@@ -14,7 +14,7 @@ related:
     url: "/the-volta-of-a-novel/"
 ---
 
-### After I said I liked Sarah Waters
+A Sarah Waters fan recommended other authors I might like:
 
 - Emma Donoghue, [*Slammerkin*](https://bookshop.org/a/113685/9780547443294) (2000).
 - Sheri Holman, [*The Dress Lodger*](https://bookshop.org/a/113685/9780802144928) (2000).
