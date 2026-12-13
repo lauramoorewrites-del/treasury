@@ -87,9 +87,11 @@ pre{ overflow-x: auto; padding: 0.9rem 1rem; border: 1px solid var(--rule); bord
 ::selection{ background: color-mix(in srgb, var(--accent) 22%, transparent); }
 
 /* dash-marked lists inside entry prose */
+/* list marker: a small marigold double chevron (after Robin Sloan's lab notebook) */
 .body-content ul{ list-style: none; padding: 0; margin: 1.3rem 0; }
-.body-content ul li{ position: relative; padding: 0.18rem 0 0.18rem 1.2rem; }
-.body-content ul li::before{ content: "\2014"; position: absolute; left: 0; color: var(--muted); }
+.body-content ul li{ position: relative; padding: 0 0 0 1.35rem; margin: 0 0 0.55rem; }
+.body-content ul li::before{ content: "\203A\203A"; position: absolute; left: 0; top: -0.02em;
+  color: var(--ornament); letter-spacing: -0.08em; font-weight: 600; }
 .body-content ol{ padding-left: 1.4rem; margin: 1.3rem 0; }
 
 /* site header */
