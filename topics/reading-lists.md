@@ -5,6 +5,9 @@ topic: "reading lists"
 permalink: /topics/reading-lists/
 description: "Lists, bibliographies, and reference works."
 notes:
+  - title: "Book recommendations"
+    url: "/book-recommendations/"
+    date: "13 Dec"
   - title: "My favorite essays"
     url: "/my-favorite-essays/"
     date: "8 Dec"

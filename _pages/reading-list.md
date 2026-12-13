@@ -14,6 +14,8 @@ related:
     url: "/books-that-makes-connections/"
   - title: "What this is"
     url: "/what-this-is/"
+  - title: "Book recommendations"
+    url: "/book-recommendations/"
 ---
 
 Running list of texts to read, with source and date recorded.
