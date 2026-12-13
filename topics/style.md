@@ -5,6 +5,9 @@ topic: "style"
 permalink: /topics/style/
 description: "What individual style consists of, and how it forms, constrains, and is shaped by others' styles."
 notes:
+  - title: "Digital design and typesetting inspiration"
+    url: "/digital-design-and-typesetting-inspiration/"
+    date: "13 Dec"
   - title: "Charleston house"
     url: "/charleston-house/"
     date: "20 Nov"

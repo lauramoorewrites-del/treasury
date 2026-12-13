@@ -5,6 +5,9 @@ topic: "the other arts"
 permalink: /topics/the-other-arts/
 description: "Painting, music, photography, and film."
 notes:
+  - title: "Digital design and typesetting inspiration"
+    url: "/digital-design-and-typesetting-inspiration/"
+    date: "13 Dec"
   - title: "Artists’ belief in their own primacy"
     url: "/artists-belief-in-their-own-primacy/"
     date: "23 Nov"

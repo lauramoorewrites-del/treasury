@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "Digital design and typesetting inspiration"
+    url: "/digital-design-and-typesetting-inspiration/"
+    date: "13 Dec"
   - title: "On who gets to write history"
     url: "/on-who-gets-to-write-history/"
     date: "8 Dec"
