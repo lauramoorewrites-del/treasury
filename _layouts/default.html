@@ -95,7 +95,7 @@
   <script>
   /* Gallery entries: pair each image paragraph with the caption paragraph after it, and turn quotations placed
      among the photos into cream quotation cards (the dash line under a quotation becomes the card's citation).
-     Runs of figures and cards are grouped into a grid. */
+     Runs of figures and cards are grouped into a grid. Images are not links. */
   (function(){
     var body=document.querySelector('.card.gallery .body-content'); if(!body) return;
     function isImg(el){ return el&&el.tagName==='P'&&el.querySelector('img')&&el.textContent.trim()===''; }
@@ -106,8 +106,8 @@
       var el=kids[i];
       if(isImg(el)){
         ensureGrid(el);
-        var img=el.querySelector('img'), fig=document.createElement('figure'), a=document.createElement('a');
-        a.href=img.getAttribute('src'); a.appendChild(img); fig.appendChild(a);
+        var img=el.querySelector('img'), fig=document.createElement('figure');
+        fig.appendChild(img);
         var next=kids[i+1];
         if(next&&next.tagName==='P'&&!isImg(next)&&!isCite(next)){
           var cap=document.createElement('figcaption'); cap.innerHTML=next.innerHTML; fig.appendChild(cap); next.remove(); i++;
