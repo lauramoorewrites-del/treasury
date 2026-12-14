@@ -5,6 +5,9 @@ topic: "gender"
 permalink: /topics/gender/
 description: "Gender, nonconformity, and the conditions of women's work."
 notes:
+  - title: "Juxtaposing Pauline Boty and Lev Tolstoy"
+    url: "/juxtaposing-pauline-boty-and-lev-tolstoy/"
+    date: "13 Dec"
   - title: "How nonconforming adults’ behaviors are infantilized"
     url: "/how-nonconforming-adults-behaviors-are-infantilized/"
     date: "26 Oct"

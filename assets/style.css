@@ -221,6 +221,15 @@ footer{ max-width: var(--measure-read); width: 100%; margin: 0 auto;
   .card.gallery .body-content > ul, .card.gallery .body-content > h2, .card.gallery .body-content > h3{ max-width: var(--measure-read); }
 }
 
+/* pair entries (`layout_class: pair`): two quotations side by side for comparison */
+.pair-grid{ display: grid; grid-template-columns: 1fr; gap: 0 2.2rem; margin: 1.5rem 0 2rem; }
+.pair-col blockquote{ margin-top: 0; }
+@media (min-width: 900px){ .pair-grid{ grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1100px){
+  .card.pair{ max-width: calc(var(--measure-read) + var(--sidenote-w) + var(--sidenote-gap)); }
+  .card.pair .body-content > p, .card.pair .body-content > ul{ max-width: var(--measure-read); }
+}
+
 /* footnotes and sidenotes. Kramdown renders [^n] as sup.footnote refs plus div.footnotes; the layout script
    copies each note into a span.sidenote beside its reference. Wide screens show the margin notes and hide the
    list; narrow screens (and no-JS) keep the list at the foot of the entry. */

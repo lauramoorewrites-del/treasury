@@ -4,6 +4,9 @@ title: "Leo Tolstoy"
 topic: "leo tolstoy"
 permalink: /topics/leo-tolstoy/
 notes:
+  - title: "Juxtaposing Pauline Boty and Lev Tolstoy"
+    url: "/juxtaposing-pauline-boty-and-lev-tolstoy/"
+    date: "13 Dec"
   - title: "Authors who disliked or didn’t understand other authors’ works"
     url: "/novelists-on-works-they-dislike/"
     date: "26 Oct"
