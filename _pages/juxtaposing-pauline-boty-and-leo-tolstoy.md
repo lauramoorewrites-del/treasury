@@ -13,6 +13,8 @@ related:
     url: "/louisa-may-alcott/"
   - title: "Virginia Woolf’s real-life room"
     url: "/virginia-woolfs-real-life-room/"
+  - title: "The idea that certain writing is constrained by gender"
+    url: "/the-idea-that-certain-writing-is-constrained-by-gender/"
 ---
 
 > *Nell: Why? Men think of you just as a pretty girl you mean?*

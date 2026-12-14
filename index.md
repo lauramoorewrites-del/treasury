@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "The idea that certain writing is constrained by gender"
+    url: "/the-idea-that-certain-writing-is-constrained-by-gender/"
+    date: "14 Dec"
   - title: "Juxtaposing Pauline Boty and Leo Tolstoy"
     url: "/juxtaposing-pauline-boty-and-leo-tolstoy/"
     date: "13 Dec"
