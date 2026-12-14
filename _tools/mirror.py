@@ -1085,10 +1085,21 @@ def cmd_import():
         state[slug] = {"docx": os.path.basename(f), "docx_sha": sha(f), "md_sha": sha(md_path)}
         changed.append(slug)
         if is_new and not locked(f):
-            # give the new Word file its entry link and canonical name
-            os.remove(f)
+            # give the new Word file its entry link and canonical name; only remove her original once the
+            # regenerated copy exists (a failed export on 13 Dec 2026 had already deleted it)
             save_state(state)
-            cmd_export([slug], force=True)
+            target = os.path.join(DOCS, filename_for(title))
+            keep = f + ".publishing"
+            os.replace(f, keep)
+            try:
+                cmd_export([slug], force=True)
+                if os.path.exists(target):
+                    os.remove(keep)
+                else:
+                    os.replace(keep, f)
+            except Exception:
+                os.replace(keep, f)
+                raise
             state = load_state()
     save_state(state)
     print("imported: " + (", ".join(changed) if changed else "nothing"))

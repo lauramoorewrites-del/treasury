@@ -14,6 +14,8 @@ related:
     url: "/books-of-collected-recollections/"
   - title: "Hospitality as a framework for receiving art"
     url: "/hospitality-as-a-framework-for-receiving-art/"
+  - title: "Collage of Ali Smith’s Autumn"
+    url: "/collage-of-ali-smiths-autumn/"
 ---
 
 I like books that make connections, whose point seems to largely *be* about making connections.

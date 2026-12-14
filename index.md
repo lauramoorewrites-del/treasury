@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "Collage of Ali Smith’s Autumn"
+    url: "/collage-of-ali-smiths-autumn/"
+    date: "13 Dec"
   - title: "Book recommendations"
     url: "/book-recommendations/"
     date: "13 Dec"

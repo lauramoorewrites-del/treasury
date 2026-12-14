@@ -5,6 +5,9 @@ topic: "the other arts"
 permalink: /topics/the-other-arts/
 description: "Painting, music, photography, and film."
 notes:
+  - title: "Collage of Ali Smith’s Autumn"
+    url: "/collage-of-ali-smiths-autumn/"
+    date: "13 Dec"
   - title: "Digital design and typesetting inspiration"
     url: "/digital-design-and-typesetting-inspiration/"
     date: "13 Dec"
