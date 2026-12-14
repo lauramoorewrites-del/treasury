@@ -15,17 +15,17 @@ related:
     url: "/virginia-woolfs-real-life-room/"
 ---
 
-> *Nell. Why? Men think of you just as a pretty girl you mean?*
+> *Nell: Why? Men think of you just as a pretty girl you mean?*
 >
-> Pauline. No, they just find it embarrassing when you start talking about – I’ve met so many man who get slightly embarrassed – they’re a bit square probably. If you – well for instance you know there are lots of women who are intellectually cleverer than lots of men but it’s difficult for lots of men to ever accept this idea, and they often feel ‘Well anyway I’m a man and being a man is lots better than being a woman.’
+> Pauline: No, they just find it embarrassing when you start talking about – I’ve met so many man who get slightly embarrassed – they’re a bit square probably. If you – well for instance you know there are lots of women who are intellectually cleverer than lots of men but it’s difficult for lots of men to ever accept this idea, and they often feel ‘Well anyway I’m a man and being a man is lots better than being a woman.’
 >
-> *Nell. If you start talking about ideas and things they just think you’re putting it on?*
+> *Nell: If you start talking about ideas and things they just think you’re putting it on?*
 >
-> Pauline. Well, not that you’re putting it on, they just find it slightly embarrassing and you aren’t doing the right thing you know. But they have to be a bit square really to think like that.
+> Pauline: Well, not that you’re putting it on, they just find it slightly embarrassing and you aren’t doing the right thing you know. But they have to be a bit square really to think like that.
 >
-> *Nell. What do they want you to talk about?*
+> *Nell: What do they want you to talk about?*
 >
-> Pauline. I think most people want you to listen to them.
+> Pauline: I think most people want you to listen to them.
 
 — Nell Dunn, “Pauline Boty,” in [*Talking to Women*](https://bookshop.org/a/113685/9780995716216) (MacGibbon & Kee, 1965).
 
