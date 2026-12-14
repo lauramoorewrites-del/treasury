@@ -111,6 +111,27 @@
       }
       grid=null;
     }
+    /* Masonry: each item spans as many short grid rows as its height needs, so items pack without row gaps;
+       wide photos (aspect > 1.6) span two columns when there are at least three. */
+    var grids=body.querySelectorAll('.gallery-grid');
+    function layout(){
+      grids.forEach(function(g){
+        g.classList.add('masonry');
+        var cs=getComputedStyle(g), unit=parseFloat(cs.gridAutoRows)||4,
+            cols=cs.gridTemplateColumns.split(' ').filter(Boolean).length;
+        Array.prototype.forEach.call(g.children,function(it){
+          var im=it.querySelector('img');
+          it.style.gridColumn=(im&&im.naturalWidth&&cols>=3&&im.naturalWidth/im.naturalHeight>1.6)?'span 2':'';
+        });
+        Array.prototype.forEach.call(g.children,function(it){
+          it.style.gridRowEnd='auto';
+          var h=it.getBoundingClientRect().height+parseFloat(getComputedStyle(it).marginBottom||0);
+          it.style.gridRowEnd='span '+Math.ceil(h/unit);
+        });
+      });
+    }
+    body.querySelectorAll('.gallery-grid img').forEach(function(im){ if(!im.complete) im.addEventListener('load',layout); });
+    window.addEventListener('resize',layout); layout();
   })();
   </script>
   <script>

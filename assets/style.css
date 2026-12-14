@@ -199,6 +199,9 @@ footer{ max-width: var(--measure-read); width: 100%; margin: 0 auto;
 .gallery-grid{ display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 1.6rem 1.3rem;
   margin: 1.8rem 0 2.2rem; }
 .gallery-grid figure{ margin: 0; }
+.gallery-grid.masonry{ grid-auto-rows: 4px; row-gap: 0; grid-auto-flow: dense; align-items: start; }
+.gallery-grid.masonry > *{ margin-bottom: 1.5rem; }
+.gallery-grid.masonry .quote-card{ min-height: 0; margin: 0 0 1.5rem; }
 .gallery-grid figure a{ border: 0; display: block; }
 .gallery-grid img{ display: block; width: 100%; height: auto; background: var(--card); }
 .gallery-grid figcaption{ margin-top: 0.5rem; font-size: 0.8rem; line-height: 1.4; color: var(--ink); }
