@@ -78,20 +78,38 @@
     <p>&copy; Laura Cecile Moore</p>
   </footer>
   <script>
-  /* Gallery entries: pair each image paragraph with the caption paragraph after it, group runs into a grid. */
+  /* Gallery entries: pair each image paragraph with the caption paragraph after it, and turn quotations placed
+     among the photos into cream quotation cards (the dash line under a quotation becomes the card's citation).
+     Runs of figures and cards are grouped into a grid. */
   (function(){
     var body=document.querySelector('.card.gallery .body-content'); if(!body) return;
+    function isImg(el){ return el&&el.tagName==='P'&&el.querySelector('img')&&el.textContent.trim()===''; }
+    function isCite(el){ return el&&el.tagName==='P'&&/^\s*[\u2014\u2013]/.test(el.textContent); }
     var kids=Array.prototype.slice.call(body.children), grid=null;
+    function ensureGrid(before){ if(!grid){ grid=document.createElement('div'); grid.className='gallery-grid'; body.insertBefore(grid,before); } }
     for(var i=0;i<kids.length;i++){
-      var el=kids[i], img=el.tagName==='P'&&el.children.length===1&&el.querySelector('img')&&el.textContent.trim()===''?el.querySelector('img'):null;
-      if(!img){ grid=null; continue; }
-      if(!grid){ grid=document.createElement('div'); grid.className='gallery-grid'; body.insertBefore(grid,el); }
-      var fig=document.createElement('figure'), a=document.createElement('a'); a.href=img.getAttribute('src'); a.appendChild(img); fig.appendChild(a);
-      var next=kids[i+1];
-      if(next&&next.tagName==='P'&&!next.querySelector('img')&&!next.classList.contains('attribution')){
-        var cap=document.createElement('figcaption'); cap.innerHTML=next.innerHTML; fig.appendChild(cap); next.remove(); i++;
+      var el=kids[i];
+      if(isImg(el)){
+        ensureGrid(el);
+        var img=el.querySelector('img'), fig=document.createElement('figure'), a=document.createElement('a');
+        a.href=img.getAttribute('src'); a.appendChild(img); fig.appendChild(a);
+        var next=kids[i+1];
+        if(next&&next.tagName==='P'&&!isImg(next)&&!isCite(next)){
+          var cap=document.createElement('figcaption'); cap.innerHTML=next.innerHTML; fig.appendChild(cap); next.remove(); i++;
+        }
+        el.remove(); grid.appendChild(fig); continue;
       }
-      el.remove(); grid.appendChild(fig);
+      if(el.tagName==='BLOCKQUOTE'){
+        var after=kids[i+1], citeEl=isCite(after)?after:null, beyond=kids[i+(citeEl?2:1)];
+        if(grid||isImg(beyond)){
+          ensureGrid(el);
+          var card=document.createElement('figure'); card.className='quote-card';
+          while(el.firstChild) card.appendChild(el.firstChild);
+          if(citeEl){ var c=document.createElement('cite'); c.innerHTML=citeEl.innerHTML.replace(/^\s*[\u2014\u2013]\s*/,''); card.appendChild(c); citeEl.remove(); i++; }
+          el.remove(); grid.appendChild(card); continue;
+        }
+      }
+      grid=null;
     }
   })();
   </script>
