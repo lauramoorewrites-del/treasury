@@ -8,8 +8,8 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
-  - title: "Juxtaposing Pauline Boty and Lev Tolstoy"
-    url: "/juxtaposing-pauline-boty-and-lev-tolstoy/"
+  - title: "Juxtaposing Pauline Boty and Leo Tolstoy"
+    url: "/juxtaposing-pauline-boty-and-leo-tolstoy/"
     date: "13 Dec"
   - title: "Collage of Ali Smith’s Autumn"
     url: "/collage-of-ali-smiths-autumn/"

@@ -15,8 +15,8 @@ related:
     url: "/on-how-readers-make-the-book/"
   - title: "Digital design and typesetting inspiration"
     url: "/digital-design-and-typesetting-inspiration/"
-  - title: "Juxtaposing Pauline Boty and Lev Tolstoy"
-    url: "/juxtaposing-pauline-boty-and-lev-tolstoy/"
+  - title: "Juxtaposing Pauline Boty and Leo Tolstoy"
+    url: "/juxtaposing-pauline-boty-and-leo-tolstoy/"
 ---
 
 ![Pauline Boty with Scandal 63 photo by Michael Ward (1964)]({{ "/assets/images/collage-of-ali-smiths-autumn-046d45b4.jpg" | relative_url }})

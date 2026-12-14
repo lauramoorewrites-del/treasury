@@ -1,7 +1,7 @@
 ---
 layout: default
 id: 124
-title: "Juxtaposing Pauline Boty and Lev Tolstoy"
+title: "Juxtaposing Pauline Boty and Leo Tolstoy"
 created: "13 December 2026"
 layout_class: pair
 updated: "13 December 2026"
