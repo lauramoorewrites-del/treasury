@@ -14,8 +14,6 @@ related:
     url: "/critics-on-what-makes-art-great/"
   - title: "Hospitality as a framework for receiving art"
     url: "/hospitality-as-a-framework-for-receiving-art/"
-  - title: "The functions of art"
-    url: "/the-functions-of-art/"
 ---
 
 > However arrogant this may sound, I want to suggest two propositions. The first one is that the poets (by which I mean all artists) are finally the only people who know the truth about us. Soldiers don’t. Statesmen don’t. Priests don’t. Union leaders don’t. Only poets.

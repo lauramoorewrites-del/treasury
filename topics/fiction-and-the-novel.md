@@ -5,9 +5,6 @@ topic: "fiction and the novel"
 permalink: /topics/fiction-and-the-novel/
 description: "Character, truth, and the novel's claims on reality."
 notes:
-  - title: "The functions of art"
-    url: "/the-functions-of-art/"
-    date: "14 Dec"
   - title: "The idea that certain writing is constrained by gender"
     url: "/the-idea-that-certain-writing-is-constrained-by-gender/"
     date: "14 Dec"

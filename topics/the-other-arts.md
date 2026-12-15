@@ -5,9 +5,6 @@ topic: "the other arts"
 permalink: /topics/the-other-arts/
 description: "Painting, music, photography, and film."
 notes:
-  - title: "The functions of art"
-    url: "/the-functions-of-art/"
-    date: "14 Dec"
   - title: "Collage of Ali Smith’s Autumn"
     url: "/collage-of-ali-smiths-autumn/"
     date: "13 Dec"
