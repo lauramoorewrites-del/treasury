@@ -8,8 +8,8 @@ topics: [writers’ lives, craft and practice, somerset maugham]
 related:
   - title: "Writers who discount the importance of inspiration to their work"
     url: "/writers-who-discount-inspiration/"
-  - title: "Virginia Woolf’s real-life room"
-    url: "/virginia-woolfs-real-life-room/"
+  - title: "Virginia Woolf’s real-life rooms"
+    url: "/virginia-woolfs-real-life-rooms/"
   - title: "Creators who began late"
     url: "/creators-who-began-late/"
   - title: "The practice of keeping notebooks"

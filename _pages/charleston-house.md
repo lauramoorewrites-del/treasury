@@ -8,8 +8,8 @@ topics: [writers’ lives, style]
 related:
   - title: "My favorite house tours"
     url: "/my-favorite-house-tours/"
-  - title: "Virginia Woolf’s real-life room"
-    url: "/virginia-woolfs-real-life-room/"
+  - title: "Virginia Woolf’s real-life rooms"
+    url: "/virginia-woolfs-real-life-rooms/"
   - title: "Creators who began late"
     url: "/creators-who-began-late/"
   - title: "What individual literary style consists of"

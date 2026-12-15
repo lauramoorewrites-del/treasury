@@ -11,8 +11,8 @@ related:
     url: "/collage-of-ali-smiths-autumn/"
   - title: "Louisa May Alcott and Bronson Alcott and gender nonconformity"
     url: "/louisa-may-alcott/"
-  - title: "Virginia Woolf’s real-life room"
-    url: "/virginia-woolfs-real-life-room/"
+  - title: "Virginia Woolf’s real-life rooms"
+    url: "/virginia-woolfs-real-life-rooms/"
   - title: "The idea that certain writing is constrained by gender"
     url: "/the-idea-that-certain-writing-is-constrained-by-gender/"
 ---

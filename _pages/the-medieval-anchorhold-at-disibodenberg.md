@@ -8,8 +8,8 @@ topics: [the medieval, religion, hildegard of bingen]
 related:
   - title: "My theory of art and craft"
     url: "/my-theory-of-art-and-craft/"
-  - title: "Virginia Woolf’s real-life room"
-    url: "/virginia-woolfs-real-life-room/"
+  - title: "Virginia Woolf’s real-life rooms"
+    url: "/virginia-woolfs-real-life-rooms/"
   - title: "On hevel and vanity"
     url: "/on-hevel-and-vanity/"
 ---

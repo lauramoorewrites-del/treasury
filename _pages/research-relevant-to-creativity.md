@@ -8,8 +8,8 @@ topics: [science, craft and practice]
 related:
   - title: "Writing as a physical practice"
     url: "/writing-as-a-physical-practice/"
-  - title: "Virginia Woolf’s real-life room"
-    url: "/virginia-woolfs-real-life-room/"
+  - title: "Virginia Woolf’s real-life rooms"
+    url: "/virginia-woolfs-real-life-rooms/"
   - title: "List of people with sensitivity to sound"
     url: "/people-with-sensitivity-to-sound/"
   - title: "Creators and scientists who had insights that emerged fully formed"

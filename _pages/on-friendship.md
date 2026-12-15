@@ -10,8 +10,8 @@ related:
     url: "/famous-collections-of-private-correspondence/"
   - title: "On the difficulty of knowing oneself"
     url: "/on-the-difficulty-of-knowing-oneself/"
-  - title: "Virginia Woolf’s real-life room"
-    url: "/virginia-woolfs-real-life-room/"
+  - title: "Virginia Woolf’s real-life rooms"
+    url: "/virginia-woolfs-real-life-rooms/"
   - title: "Books that collect other people’s recollections about a historical figure"
     url: "/books-of-collected-recollections/"
 ---

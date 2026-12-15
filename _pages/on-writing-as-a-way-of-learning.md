@@ -12,8 +12,8 @@ related:
     url: "/writing-as-a-physical-practice/"
   - title: "On projects as grown-up play"
     url: "/on-projects-as-grown-up-play/"
-  - title: "Virginia Woolf’s real-life room"
-    url: "/virginia-woolfs-real-life-room/"
+  - title: "Virginia Woolf’s real-life rooms"
+    url: "/virginia-woolfs-real-life-rooms/"
 ---
 
 > I get my education in public by writing about things that, until I actually do write about them, I don’t already really know all that much about. I read up, I think through, I write out, and, the hope is, at the end I am a bit smarter about the subject under study.
