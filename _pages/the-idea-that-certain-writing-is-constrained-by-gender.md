@@ -28,7 +28,7 @@ Can certain kinds of literary writing be produced only by one gender or another?
 
 <p class="fleuron" aria-hidden="true">❧</p>
 
-Comments on my Ferrante essay, [“Elena Ferrante and the people who vouched for her,”](https://www.strangeclarity.com/p/elena-ferrante-and-the-people-who) *Strange Clarity* (2026), reflect interestingly on this debate. The commenters take different sides.
+Comments on my Ferrante essay, [“Elena Ferrante and the people who vouched for her,”](https://www.strangeclarity.com/p/elena-ferrante-and-the-people-who) *Strange Clarity* (2026), reflect on this debate. The commenters take different sides.
 
 > I am a man and I felt that from the beginning, reading the novels, this is not a woman writing about women, it felt like a man, no evidence, just a feeling
 
