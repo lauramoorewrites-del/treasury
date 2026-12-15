@@ -15,6 +15,8 @@ related:
 figuring_out:
   - "Was Jerome's choice of vanitas a genuine mistranslation, or a deliberate interpretive move?"
   - "What other biblical concepts drifted this far through successive translation?"
+  - title: "The functions of art"
+    url: "/the-functions-of-art/"
 ---
 
 I contributed this Substack [Note](https://substack.com/@strangeclarity/note/c-278092972?r=emcf2&utm_source=notes-share-action&utm_medium=web) to a discussion of the curiosities of Biblical translation:
