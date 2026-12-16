@@ -3,7 +3,7 @@ layout: default
 id: 77
 title: "My theory of art and craft"
 created: "17 September 2026"
-updated: "14 November 2026"
+updated: "16 December 2026"
 topics: [inspiration, craft and practice, drive and compulsion, virginia woolf, hildegard of bingen]
 related:
   - title: "Conceptions of the source of creativity"
@@ -65,6 +65,14 @@ Some reports of Ryokan distinguish his artistry from mere craftsmanship (upholdi
 > What a pity, dear youth, who lives quietly writing poetry. You follow the forms of the Han and Tang dynasties and copy contemporary styles. Carefully you craft lines sprinkled with novelty. But what good are your efforts if you don't express what is deep in your heart?
 
 — Kazuaki Tanahashi, *Sky Above, Great Wind: The Life and Poetry of Zen Master Ryokan* (Shambhala, 2013).
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+### Charlotte Brontë
+
+> When authors write best . . . an influence seems to waken in them which becomes their master—which will have its own way—putting out of view all behests but its own, dictating certain words and insisting on their being used, whether vehement or measured in their nature, new moulding characters, giving unthought-of turns to incidents, rejecting carefully elaborated old ideas, and suddenly creating and adopting new ones. Is it not so? And should we try to counteract this influence? Can we indeed counteract it?
+
+— Charlotte Brontë, letter to G. H. Lewes, 12 January 1848, in Elizabeth Gaskell, [*The Life of Charlotte Brontë*](https://www.gutenberg.org/ebooks/1700) (1857), vol. 2, ch. 2.
 
 <p class="fleuron" aria-hidden="true">❧</p>
 

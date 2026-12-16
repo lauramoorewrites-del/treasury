@@ -7,7 +7,7 @@ description: "The pressure to make, its relief, and what happens when the drive 
 notes:
   - title: "My theory of art and craft"
     url: "/my-theory-of-art-and-craft/"
-    date: "14 Nov"
+    date: "16 Dec"
   - title: "The apple tree as a metaphor for overflowing ideas"
     url: "/the-apple-tree-as-a-metaphor-for-overflowing-ideas/"
     date: "29 Oct"

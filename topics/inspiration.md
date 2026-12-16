@@ -7,7 +7,7 @@ description: "Where creative work comes from: accounts of ideas that arrive unbi
 notes:
   - title: "My theory of art and craft"
     url: "/my-theory-of-art-and-craft/"
-    date: "14 Nov"
+    date: "16 Dec"
   - title: "On the value of ignorance"
     url: "/on-the-value-of-ignorance/"
     date: "31 Oct"
