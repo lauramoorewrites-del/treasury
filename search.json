@@ -1,0 +1,6 @@
+---
+layout: null
+permalink: /search.json
+sitemap: false
+---
+{% assign coll = site.collections | where: "label", "pages" | first %}[{% for d in coll.docs %}{% unless d.layout == null %}{"t":{{ d.title | jsonify }},"u":{{ d.url | relative_url | jsonify }},"g":{{ d.topics | join: ", " | jsonify }},"d":{{ d.updated | jsonify }},"x":{{ d.content | markdownify | strip_html | normalize_whitespace | jsonify }}}{% unless forloop.last %},{% endunless %}{% endunless %}{% endfor %}]

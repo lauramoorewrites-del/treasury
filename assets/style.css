@@ -230,6 +230,20 @@ footer{ max-width: var(--measure-read); width: 100%; margin: 0 auto;
   .card.pair .body-content > p, .card.pair .body-content > ul{ max-width: var(--measure-read); }
 }
 
+/* search (search.html + search.json; box on the homepage, link in page headers) */
+.search-form{ margin: 1.6rem 0 0.4rem; }
+.search-input{ width: 100%; font: inherit; font-size: 1rem; color: var(--ink); background: transparent;
+  border: 0; border-bottom: 1px solid color-mix(in srgb, var(--muted) 45%, transparent); padding: 0.35rem 0; border-radius: 0; }
+.search-input::placeholder{ color: var(--muted); font-style: italic; opacity: 0.8; }
+.search-input:focus{ outline: none; border-bottom-color: var(--accent); }
+.header-search{ float: right; font-style: italic; font-size: 0.9rem; }
+.search-status{ font-style: italic; color: var(--muted); font-size: 0.9rem; margin: 0.8rem 0 1.2rem; }
+.body-content ul.search-results{ margin: 0; }
+.body-content ul.search-results li{ padding-left: 0; margin: 0 0 1.2rem; }
+.body-content ul.search-results li::before{ content: none; }
+.search-snippet{ margin: 0.2rem 0 0; font-size: 0.85rem; line-height: 1.45; color: var(--muted-ink); }
+.search-snippet mark{ background: color-mix(in srgb, var(--ornament) 30%, transparent); color: inherit; padding: 0 0.05em; }
+
 /* footnotes and sidenotes. Kramdown renders [^n] as sup.footnote refs plus div.footnotes; the layout script
    copies each note into a span.sidenote beside its reference. Wide screens show the margin notes and hide the
    list; narrow screens (and no-JS) keep the list at the foot of the entry. */

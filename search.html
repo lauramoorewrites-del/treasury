@@ -1,0 +1,59 @@
+---
+layout: default
+title: "Search"
+permalink: /search/
+sitemap: false
+---
+<form class="search-form" action="{{ '/search/' | relative_url }}" method="get" role="search">
+  <input class="search-input" type="search" name="q" id="search-q" placeholder="Search entries, quotations, sources…" autocomplete="off" aria-label="Search Thought Binder">
+</form>
+<p class="search-status" id="search-status" aria-live="polite"></p>
+<ul class="search-results" id="search-results"></ul>
+<script>
+(function(){
+  var input=document.getElementById('search-q'), out=document.getElementById('search-results'), status=document.getElementById('search-status');
+  var docs=null, timer=null;
+  function norm(s){ return (s||'').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[‘’]/g,"'").replace(/[“”]/g,'"'); }
+  function esc(s){ return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];}); }
+  function clean(s){ return s.replace(/\{\{[^}]*\}\}/g,'').replace(/[*_>#]+/g,' ').replace(/\s+/g,' ').trim(); }
+  function snippet(text, terms){
+    var n=norm(text), pos=-1;
+    terms.forEach(function(t){ var i=n.indexOf(t); if(i>=0&&(pos<0||i<pos)) pos=i; });
+    if(pos<0) return esc(text.slice(0,180))+(text.length>180?'…':'');
+    var a=Math.max(0,pos-80), b=Math.min(text.length,pos+180), s=text.slice(a,b), ns=norm(s), html='', last=0, marks=[];
+    terms.forEach(function(t){ var i=0; while((i=ns.indexOf(t,i))>=0){ marks.push([i,i+t.length]); i+=t.length; } });
+    marks.sort(function(x,y){return x[0]-y[0];});
+    marks.forEach(function(m){ if(m[0]<last) return; html+=esc(s.slice(last,m[0]))+'<mark>'+esc(s.slice(m[0],m[1]))+'</mark>'; last=m[1]; });
+    html+=esc(s.slice(last));
+    return (a>0?'…':'')+html+(b<text.length?'…':'');
+  }
+  function run(){
+    var q=input.value.trim(), terms=norm(q).split(/\s+/).filter(Boolean);
+    history.replaceState(null,'',q?('?q='+encodeURIComponent(q)):location.pathname);
+    out.innerHTML='';
+    if(!terms.length){ status.textContent=''; return; }
+    var hits=[];
+    docs.forEach(function(d){
+      var T=norm(d.t), G=norm(d.g), X=norm(d.x), score=0, ok=true;
+      terms.forEach(function(t){
+        var inT=T.indexOf(t)>=0, inG=G.indexOf(t)>=0, c=X.split(t).length-1;
+        if(!inT&&!inG&&!c) ok=false;
+        score+=(inT?20:0)+(inG?8:0)+Math.min(c,10);
+      });
+      if(ok) hits.push([score,d]);
+    });
+    hits.sort(function(a,b){return b[0]-a[0];});
+    status.textContent=hits.length?(hits.length+' '+(hits.length===1?'entry':'entries')):'No entries found.';
+    hits.forEach(function(h){
+      var d=h[1], li=document.createElement('li');
+      li.innerHTML='<a href="'+d.u+'">'+esc(d.t)+'</a><p class="search-snippet">'+snippet(clean(d.x),terms)+'</p>';
+      out.appendChild(li);
+    });
+  }
+  fetch('{{ "/search.json" | relative_url }}').then(function(r){return r.json();}).then(function(j){
+    docs=j; var q=new URLSearchParams(location.search).get('q'); if(q){ input.value=q; } run();
+  });
+  input.addEventListener('input',function(){ clearTimeout(timer); timer=setTimeout(function(){ if(docs) run(); },150); });
+  input.focus();
+})();
+</script>
