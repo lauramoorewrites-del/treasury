@@ -3,7 +3,7 @@ layout: default
 id: 56
 title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
 created: "29 July 2026"
-updated: "26 October 2026"
+updated: "16 December 2026"
 topics: [taste and judgment, criticism, george eliot, zadie smith, somerset maugham]
 related:
   - title: "Epidemic of suggestion of the literary kind"
@@ -18,7 +18,7 @@ related:
     url: "/the-nature-of-the-critics-influence/"
 ---
 
-In a piece I'm submitting, I talk about borrowed vision. What I mean is what is described in the excerpts below.
+In an essay I’m currently working on, I talk about borrowed vision. What I mean is what is described in the excerpts below.
 
 > Most readers who are likely to be really influenced by writing above the common order will find that special aspect an added reason for interest and study, and I dare say you have long seen, as I am beginning to see with new clearness, that if a book which has any sort of exquisiteness happens also to be a popular, widely circulated book, its power over the social mind for any good is, after all, due to its reception by a few appreciative natures, and is the slow result of radiation from that narrow circle. I mean, that you can affect a few souls, and that each of these in turn may affect a few more, but that no exquisite book tells properly and directly on a multitude, however largely it may be spread by type and paper.
 
@@ -35,6 +35,12 @@ In a piece I'm submitting, I talk about borrowed vision. What I mean is what is 
 > I do not know what is meant by abstract beauty. The beautiful is that which excites the aesthetic sense in the artist. What is beautiful to an artist to-day will be beautiful to all and sundry in ten years. Not so many years ago everyone would have said that nothing was more hideous than factory chimneys with black smoke belching from them; but certain artists discovered in them a decorative quality and painted them; they were laughed at at first, but little by little people saw beauty in their pictures and then looking at what they had painted saw beauty there too. It does not now require great perspicacity to receive as great a thrill of delight from a factory with its chimneys as from a green field with its flowers.
 
 — W. Somerset Maugham, entry for 1896, [*A Writer’s Notebook*](https://bookshop.org/a/113685/9780307473196) (Heinemann, 1949).
+
+The shadow side of borrowed vision is the [epidemic of suggestion](/epidemic-of-suggestion-of-the-literary-kind/) (a coinage borrowed from Tolstoy). Where borrowed vision is learning to see a work through another’s eyes, the “epidemic of suggestion” points to a kind of pretense or deception, where the force of another’s opinion lulls you into believing it to be your own. Margaret Kennedy’s account of Jane Austen’s ascent (she was disliked by the Victorians) suggests elements of both. There were a few visionaries who proclaimed her merit, but their stature and authority invested the public with a false sense of historical consensus, suggesting a kind of persuasive power:
+
+> But, in spite of all this, she was quietly making her way up the hill, not on the strength of public acclamation, but carried there by the insistence of certain individuals who went on declaring, for generation after generation, that she was great. These individuals were men of such weight and importance that the cumulative effect of their opinion came to be accepted. There was no ceremony of literary canonisation; there never is. But, one after another, some of the best minds in each decade spoke up for her, and the day arrived when the public found itself believing that she had always been at the top.
+
+— Margaret Kennedy, *Jane Austen* (Arthur Barker, 1950), p. 95.
 
 Negative reviews, what I call door-slams, hold persuasive power too:
 
