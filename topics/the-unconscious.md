@@ -5,9 +5,12 @@ topic: "the unconscious"
 permalink: /topics/the-unconscious/
 description: "Thought that happens below awareness, and how it has been conceived."
 notes:
+  - title: "The unconscious mind at work when problems are set aside"
+    url: "/the-unconscious-mind-at-work-when-problems-are-set-aside/"
+    date: "18 Dec"
   - title: "Unconscious thought and creativity"
     url: "/unconscious-thought-and-creativity/"
-    date: "5 Oct"
+    date: "18 Dec"
   - title: "Book: The Unconscious of Thought in Leibniz, Spinoza, and Hume, by Gil Morejón"
     url: "/the-unconscious-of-thought/"
     date: "27 Jun"

@@ -5,6 +5,9 @@ topic: "reading"
 permalink: /topics/reading/
 description: "Habits of reading, forgetting, and reading other writers."
 notes:
+  - title: "The unconscious mind at work when problems are set aside"
+    url: "/the-unconscious-mind-at-work-when-problems-are-set-aside/"
+    date: "18 Dec"
   - title: "The sensibilities of writers and readers"
     url: "/the-sensibilities-of-writers-and-readers/"
     date: "18 Dec"
