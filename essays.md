@@ -8,6 +8,7 @@ A growing collection of self-published essays is on [Strange Clarity](https://ww
 
 **2026**
 
+- [Eyes, mouth, hands, and feet](https://www.strangeclarity.com/p/eyes-mouth-hands-and-feet) (Dec 2026)
 - [The tyranny of good taste](https://www.strangeclarity.com/p/the-tyranny-of-good-taste) (Dec 2026)
 - [Being fallow in New York](https://www.strangeclarity.com/p/being-fallow-in-new-york) (Nov 2026)
 - [The censor at school, the censor at bedtime](https://www.strangeclarity.com/p/the-censor-at-school-the-censor-at) (Oct 2026)

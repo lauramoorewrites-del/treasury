@@ -6,8 +6,6 @@ created: "5 October 2026"
 updated: "5 October 2026"
 topics: [inspiration, the unconscious, virginia woolf]
 related:
-  - title: "Unconscious thought"
-    url: "/unconscious-thought/"
   - title: "My theory of art and craft"
     url: "/my-theory-of-art-and-craft/"
   - title: "Creators and scientists who had insights that emerged fully formed"

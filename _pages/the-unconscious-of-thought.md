@@ -6,8 +6,6 @@ created: "27 June 2026"
 updated: "27 June 2026"
 topics: [the unconscious, philosophy, leibniz]
 related:
-  - title: "Unconscious thought"
-    url: "/unconscious-thought/"
   - title: "Talking about a latent conceptual presence"
     url: "/talking-about-a-latent-conceptual-presence/"
   - title: "The stuff of consciousness (what it’s made of)"
