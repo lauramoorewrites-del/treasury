@@ -6,8 +6,8 @@ created: "25 July 2026"
 updated: "25 July 2026"
 topics: [style, zadie smith]
 related:
-  - title: "The sensibilities of writers"
-    url: "/the-sensibility-of-writers/"
+  - title: "The sensibilities of writers and readers"
+    url: "/the-sensibilities-of-writers-and-readers/"
   - title: "Zadie Smith’s theories of fiction and writing"
     url: "/zadie-smiths-theories-of-fiction-and-writing/"
   - title: "When another’s writing obstructs your own"

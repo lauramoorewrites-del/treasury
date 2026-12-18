@@ -4,6 +4,9 @@ title: "Virginia Woolf"
 topic: "virginia woolf"
 permalink: /topics/virginia-woolf/
 notes:
+  - title: "The sensibilities of writers and readers"
+    url: "/the-sensibilities-of-writers-and-readers/"
+    date: "18 Dec"
   - title: "Authors who disliked or didn’t understand other authors’ works"
     url: "/novelists-on-works-they-dislike/"
     date: "17 Dec"

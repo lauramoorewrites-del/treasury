@@ -12,8 +12,8 @@ related:
     url: "/conceptions-of-the-source-of-creativity/"
   - title: "The style of portrait artist Michael Shane Neal"
     url: "/the-style-of-portrait-artist-michael-shane-neal/"
-  - title: "The sensibilities of writers"
-    url: "/the-sensibility-of-writers/"
+  - title: "The sensibilities of writers and readers"
+    url: "/the-sensibilities-of-writers-and-readers/"
   - title: "What individual literary style consists of"
     url: "/what-individual-literary-style-consists-of/"
 ---

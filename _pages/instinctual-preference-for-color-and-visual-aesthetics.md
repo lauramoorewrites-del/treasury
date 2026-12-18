@@ -6,8 +6,8 @@ created: "17 September 2026"
 updated: "17 September 2026"
 topics: [perception, taste and judgment, virginia woolf]
 related:
-  - title: "The sensibilities of writers"
-    url: "/the-sensibility-of-writers/"
+  - title: "The sensibilities of writers and readers"
+    url: "/the-sensibilities-of-writers-and-readers/"
   - title: "Averted vision, a technique for seeing in astronomy"
     url: "/averted-vision/"
   - title: "Visual perception"

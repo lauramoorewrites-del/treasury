@@ -5,6 +5,9 @@ topic: "style"
 permalink: /topics/style/
 description: "What individual style consists of, and how it forms, constrains, and is shaped by others' styles."
 notes:
+  - title: "The sensibilities of writers and readers"
+    url: "/the-sensibilities-of-writers-and-readers/"
+    date: "18 Dec"
   - title: "Digital design and typesetting inspiration"
     url: "/digital-design-and-typesetting-inspiration/"
     date: "13 Dec"
@@ -32,9 +35,6 @@ notes:
   - title: "Zadie Smith’s theories of fiction and writing"
     url: "/zadie-smiths-theories-of-fiction-and-writing/"
     date: "25 Jul"
-  - title: "The sensibilities of writers"
-    url: "/the-sensibility-of-writers/"
-    date: "24 Jul"
 see_also:
   - title: "inspiration"
     url: "/topics/inspiration/"
