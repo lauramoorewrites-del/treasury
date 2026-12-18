@@ -6,8 +6,8 @@ created: "26 October 2026"
 updated: "26 October 2026"
 topics: [reading, taste and judgment, virginia woolf]
 related:
-  - title: "On recognition of the truth"
-    url: "/on-recognition-of-the-truth/"
+  - title: "On recognition of what’s true"
+    url: "/on-recognition-of-whats-true/"
   - title: "Woolf on reading other writers"
     url: "/woolf-on-reading-other-writers/"
   - title: "Authors who disliked or didn’t understand other authors’ works"

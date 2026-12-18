@@ -14,8 +14,8 @@ related:
     url: "/critics-claims-of-objectivity/"
   - title: "On the limits of truth-telling"
     url: "/on-the-limits-of-truth-telling/"
-  - title: "On recognition of the truth"
-    url: "/on-recognition-of-the-truth/"
+  - title: "On recognition of what’s true"
+    url: "/on-recognition-of-whats-true/"
   - title: "Jacques Rancière’s critiques of labor history and their broader applicability"
     url: "/jacques-rancieres-critiques-of-labor-history-and-their-broader-applicability/"
 ---
