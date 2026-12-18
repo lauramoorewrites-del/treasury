@@ -11,7 +11,7 @@ notes:
   - title: "List of essays where lack of clarity is argued as gatekeeping"
     url: "/lack-of-clarity-as-gatekeeping/"
     date: "26 Oct"
-  - title: "On recognition of what’s true"
+  - title: "On the recognition of what’s true"
     url: "/on-recognition-of-whats-true/"
     date: "24 Oct"
   - title: "Zadie Smith’s theories of fiction and writing"

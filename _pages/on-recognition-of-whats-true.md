@@ -1,7 +1,7 @@
 ---
 layout: default
 id: 100
-title: "On recognition of what’s true"
+title: "On the recognition of what’s true"
 created: "24 October 2026"
 updated: "24 October 2026"
 topics: [ways of knowing, the essay, reading]

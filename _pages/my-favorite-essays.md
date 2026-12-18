@@ -14,7 +14,7 @@ related:
     url: "/strange-ways-of-pursuing-artistic-inspiration/"
   - title: "List of essays where lack of clarity is argued as gatekeeping"
     url: "/lack-of-clarity-as-gatekeeping/"
-  - title: "On recognition of what’s true"
+  - title: "On the recognition of what’s true"
     url: "/on-recognition-of-whats-true/"
 ---
 

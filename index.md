@@ -170,7 +170,7 @@ recent:
   - title: "The nature of the critic’s influence"
     url: "/the-nature-of-the-critics-influence/"
     date: "26 Oct"
-  - title: "On recognition of what’s true"
+  - title: "On the recognition of what’s true"
     url: "/on-recognition-of-whats-true/"
     date: "24 Oct"
   - title: "Research relevant to creativity"

@@ -14,7 +14,7 @@ related:
     url: "/an-inability-to-remember-the-specifics/"
   - title: "Epidemic of suggestion of the literary kind"
     url: "/epidemic-of-suggestion-of-the-literary-kind/"
-  - title: "On recognition of what’s true"
+  - title: "On the recognition of what’s true"
     url: "/on-recognition-of-whats-true/"
 ---
 
