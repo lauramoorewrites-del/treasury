@@ -3,7 +3,7 @@ layout: default
 id: 77
 title: "My theory of art and craft"
 created: "17 September 2026"
-updated: "16 December 2026"
+updated: "21 December 2026"
 topics: [inspiration, craft and practice, drive and compulsion, virginia woolf, hildegard of bingen]
 related:
   - title: "Conceptions of the source of creativity"
@@ -19,6 +19,24 @@ related:
 ---
 
 I've written an essay, published in [*The Philosopher*](https://www.thephilosopher1923.org/product-page/autumn-2026) (Autumn 2026), that proposes a new framework for distinguishing art and craft: "I use *art* to name a mode of making that originates in felt necessity, and *craft* to name a mode that originates in deliberate intention." My framework proceeds from creators' accounts, some of which I mention in the essay. Here are more.
+
+# Both modes
+
+Some creators describe both modes in one place (which I find exciting).
+
+### Tchaikovsky
+
+> You want to know my methods of composing? Do you know, dear friend, that it is very difficult to give a satisfactory answer to your question, because the circumstances under which a new work comes into the world vary considerably in each case.
+>
+> First, I must divide my works into two categories, for this is important in trying to explain my methods.
+>
+> (1) Works which I compose on my own initiative — that is to say, from an invincible inward impulse.
+>
+> (2) Works which are inspired by external circumstances: the wish of a friend, or a publisher, and *commissioned* works.
+>
+> Here I should add experience has taught me that the intrinsic value of a work has nothing to do with its place in one or the other of these categories. It frequently happens that a composition which owes its existence to external influences proves very successful; while one that proceeds entirely from my own initiative may, for various indirect reasons, turn out far less well.
+
+— Pyotr Ilyich Tchaikovsky, letter to Nadezhda von Meck, Kamenka, 24 June (6 July) 1878, in Modeste Tchaikovsky, [*The Life & Letters of Peter Ilich Tchaikovsky*](https://www.gutenberg.org/ebooks/45259), trans. Rosa Newmarch (John Lane, 1906).
 
 # Art
 
@@ -115,6 +133,12 @@ Alcott's famous writing "vortices" have been the subject of debate concerning wh
 — John Matteson, *Eden's Outcasts: The Story of Louisa May Alcott and Her Father* (W.W. Norton, 2007).
 
 <p class="fleuron" aria-hidden="true">❧</p>
+
+### Tchaikovsky
+
+> I was in a highly strung, emotional mood; wandered for whole days together in the forest, spent the evenings on the low-lying steppe, and at night, sitting at my open window, I listened to the solemn stillness, which was only broken at rare intervals by some vague, indefinable sound. During this fortnight, without the least effort — just as though I were under the influence of some supernatural force — I sketched out the whole of *The Tempest* overture.
+
+— Pyotr Ilyich Tchaikovsky, letter to Nadezhda von Meck, 1878, recalling a fortnight alone in the country in 1873, in the Government of Tambov, amid the steppes of South Russia; in Modeste Tchaikovsky, [*The Life & Letters of Peter Ilich Tchaikovsky*](https://www.gutenberg.org/ebooks/45259), trans. Rosa Newmarch (John Lane, 1906).
 
 ### Virginia Woolf
 

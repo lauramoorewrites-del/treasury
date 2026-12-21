@@ -6,7 +6,7 @@ permalink: /topics/hildegard-of-bingen/
 notes:
   - title: "My theory of art and craft"
     url: "/my-theory-of-art-and-craft/"
-    date: "16 Dec"
+    date: "21 Dec"
   - title: "The medieval anchorhold at Disibodenberg"
     url: "/the-medieval-anchorhold-at-disibodenberg/"
     date: "28 Jun"

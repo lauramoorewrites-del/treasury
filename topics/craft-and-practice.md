@@ -7,7 +7,7 @@ description: "The deliberate side of making: routines, techniques, tools, and th
 notes:
   - title: "My theory of art and craft"
     url: "/my-theory-of-art-and-craft/"
-    date: "16 Dec"
+    date: "21 Dec"
   - title: "Writers who didn’t like to write"
     url: "/writers-who-didnt-like-to-write/"
     date: "1 Dec"
