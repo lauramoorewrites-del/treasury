@@ -244,6 +244,18 @@ footer{ max-width: var(--measure-read); width: 100%; margin: 0 auto;
 .search-snippet{ margin: 0.2rem 0 0; font-size: 0.85rem; line-height: 1.45; color: var(--muted-ink); }
 .search-snippet mark{ background: color-mix(in srgb, var(--ornament) 30%, transparent); color: inherit; padding: 0 0.05em; }
 
+/* callout (cream panel with a marigold rule, kin to the quotation cards). Optional italic first line in
+   .callout-title. Used for the "To cite this entry" box and for entry callouts (Word style "Callout"). */
+.callout{ display: block; background: var(--card); border-left: 3px solid var(--ornament); padding: 0.9rem 1.2rem;
+  font-size: 0.9rem; line-height: 1.45; color: var(--ink); margin: 1.4rem 0 1.8rem; }
+.callout p{ margin: 0 0 0.5rem; }
+.callout p:last-child{ margin-bottom: 0; }
+.callout .callout-title, .callout p.callout-title{ display: block; font-style: italic; color: var(--muted-ink); margin-bottom: 0.3rem; }
+.cite-this{ margin-top: 2.6rem; }
+.cite-copy{ font: inherit; font-size: 0.85rem; font-style: italic; color: var(--accent); background: none; border: 0; padding: 0;
+  margin-left: 0.5em; cursor: pointer; border-bottom: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
+.cite-copy:hover{ color: var(--ink); border-color: var(--ink); }
+
 /* footnotes and sidenotes. Kramdown renders [^n] as sup.footnote refs plus div.footnotes; the layout script
    copies each note into a span.sidenote beside its reference. Wide screens show the margin notes and hide the
    list; narrow screens (and no-JS) keep the list at the foot of the entry. */

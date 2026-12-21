@@ -65,6 +65,14 @@
     </div>
     {% endif %}
 
+    {% if page.created %}
+    <aside class="callout cite-this" aria-label="How to cite this entry">
+      <span class="callout-title">To cite this entry</span>
+      <span class="cite-text">Laura Cecile Moore, “{{ page.title }},” <em>Thought Binder</em>, {{ page.url | absolute_url }}<span class="cite-accessed"></span>.</span>
+      <button class="cite-copy" type="button">Copy</button>
+    </aside>
+    {% endif %}
+
     {% if page.related %}
     <div class="related-notes">
       <div class="section-label">Related entries</div>
@@ -78,6 +86,19 @@
   <footer>
     <p>&copy; Laura Cecile Moore</p>
   </footer>
+  <script>
+  /* Citation callout: add the reader's access date and a copy-to-clipboard button. */
+  (function(){
+    var box=document.querySelector('.cite-this'); if(!box) return;
+    var M=['January','February','March','April','May','June','July','August','September','October','November','December'], d=new Date();
+    box.querySelector('.cite-accessed').textContent=' (accessed '+d.getDate()+' '+M[d.getMonth()]+' '+d.getFullYear()+')';
+    var btn=box.querySelector('.cite-copy');
+    btn.addEventListener('click',function(){
+      var t=box.querySelector('.cite-text').textContent.replace(/\s+/g,' ').trim();
+      (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){ btn.textContent='Copied'; setTimeout(function(){ btn.textContent='Copy'; },1800); },function(){ btn.textContent='Select and copy the text'; });
+    });
+  })();
+  </script>
   <script>
   /* Pair entries (front matter `layout_class: pair`): each quotation and the dash citation under it become a
      column; consecutive columns sit side by side on wide screens and stack on narrow ones. */

@@ -1,0 +1,44 @@
+---
+layout: null
+permalink: /robots.txt
+sitemap: false
+---
+# Thought Binder: search engines and AI search assistants are welcome; AI-training crawlers are not.
+
+# AI-training crawlers (blocked)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: cohere-ai
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+# Everyone else, including Googlebot, Bingbot and AI search assistants (OAI-SearchBot, ChatGPT-User,
+# Claude-SearchBot, Claude-User, PerplexityBot), may crawl.
+User-agent: *
+Allow: /
+
+Sitemap: {{ site.url }}/sitemap.xml
