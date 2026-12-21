@@ -36,7 +36,7 @@ Some creators describe both modes in one place (which I find exciting).
 >
 > Here I should add experience has taught me that the intrinsic value of a work has nothing to do with its place in one or the other of these categories. It frequently happens that a composition which owes its existence to external influences proves very successful; while one that proceeds entirely from my own initiative may, for various indirect reasons, turn out far less well.
 
-— Pyotr Ilyich Tchaikovsky, letter to Nadezhda von Meck, Kamenka, 24 June (6 July) 1878, in Modeste Tchaikovsky, [*The Life & Letters of Peter Ilich Tchaikovsky*](https://www.gutenberg.org/ebooks/45259), trans. Rosa Newmarch (John Lane, 1906).
+— Pyotr Ilyich Tchaikovsky, letter to Nadezhda von Meck, Kamenka, 24 June (6 July) 1878, in Modeste Tchaikovsky, [*The Life & Letters of Peter Ilich Tchaikovsky*](https://www.gutenberg.org/ebooks/45259), trans. Rosa Newmarch (John Lane, 1906). Note that this lengthy letter includes much more of interest than I’ve excerpted here.
 
 # Art
 
