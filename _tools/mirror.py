@@ -143,6 +143,14 @@ def taxonomy():
 def parse_blocks(body):
     """Split an entry body into typed blocks."""
     blocks = []
+    m = re.search(r'<div class="callout" markdown="1">\s*\n(.*?)\n\s*</div>', body, re.S)
+    if m:  # callouts: split the body around each one and recurse on the plain parts
+        before, inner, after = body[:m.start()], m.group(1), body[m.end():]
+        out = parse_blocks(before) if before.strip() else []
+        for para in re.split(r"\n[ \t]*\n", inner.strip("\n")):
+            out.append(("callout", " ".join(l.strip() for l in para.split("\n"))))
+        out.append(("endcallout", None))
+        return out + (parse_blocks(after) if after.strip() else [])
     chunks = re.split(r"\n[ \t]*\n", body.strip("\n"))
     prev_list_end = False
     for ch in chunks:
@@ -342,6 +350,15 @@ def build_styles(d):
     add("List Bullet Spaced", "List Bullet", after=Pt(10))
     add("Image Under Item", "List Continue")
     add("Meta", "Normal", size=Pt(9.5), after=Pt(0))
+    co = add("Callout", "Normal", size=Pt(10.5), left=Inches(0.2), after=Pt(4))
+    ppr = co.element.get_or_add_pPr()
+    if ppr.find(qn("w:shd")) is None:
+        bdr = OxmlElement("w:pBdr"); lb = OxmlElement("w:left")
+        for k, v in (("val", "single"), ("sz", "18"), ("space", "8"), ("color", "E08A3C")):
+            lb.set(qn("w:" + k), v)
+        bdr.append(lb); ppr.append(bdr)
+        shd = OxmlElement("w:shd"); shd.set(qn("w:val"), "clear"); shd.set(qn("w:color"), "auto"); shd.set(qn("w:fill"), "F4EBDD")
+        ppr.append(shd)
 
 
 def add_hyperlink(p, url):
@@ -530,6 +547,11 @@ def export_one(slug, e, path):
     def write_inline_(p, md):  # noqa: E306
         _wi(p, md, notes)
     for kind, val in parse_blocks(body_md):
+        if kind == "callout":
+            write_inline_(d.add_paragraph(style="Callout"), val)
+            continue
+        if kind == "endcallout":
+            continue
         if kind == "fleuron":
             d.add_paragraph("❧", style="Fleuron")
         elif kind == "divider":
@@ -804,6 +826,8 @@ def read_docx(path, slug_hint=None, new_image_dir=None):
             blocks.append(("divider", "---"))
         elif style.startswith("Heading") and style[-1] in "123":
             blocks.append(("h", "#" * int(style[-1]) + " " + md))
+        elif style == "Callout":
+            blocks.append(("callout", md))
         elif style == "Quote Numbered":
             blocks.append(("qlist", md))
         elif style == "Quote Bullet":
@@ -823,6 +847,12 @@ def read_docx(path, slug_hint=None, new_image_dir=None):
     for k, (kind, text) in enumerate(blocks):
         prev = blocks[k - 1][0] if k else None
         text = text.replace("\n", "\\\\\n" + ("> " if kind in ("quote", "qlist") else ""))
+        if kind == "callout":
+            opening = prev != "callout"
+            nxt = blocks[k + 1][0] if k + 1 < len(blocks) else None
+            text = ('<div class="callout" markdown="1">\n\n' if opening else "") + text + ("\n\n</div>" if nxt != "callout" else "")
+            out.append(("\n\n" if out else "") + text)
+            continue
         if kind in ("quote", "qlist"):
             text = "> " + text
             sep = ("\n" if kind == prev == "qlist" else "\n>\n") if prev in ("quote", "qlist") else "\n\n"
