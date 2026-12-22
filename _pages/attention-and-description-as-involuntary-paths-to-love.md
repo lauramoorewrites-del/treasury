@@ -22,7 +22,7 @@ What started as a theme I explored for a book review turned into the seed of a p
 
 The book was *The Aviator* by Eugene Vodolazkin. Its protagonist, Innokenty, ventures an unusual theory: “When you describe a person in a genuine way, you cannot help but love him. Even the very worst person becomes your composition: you accept him into yourself and begin feeling responsibility for him and his sins — yes, for his sins in some sense, too.”
 
-That theory gets tested in the novel (alert: major spoilers ahead). Innokenty decides to draw a portrait of Zaretsky, an ogre who had made a false report to the Soviet secret police about someone Innokenty had been close to.
+That theory gets tested in the novel (alert: spoilers ahead). Innokenty decides to draw a portrait of Zaretsky, an ogre who had made a false report to the Soviet secret police about someone Innokenty had been close to.
 
 > “I would draw Zaretsky,” he writes. “Portrait of a person mournfully bent over sausage. I would draw him compassionately rather than mockingly. If not with love then at least with pity.”
 
