@@ -3,7 +3,7 @@ layout: default
 id: 48
 title: "Hospitality as a framework for receiving art"
 created: "22 July 2026"
-updated: "22 July 2026"
+updated: "22 December 2026"
 topics: [taste and judgment, thinking tools, religion]
 related:
   - title: "The permission to criticize"
@@ -33,6 +33,22 @@ The second is a review by Sarah Ditum of Nolan's *The Odyssey*. The film's premi
 > The collapse of arts criticism and the rise of "problematics" in its place is a paradigm of that decline. In the twentieth century, the job of the arts critic was more or less to be a good host to the work they encountered. I am not saying that this rule was universally observed (the kicking has always existed, and often been ideologically motivated), but the imperative was to understand works of art on their own terms first.
 
 Ditum describes the critic as host; Hugh writes as a gracious guest: arriving as a foreigner, being received as a friend, filling his heart with more than it can hold and feeling himself "warmed" long after he left. That attitude is what Ditum argues we've lost: to be open to what we encounter in a "strange land" instead of looking at it sideways, wary of a Trojan horse.
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+> Perhaps most fancifully, Elizabeth and Jane are wont to escape the rest of the family on their home’s surprisingly pristine roof, looking past its confines toward a horizon they can’t yet reach.
+
+— Inkoo Kang, [“What Netflix’s ‘Pride and Prejudice’ Adaptation Says About the Streaming Age,”](https://www.newyorker.com/culture/on-television/every-generation-gets-the-pride-and-prejudice-it-deserves) *The New Yorker* (3 December 2026).
+
+> I climbed the three staircases, raised the trap-door of the attic, and having reached the leads, looked out afar over sequestered field and hill, and along dim sky-line—that then I longed for a power of vision which might overpass that limit; which might reach the busy world, towns, regions full of life I had heard of but never seen.
+
+— Charlotte Brontë, [*Jane Eyre*](https://www.gutenberg.org/ebooks/1260) (1847), ch. 12.
+
+> That’s from *Jane Eyre*; Jane was wont to escape to the roof to gaze out at the horizon. …
+>
+> No, what’s really happening is that Kang took the roof scenes as evidence that Alderton’s adaptation is historically unserious, that it’s “fanciful.” I saw the scenes’ potential as a sharp literary allusion. Kang almost gets there — she notes the symbolism of the wider view from the roof — but reaches instead for the unflattering explanation.
+
+— Laura Cecile Moore, [Note](https://substack.com/@strangeclarity/note/c-419597218), *Strange Clarity* (22 December 2026).
 
 ---
 

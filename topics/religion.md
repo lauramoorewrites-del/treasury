@@ -7,7 +7,7 @@ description: "Scripture, monastic life, and religious frameworks."
 notes:
   - title: "Hospitality as a framework for receiving art"
     url: "/hospitality-as-a-framework-for-receiving-art/"
-    date: "22 Jul"
+    date: "22 Dec"
   - title: "The medieval anchorhold at Disibodenberg"
     url: "/the-medieval-anchorhold-at-disibodenberg/"
     date: "28 Jun"

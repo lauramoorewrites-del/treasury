@@ -3,7 +3,7 @@ layout: default
 id: 125
 title: "The idea that certain writing is constrained by gender"
 created: "14 December 2026"
-updated: "14 December 2026"
+updated: "22 December 2026"
 topics: [gender, fiction and the novel]
 related:
   - title: "Juxtaposing Pauline Boty and Leo Tolstoy"
@@ -21,6 +21,14 @@ Can certain kinds of literary writing be produced only by one gender or another?
 > When *Pride and Prejudice* made its appearance, a gentleman, celebrated for his literary attainments, advised a friend of the authoress to read it, adding, with more point than gallantry, “I should like to know who is the author, for it is much too clever to have been written by a woman.”
 
 — Henry Austen, “Memoir of Miss Austen” (1833), prefixed to Bentley’s Standard Novels edition of *Sense and Sensibility*; repr. in David Gilson, “Henry Austen’s ‘Memoir of Miss Austen,’” *Persuasions* 19 (1997).
+
+> The question of authorship, therefore, can deserve a moment’s curiosity only as far as “Jane Eyre” is concerned, and though we cannot pronounce that it appertains to a real Mr. Currer Bell and to no other, yet that it appertains to a man, and not, as many assert, to a woman, we are strongly inclined to affirm. Without entering into the question whether the power of the writing be above her, or the vulgarity below her, there are, we believe, minutiae of circumstantial evidence which at once acquit the feminine hand. No woman—a lady friend, whom we are always happy to consult, assures us—makes mistakes in her own *métier*—no woman *trusses game* and garnishes dessert-dishes with the same hands, or talks of so doing in the same breath. … Even granting that these incongruities were purposely assumed, for the sake of disguising the female pen, there is nothing gained; for if we ascribe the book to a woman at all, we have no alternative but to ascribe it to one who has, for some sufficient reason, long forfeited the society of her own sex.
+
+— Elizabeth Rigby (later Lady Eastlake), review of *Vanity Fair* and *Jane Eyre*, *The Quarterly Review* (December 1848); repr. in R. Brimley Johnson, ed., [*Famous Reviews*](https://www.gutenberg.org/ebooks/11251) (Pitman, 1914).
+
+> I will tell you why I was so hurt by that review in the Edinburgh; not because its criticism was keen or its blame sometimes severe; not because its praise was stinted (for, indeed, I think you give me quite as much praise as I deserve), but because after I had said earnestly that I wished critics would judge me as an AUTHOR, not as a woman, you so roughly—I even thought so cruelly—handled the question of sex.
+
+— Charlotte Brontë, letter to G. H. Lewes, 19 January 1850, in Elizabeth Gaskell, [*The Life of Charlotte Brontë*](https://www.gutenberg.org/ebooks/1700), vol. 2 (1857), ch. 5.
 
 > A book is not an example of “women’s writing” simply because it is written by a woman. Writing may become “women’s writing” when it could not have been written by a man.
 

@@ -7,7 +7,7 @@ description: "Character, truth, and the novel's claims on reality."
 notes:
   - title: "The idea that certain writing is constrained by gender"
     url: "/the-idea-that-certain-writing-is-constrained-by-gender/"
-    date: "14 Dec"
+    date: "22 Dec"
   - title: "Book recommendations"
     url: "/book-recommendations/"
     date: "13 Dec"
