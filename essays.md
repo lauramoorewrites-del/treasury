@@ -57,13 +57,9 @@ A growing collection of self-published essays is on [Strange Clarity](https://ww
 - [What we know about genetics & autism](https://www.strangeclarity.com/p/what-we-know-about-genetics-and-autism) (Apr 2025)
 - [Field Notes #1: Extroversion, poetic license, and the basis of "good taste"](https://www.strangeclarity.com/p/field-notes-1-extroversion-poetic) (Apr 2025)
 - [Before vaccines, we blamed fairies](https://www.strangeclarity.com/p/before-vaccines-we-blamed-fairies) (Apr 2025)
-- [Artificial intelligence isn't replacing me — it's extending me](https://www.strangeclarity.com/p/artificial-intelligence-isnt-replacing) (Apr 2025)
 - [The empathy penalty: a startling study on girls, math, and social sensitivity](https://www.strangeclarity.com/p/the-empathy-penalty-what-a-startling) (Apr 2025)
 - [When you see yourself in your child — and start worrying for two](https://www.strangeclarity.com/p/when-you-see-yourself-in-your-childand) (Apr 2025)
-- [Some rules for thinking about autism](https://www.strangeclarity.com/p/some-rules-for-thinking-about-autism) (Apr 2025)
 - [Why autism gave me supersonic hearing](https://www.strangeclarity.com/p/why-autism-gave-me-supersonic-hearing) (Apr 2025)
-- [Identity labeling is useful — until it isn't](https://www.strangeclarity.com/p/identity-is-useful-until-it-isnt) (Mar 2025)
-- [Welcome to Strange Clarity](https://www.strangeclarity.com/p/welcome-to-strange-minds) (Mar 2025)
 
 For longer pieces, I pursue external publication. So far:
 - “Against Illumination” *Madrid Review*, Issue 9 (2026)
