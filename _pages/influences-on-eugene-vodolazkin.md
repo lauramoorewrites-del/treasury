@@ -12,6 +12,8 @@ related:
     url: "/cross-language-literary-translating/"
   - title: "Sensory sensitivity"
     url: "/sensory-sensitivity/"
+  - title: "Attention and description as involuntary paths to love"
+    url: "/attention-and-description-as-involuntary-paths-to-love/"
 ---
 
 From Maya Vinokour, ["What History Cannot Teach Us: A Conversation with Eugene Vodolazkin and Lisa Hayden,"](https://lareviewofbooks.org/article/what-history-cannot-teach-us-a-conversation-with-eugene-vodolazkin-and-lisa-hayden/) *Los Angeles Review of Books* (interview):

@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "Attention and description as involuntary paths to love"
+    url: "/attention-and-description-as-involuntary-paths-to-love/"
+    date: "22 Dec"
   - title: "The idea that certain writing is constrained by gender"
     url: "/the-idea-that-certain-writing-is-constrained-by-gender/"
     date: "22 Dec"

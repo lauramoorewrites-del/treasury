@@ -12,8 +12,8 @@ related:
     url: "/radiation-from-that-narrow-circle/"
   - title: "Critical Communication by Arnold Isenberg"
     url: "/critical-communication-by-arnold-isenberg/"
-  - title: "Books that unfold through connection-making"
-    url: "/books-that-makes-connections/"
+  - title: "Attention and description as involuntary paths to love"
+    url: "/attention-and-description-as-involuntary-paths-to-love/"
   - title: "Artists’ belief in their own primacy"
     url: "/artists-belief-in-their-own-primacy/"
 ---

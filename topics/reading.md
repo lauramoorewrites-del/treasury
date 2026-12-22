@@ -5,6 +5,9 @@ topic: "reading"
 permalink: /topics/reading/
 description: "Habits of reading, forgetting, and reading other writers."
 notes:
+  - title: "Attention and description as involuntary paths to love"
+    url: "/attention-and-description-as-involuntary-paths-to-love/"
+    date: "22 Dec"
   - title: "The unconscious mind at work when problems are set aside"
     url: "/the-unconscious-mind-at-work-when-problems-are-set-aside/"
     date: "18 Dec"

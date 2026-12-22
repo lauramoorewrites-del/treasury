@@ -4,6 +4,9 @@ title: "Leo Tolstoy"
 topic: "leo tolstoy"
 permalink: /topics/leo-tolstoy/
 notes:
+  - title: "Attention and description as involuntary paths to love"
+    url: "/attention-and-description-as-involuntary-paths-to-love/"
+    date: "22 Dec"
   - title: "Authors who disliked or didn’t understand other authors’ works"
     url: "/novelists-on-works-they-dislike/"
     date: "17 Dec"

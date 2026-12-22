@@ -4,6 +4,9 @@ title: "Eugene Vodolazkin"
 topic: "eugene vodolazkin"
 permalink: /topics/eugene-vodolazkin/
 notes:
+  - title: "Attention and description as involuntary paths to love"
+    url: "/attention-and-description-as-involuntary-paths-to-love/"
+    date: "22 Dec"
   - title: "On solitude"
     url: "/on-solitude/"
     date: "26 Oct"
