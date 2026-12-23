@@ -62,6 +62,7 @@ A growing collection of self-published essays is on [Strange Clarity](https://ww
 - [Why autism gave me supersonic hearing](https://www.strangeclarity.com/p/why-autism-gave-me-supersonic-hearing) (Apr 2025)
 
 For longer pieces, I pursue external publication. So far:
+- [“A Crowded Room”](https://romanticon.substack.com/p/a-crowded-room) *Romanticon* (2026)
 - “Against Illumination” *Madrid Review*, Issue 9 (2026)
 - [“The Birth of the Author”](https://libertiesjournal.com/online-articles/the-birth-of-the-author/) *Liberties* (2026)
 - [“Nonfiction Isn’t False, but Who Says It’s True?”](https://electricliterature.com/nonfiction-isnt-false-but-who-says-its-true/) *Electric Literature* (2025)
