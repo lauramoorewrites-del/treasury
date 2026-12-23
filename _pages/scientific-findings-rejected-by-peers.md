@@ -12,7 +12,7 @@ related:
     url: "/insights-that-emerged-fully-formed/"
   - title: "Epidemic of suggestion of the literary kind"
     url: "/epidemic-of-suggestion-of-the-literary-kind/"
-  - title: "Visual perception"
+  - title: "How little of what reaches the eye reaches consciousness"
     url: "/visual-perception/"
   - title: "The contributions of outsiders"
     url: "/the-contributions-of-outsiders/"

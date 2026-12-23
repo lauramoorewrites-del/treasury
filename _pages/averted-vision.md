@@ -8,7 +8,7 @@ topics: [perception, thinking tools]
 related:
   - title: "On the value of ignorance"
     url: "/on-the-value-of-ignorance/"
-  - title: "Visual perception"
+  - title: "How little of what reaches the eye reaches consciousness"
     url: "/visual-perception/"
   - title: "Mediated reality"
     url: "/mediated-reality/"

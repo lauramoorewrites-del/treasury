@@ -5,6 +5,9 @@ topic: "science"
 permalink: /topics/science/
 description: "Scientists, scientific discovery, and research on mind and perception."
 notes:
+  - title: "How little of what reaches the eye reaches consciousness"
+    url: "/visual-perception/"
+    date: "23 Dec"
   - title: "On imitation and influence"
     url: "/on-imitation-and-influence/"
     date: "26 Oct"
@@ -25,9 +28,6 @@ notes:
     date: "28 Jul"
   - title: "Split brain experiments"
     url: "/split-brain-experiments/"
-    date: "27 Jun"
-  - title: "Visual perception"
-    url: "/visual-perception/"
     date: "27 Jun"
 see_also:
   - title: "writers’ lives"

@@ -12,7 +12,7 @@ related:
     url: "/sensory-sensitivity/"
   - title: "List of outdated DSM pathologies"
     url: "/outdated-dsm-pathologies/"
-  - title: "Visual perception"
+  - title: "How little of what reaches the eye reaches consciousness"
     url: "/visual-perception/"
 ---
 

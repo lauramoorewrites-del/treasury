@@ -12,7 +12,7 @@ related:
     url: "/reflective-knowledge-and-introspective-awareness/"
   - title: "Book: The Unconscious of Thought in Leibniz, Spinoza, and Hume, by Gil Morejón"
     url: "/the-unconscious-of-thought/"
-  - title: "Visual perception"
+  - title: "How little of what reaches the eye reaches consciousness"
     url: "/visual-perception/"
 ---
 

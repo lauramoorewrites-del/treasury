@@ -10,7 +10,7 @@ related:
     url: "/the-sensibilities-of-writers-and-readers/"
   - title: "Averted vision, a technique for seeing in astronomy"
     url: "/averted-vision/"
-  - title: "Visual perception"
+  - title: "How little of what reaches the eye reaches consciousness"
     url: "/visual-perception/"
   - title: "The style of portrait artist Michael Shane Neal"
     url: "/the-style-of-portrait-artist-michael-shane-neal/"

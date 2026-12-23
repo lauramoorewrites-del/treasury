@@ -5,6 +5,9 @@ topic: "perception"
 permalink: /topics/perception/
 description: "Seeing, hearing, and the senses as filters on the world."
 notes:
+  - title: "How little of what reaches the eye reaches consciousness"
+    url: "/visual-perception/"
+    date: "23 Dec"
   - title: "List of people with sensitivity to sound"
     url: "/people-with-sensitivity-to-sound/"
     date: "1 Dec"
@@ -22,9 +25,6 @@ notes:
     date: "7 Aug"
   - title: "Averted vision, a technique for seeing in astronomy"
     url: "/averted-vision/"
-    date: "27 Jun"
-  - title: "Visual perception"
-    url: "/visual-perception/"
     date: "27 Jun"
 see_also:
   - title: "consciousness"

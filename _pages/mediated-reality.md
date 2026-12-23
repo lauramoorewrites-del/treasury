@@ -10,7 +10,7 @@ related:
     url: "/averted-vision/"
   - title: "Donna Haraway’s god trick"
     url: "/donna-haraways-god-trick/"
-  - title: "Visual perception"
+  - title: "How little of what reaches the eye reaches consciousness"
     url: "/visual-perception/"
   - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"

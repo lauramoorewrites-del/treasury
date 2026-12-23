@@ -1,9 +1,9 @@
 ---
 layout: default
 id: 30
-title: "Visual perception"
+title: "How little of what reaches the eye reaches consciousness"
 created: "27 June 2026"
-updated: "27 June 2026"
+updated: "23 December 2026"
 topics: [perception, science]
 related:
   - title: "Averted vision, a technique for seeing in astronomy"
