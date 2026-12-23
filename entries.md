@@ -5,6 +5,9 @@ topic: "all entries"
 permalink: /entries/
 description: "Every entry, most recently updated first."
 notes:
+  - title: "The reader creates the author"
+    url: "/the-reader-creates-the-author/"
+    date: "23 Dec"
   - title: "Attention and description as involuntary paths to love"
     url: "/attention-and-description-as-involuntary-paths-to-love/"
     date: "22 Dec"

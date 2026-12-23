@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "The reader creates the author"
+    url: "/the-reader-creates-the-author/"
+    date: "23 Dec"
   - title: "Attention and description as involuntary paths to love"
     url: "/attention-and-description-as-involuntary-paths-to-love/"
     date: "22 Dec"

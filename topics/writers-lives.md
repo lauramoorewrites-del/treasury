@@ -5,6 +5,9 @@ topic: "writers’ lives"
 permalink: /topics/writers-lives/
 description: "Biography, livelihoods, friendships, and the material conditions of writing."
 notes:
+  - title: "The reader creates the author"
+    url: "/the-reader-creates-the-author/"
+    date: "23 Dec"
   - title: "Writers who didn’t like to write"
     url: "/writers-who-didnt-like-to-write/"
     date: "1 Dec"

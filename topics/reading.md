@@ -5,6 +5,9 @@ topic: "reading"
 permalink: /topics/reading/
 description: "Habits of reading, forgetting, and reading other writers."
 notes:
+  - title: "The reader creates the author"
+    url: "/the-reader-creates-the-author/"
+    date: "23 Dec"
   - title: "Attention and description as involuntary paths to love"
     url: "/attention-and-description-as-involuntary-paths-to-love/"
     date: "22 Dec"

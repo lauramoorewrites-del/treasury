@@ -5,6 +5,9 @@ topic: "criticism"
 permalink: /topics/criticism/
 description: "What critics do, how judgment is communicated, and the forms criticism takes."
 notes:
+  - title: "The reader creates the author"
+    url: "/the-reader-creates-the-author/"
+    date: "23 Dec"
   - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"
     date: "16 Dec"

@@ -16,6 +16,8 @@ related:
     url: "/on-the-limits-of-truth-telling/"
   - title: "Research relevant to creativity"
     url: "/research-relevant-to-creativity/"
+  - title: "The reader creates the author"
+    url: "/the-reader-creates-the-author/"
 ---
 
 *9 December 1928*
