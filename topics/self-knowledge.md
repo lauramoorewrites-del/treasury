@@ -5,6 +5,9 @@ topic: "self-knowledge"
 permalink: /topics/self-knowledge/
 description: "The difficulty of seeing and knowing oneself."
 notes:
+  - title: "On changing my mind about good taste"
+    url: "/on-changing-my-mind-about-good-taste/"
+    date: "23 Dec"
   - title: "On philosophy as motivated reasoning"
     url: "/on-philosophy-as-motivated-reasoning/"
     date: "20 Oct"

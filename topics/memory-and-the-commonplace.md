@@ -5,6 +5,9 @@ topic: "memory and the commonplace"
 permalink: /topics/memory-and-the-commonplace/
 description: "Memory, notebooks, and the commonplace tradition this site belongs to."
 notes:
+  - title: "On changing my mind about good taste"
+    url: "/on-changing-my-mind-about-good-taste/"
+    date: "23 Dec"
   - title: "An inability to remember the specifics of books and movies and other forms of narrative"
     url: "/an-inability-to-remember-the-specifics/"
     date: "6 Aug"

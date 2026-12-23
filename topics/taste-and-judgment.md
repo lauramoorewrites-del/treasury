@@ -5,6 +5,9 @@ topic: "taste and judgment"
 permalink: /topics/taste-and-judgment/
 description: "How aesthetic judgments form, spread, and are shared."
 notes:
+  - title: "On changing my mind about good taste"
+    url: "/on-changing-my-mind-about-good-taste/"
+    date: "23 Dec"
   - title: "Hospitality as a framework for receiving art"
     url: "/hospitality-as-a-framework-for-receiving-art/"
     date: "22 Dec"

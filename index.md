@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "On changing my mind about good taste"
+    url: "/on-changing-my-mind-about-good-taste/"
+    date: "23 Dec"
   - title: "The reader creates the author"
     url: "/the-reader-creates-the-author/"
     date: "23 Dec"

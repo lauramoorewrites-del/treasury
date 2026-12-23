@@ -14,6 +14,8 @@ related:
     url: "/unconscious-thought-and-creativity/"
   - title: "When another’s writing obstructs your own"
     url: "/when-anothers-style-obstructs-your-own/"
+  - title: "On changing my mind about good taste"
+    url: "/on-changing-my-mind-about-good-taste/"
 ---
 
 > **Sheila Heti:** You’ve remarked that you forget the books you read. Do you think there’s some connection between being a reader who forgets (I am too), and being able to create and write? Maybe forgetting is a subconscious kind of remembering that allows writers to recombine what they’ve taken from literature, in ways that are particular to them.

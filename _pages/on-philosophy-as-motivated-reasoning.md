@@ -14,6 +14,8 @@ related:
     url: "/how-consciousness-deceives-us/"
   - title: "Notions of self"
     url: "/notions-of-self/"
+  - title: "On changing my mind about good taste"
+    url: "/on-changing-my-mind-about-good-taste/"
 ---
 
 > I do not know that in the ordinary affairs of life philosophy is of much more use than to enable us to make a virtue of necessity. By showing us the advantages of a step which we are forced to take, but would not of our own free will, it consoles us a little for its unpleasantness. It helps us to do with equanimity what we would rather not do.
