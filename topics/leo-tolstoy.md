@@ -4,6 +4,9 @@ title: "Leo Tolstoy"
 topic: "leo tolstoy"
 permalink: /topics/leo-tolstoy/
 notes:
+  - title: "Juxtaposing Pauline Boty and Leo Tolstoy"
+    url: "/juxtaposing-pauline-boty-and-leo-tolstoy/"
+    date: "23 Dec"
   - title: "Attention and description as involuntary paths to love"
     url: "/attention-and-description-as-involuntary-paths-to-love/"
     date: "22 Dec"
@@ -16,7 +19,4 @@ notes:
   - title: "Critics on what makes art great"
     url: "/critics-on-what-makes-art-great/"
     date: "14 Dec"
-  - title: "Juxtaposing Pauline Boty and Leo Tolstoy"
-    url: "/juxtaposing-pauline-boty-and-leo-tolstoy/"
-    date: "13 Dec"
 ---

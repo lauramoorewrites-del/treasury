@@ -4,7 +4,7 @@ id: 124
 title: "Juxtaposing Pauline Boty and Leo Tolstoy"
 created: "13 December 2026"
 layout_class: pair
-updated: "13 December 2026"
+updated: "23 December 2026"
 topics: [gender, leo tolstoy]
 related:
   - title: "Collage of Ali Smith’s Autumn"
@@ -16,6 +16,8 @@ related:
   - title: "The idea that certain writing is constrained by gender"
     url: "/the-idea-that-certain-writing-is-constrained-by-gender/"
 ---
+
+I first came across an extract of Pauline Boty’s statements below in Ali Smith’s novel *Autumn*, which is a collage of intertext and historic reference. Boty’s words itched at my mind and I sought out their original source, which is Nell Dunn’s book, cited below. Then, reading the full passage (particularly Boty’s last line), I realized the itch was an echo. Boty’s words reminded me of a passage from *War and Peace* that’s gotten lodged in my brain (I discuss it [here](https://romanticon.substack.com/p/a-crowded-room), too).
 
 > *Nell: Why? Men think of you just as a pretty girl you mean?*
 >
