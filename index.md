@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "On the essay as a form"
+    url: "/on-the-essay-as-a-form/"
+    date: "24 Dec"
   - title: "On changing my mind about good taste"
     url: "/on-changing-my-mind-about-good-taste/"
     date: "23 Dec"

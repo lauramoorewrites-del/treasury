@@ -5,6 +5,9 @@ topic: "the essay"
 permalink: /topics/the-essay/
 description: "The essay as a form, and essays worth returning to."
 notes:
+  - title: "On the essay as a form"
+    url: "/on-the-essay-as-a-form/"
+    date: "24 Dec"
   - title: "My favorite essays"
     url: "/my-favorite-essays/"
     date: "8 Dec"

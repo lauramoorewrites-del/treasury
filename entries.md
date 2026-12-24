@@ -5,6 +5,9 @@ topic: "all entries"
 permalink: /entries/
 description: "Every entry, most recently updated first."
 notes:
+  - title: "On the essay as a form"
+    url: "/on-the-essay-as-a-form/"
+    date: "24 Dec"
   - title: "On changing my mind about good taste"
     url: "/on-changing-my-mind-about-good-taste/"
     date: "23 Dec"

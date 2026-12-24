@@ -16,6 +16,8 @@ related:
     url: "/lack-of-clarity-as-gatekeeping/"
   - title: "On the recognition of what’s true"
     url: "/on-recognition-of-whats-true/"
+  - title: "On the essay as a form"
+    url: "/on-the-essay-as-a-form/"
 ---
 
 - Sarah Cook, ["Everything Can't Be An Essay,"](https://neondoorlit.com/blog/everything-cant-be-an-essay/) *NeonDoor* (2022).
