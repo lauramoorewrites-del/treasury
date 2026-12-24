@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "How emotion is (to be) used in the creation of art"
+    url: "/how-emotion-is-to-be-used-in-the-creation-of-art/"
+    date: "24 Dec"
   - title: "On the essay as a form"
     url: "/on-the-essay-as-a-form/"
     date: "24 Dec"

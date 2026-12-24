@@ -5,6 +5,9 @@ topic: "inspiration"
 permalink: /topics/inspiration/
 description: "Where creative work comes from: accounts of ideas that arrive unbidden, and of those who distrust the notion."
 notes:
+  - title: "How emotion is (to be) used in the creation of art"
+    url: "/how-emotion-is-to-be-used-in-the-creation-of-art/"
+    date: "24 Dec"
   - title: "My theory of art and craft"
     url: "/my-theory-of-art-and-craft/"
     date: "21 Dec"
