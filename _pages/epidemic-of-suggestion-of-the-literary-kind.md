@@ -49,3 +49,13 @@ A precedent-by-analogy for Tolstoy’s epidemic of suggestions comes from resear
 > The strategy of feigning appreciation risks placing hearers in a doubly humiliating position should their ruse be uncovered: Not only will they have been caught lying, but they will also be exposed as having missed the joke.
 
 — Nancy D. Bell, [“Responses to Incomprehensible Humor,”](https://doi.org/10.1016/j.pragma.2013.08.019) *Journal of Pragmatics* 57 (2013), p. 178.
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+> Spotting *Their Eyes Were Watching God* unopened on my bedside table, my mother persisted: “But you’ll like it.” “Why, because she’s black?” “No—because it’s really good writing.” I had my own ideas of “good writing.” It was a category that did not include aphoristic or overtly “lyrical” language, mythic imagery, accurately rendered “folk speech” or the love tribulations of women. My literary defenses were up in preparation for *Their Eyes Were Watching God*.
+>
+> […]
+>
+> After that first reading of the novel, I wept, and not only for Tea Cake, and not simply for the perfection of the writing, nor even the real loss I felt upon leaving the world contained in its pages. It meant something more than all that to me, something I could not, or would not, articulate. Later, I took it to the dinner table, still holding on to it, as we do sometimes with books we are not quite ready to relinquish. “So?” my mother asked. I told her it was basically sound.
+
+— Zadie Smith, “*Their Eyes Were Watching God*: What Does Soulful Mean?,” collected in [*Changing My Mind*](https://bookshop.org/a/113685/9780143117957) (Penguin Press, 2009).
