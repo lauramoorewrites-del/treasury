@@ -3,7 +3,7 @@ layout: default
 id: 28
 title: "The novel as a source of truth"
 created: "27 June 2026"
-updated: "26 October 2026"
+updated: "25 December 2026"
 topics: [fiction and the novel, truth, george eliot, zadie smith]
 related:
   - title: "The dreadful real-life inspiration for Uncle Tom’s Cabin"
@@ -25,6 +25,18 @@ related:
 > But I love fiction. I love the way it lies to tell the truth.
 
 — [Zadie Smith](/topics/zadie-smith/), *Dead and Alive* (Penguin Press, 2025).
+
+> Is that the kind of world you’re going to make up? Daniel said.
+>
+> There is no point in making up a world, Elisabeth said, when there’s already a real world. There’s just the world, and there’s the truth about the world.
+>
+> You mean, there’s the truth, and there’s the made-up version of it that we get told about the world, Daniel said.
+>
+> No. The world exists. Stories are made up, Elisabeth said.
+>
+> But no less true for that, Daniel said.
+
+— Ali Smith, *Autumn* (2016)
 
 > Art is the nearest thing to life; it is a mode of amplifying experience and extending our contact with our fellow-men beyond the bounds of our personal lot.
 

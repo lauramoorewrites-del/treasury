@@ -9,7 +9,7 @@ notes:
     date: "25 Dec"
   - title: "The novel as a source of truth"
     url: "/the-novel-as-a-source-of-truth/"
-    date: "26 Oct"
+    date: "25 Dec"
   - title: "Creators who began late"
     url: "/creators-who-began-late/"
     date: "15 Aug"

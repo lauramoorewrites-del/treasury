@@ -10,6 +10,9 @@ notes:
   - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"
     date: "25 Dec"
+  - title: "The practice of keeping notebooks"
+    url: "/the-practice-of-keeping-notebooks/"
+    date: "25 Dec"
   - title: "On philosophy as motivated reasoning"
     url: "/on-philosophy-as-motivated-reasoning/"
     date: "20 Oct"
@@ -19,7 +22,4 @@ notes:
   - title: "The historical ability of writers to support themselves by writing"
     url: "/the-historical-ability-of-writers-to-support-themselves-by-writing/"
     date: "14 Sep"
-  - title: "The practice of keeping notebooks"
-    url: "/the-practice-of-keeping-notebooks/"
-    date: "25 Jul"
 ---
