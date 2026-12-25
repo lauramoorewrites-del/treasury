@@ -7,7 +7,7 @@ description: "The deliberate side of making: routines, techniques, tools, and th
 notes:
   - title: "How emotion is (to be) used in the creation of art"
     url: "/how-emotion-is-to-be-used-in-the-creation-of-art/"
-    date: "24 Dec"
+    date: "25 Dec"
   - title: "My theory of art and craft"
     url: "/my-theory-of-art-and-craft/"
     date: "21 Dec"
