@@ -3,7 +3,7 @@ layout: default
 id: 16
 title: "Darkness and creativity"
 created: "27 June 2026"
-updated: "26 October 2026"
+updated: "25 December 2026"
 topics: [inspiration, science]
 related:
   - title: "On the value of ignorance"
@@ -17,6 +17,8 @@ related:
   - title: "The contributions of outsiders"
     url: "/the-contributions-of-outsiders/"
 ---
+
+How darkness and its cousins -- stillness, resignation, rest -- fertilize creativity has been a persistent interest of mine. It consolidated into the crest of a wave in my essay “[Against Illumination](https://themadridreview.substack.com/p/against-illumination).”
 
 > There is no great scientific achievement without wandering through the darkness of error.
 
