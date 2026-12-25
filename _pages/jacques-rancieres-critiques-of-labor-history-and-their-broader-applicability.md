@@ -3,7 +3,7 @@ layout: default
 id: 117
 title: "Jacques Rancière’s critiques of labor history and their broader applicability"
 created: "1 December 2026"
-updated: "1 December 2026"
+updated: "25 December 2026"
 topics: [criticism, philosophy, ways of knowing]
 related:
   - title: "Donna Haraway’s god trick"
@@ -36,6 +36,10 @@ Here’s Rancière’s critique in his own words. He is describing the Althusser
 > In other words, this enterprise itself enclosed them in a perfect circle, explaining that the dominated were maintained in their place by ignorance of the laws of domination. But it also explained that the place in which they found themselves prevented them from understanding the laws of this domination: they were dominated because they did not understand, and they did not understand because they were dominated. Which meant that all the efforts they made to struggle against domination were themselves blind, trapped by the dominant ideology, and that only scientists able to perceive the logic of this circle could lead them out of their subjection.
 
 — Jacques Rancière, Preface, [*Proletarian Nights: The Workers’ Dream in Nineteenth-Century France*](https://bookshop.org/a/113685/9781844677788), trans. John Drury (Verso, 2012).
+
+> Certainly a foolish vanity: wanting to exchange the true toil and fatigue of the common laborer for the illusory languors of the bourgeoisie. But what if the most painful of those fatigues was precisely the fact that they left no time for such languors; what if the truest sorrow lay in not being able to enjoy the false ones? At the gate of hell, the apportionment of true and false, the calculus of pleasures and pains, may well be a bit more subtle than we generally imagine it to be in the case of simple souls: […]
+
+— Jacques Rancière, [*Proletarian Nights: The Workers’ Dream in Nineteenth-Century France*](https://bookshop.org/a/113685/9781844677788), trans. John Drury (Verso, 2012), p. 64.
 
 <p class="fleuron" aria-hidden="true">❧</p>
 

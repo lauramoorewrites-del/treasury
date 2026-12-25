@@ -7,7 +7,7 @@ description: "Entries drawing directly on philosophers and philosophical argumen
 notes:
   - title: "Jacques Rancière’s critiques of labor history and their broader applicability"
     url: "/jacques-rancieres-critiques-of-labor-history-and-their-broader-applicability/"
-    date: "1 Dec"
+    date: "25 Dec"
   - title: "On the difference between explication and emancipation (à la Rancière)"
     url: "/on-the-difference-between-explication-and-emancipation-a-la-ranciere/"
     date: "1 Dec"
