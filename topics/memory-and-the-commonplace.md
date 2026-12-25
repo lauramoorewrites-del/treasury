@@ -5,6 +5,9 @@ topic: "memory and the commonplace"
 permalink: /topics/memory-and-the-commonplace/
 description: "Memory, notebooks, and the commonplace tradition this site belongs to."
 notes:
+  - title: "What this is"
+    url: "/what-this-is/"
+    date: "25 Dec"
   - title: "On changing my mind about good taste"
     url: "/on-changing-my-mind-about-good-taste/"
     date: "23 Dec"
@@ -25,9 +28,6 @@ notes:
     date: "25 Jun"
   - title: "Memory"
     url: "/memory/"
-    date: "18 Jun"
-  - title: "What this is"
-    url: "/what-this-is/"
     date: "18 Jun"
 see_also:
   - title: "language and translation"

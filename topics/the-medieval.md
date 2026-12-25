@@ -5,6 +5,9 @@ topic: "the medieval"
 permalink: /topics/the-medieval/
 description: "Medieval culture, oral tradition, and the monastic world."
 notes:
+  - title: "What this is"
+    url: "/what-this-is/"
+    date: "25 Dec"
   - title: "Icelandic storytelling tradition"
     url: "/icelandic-storytelling-tradition/"
     date: "15 Jul"
@@ -16,9 +19,6 @@ notes:
     date: "28 Jun"
   - title: "Memory"
     url: "/memory/"
-    date: "18 Jun"
-  - title: "What this is"
-    url: "/what-this-is/"
     date: "18 Jun"
 see_also:
   - title: "language and translation"

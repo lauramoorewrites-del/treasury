@@ -8,6 +8,9 @@ notes:
   - title: "Attention and description as involuntary paths to love"
     url: "/attention-and-description-as-involuntary-paths-to-love/"
     date: "25 Dec"
+  - title: "What this is"
+    url: "/what-this-is/"
+    date: "25 Dec"
   - title: "Academic articles on Virginia Woolf’s A Room of One’s Own"
     url: "/academic-articles-on-virginia-woolfs-a-room-of-ones-own/"
     date: "24 Dec"
@@ -391,8 +394,5 @@ notes:
     date: "18 Jun"
   - title: "On hevel and vanity"
     url: "/on-hevel-and-vanity/"
-    date: "18 Jun"
-  - title: "What this is"
-    url: "/what-this-is/"
     date: "18 Jun"
 ---

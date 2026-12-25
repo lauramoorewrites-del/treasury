@@ -3,7 +3,7 @@ layout: default
 id: 3
 title: "What this is"
 created: "18 June 2026"
-updated: "18 June 2026"
+updated: "25 December 2026"
 topics: [memory and the commonplace, the medieval]
 related:
   - title: "Memory"
@@ -18,7 +18,7 @@ related:
     url: "/on-hevel-and-vanity/"
 ---
 
-I’m reading Mary Carruthers’s *The Book of Memory: A Study of Memory in Medieval Culture* (1990). She contends that the faculty we currently understand as *imagination*, the ancients attributed to *memory*.
+I’m reading Mary Carruthers’s [*The Book of Memory: A Study of Memory in Medieval Culture*](https://bookshop.org/a/113685/9780521716314) (1990). She contends that the faculty we currently understand as *imagination*, the ancients attributed to *memory*.
 
 > The difference is that whereas now geniuses are said to have creative imagination which they express in intricate reasoning and original discovery, in earlier times they were said to have richly retentive memories, which they expressed in intricate reasoning and original discovery.
 
@@ -38,13 +38,6 @@ Of course, we are no longer called on to extemporize as a form of social discour
 
 ---
 
-On Substack, someone recently linked Cosma Shalizi’s *Notebooks*. I was immediately taken by his decades-long archive of musings and textual references. They’re indexed chronologically and by subject matter — that is, by common place. The *Notebooks* come closer to the classical concept of the mind’s storehouse than anything else I’ve seen in the modern era. The html medium allows for frictionless, non-linear exploration. And their publication makes the contents of Shalizi’s digital memory trove accessible to people other than him: a kind of one-way mirror into the knowledge-entities he’s gathered and organized over time.
+On Substack, someone recently linked Cosma Shalizi’s [*Notebooks*](https://bactra.org/notebooks/). I was immediately taken by his decades-long archive of musings and textual references. They’re indexed chronologically and by subject matter — that is, by common place. The *Notebooks* come closer to the classical concept of the mind’s storehouse than anything else I’ve seen in the modern era. The html medium allows for frictionless, non-linear exploration. And their publication makes the contents of Shalizi’s digital memory trove accessible to people other than him: a kind of one-way mirror into the knowledge-entities he’s gathered and organized over time.
 
 And I thought: I want to do that.
-
----
-
-Selected references:
-
-- [*The Book of Memory*](https://bookshop.org/p/books/the-book-of-memory-remarque-professor-of-literature-emeritus-mary-carruthers/08c2895472ef6228?ean=9780521716314) (Cambridge University Press, 1990) by Mary Carruthers
-- [Shalizi's Notebooks](https://bactra.org/notebooks/)
