@@ -3,7 +3,7 @@ layout: default
 id: 127
 title: "Attention and description as involuntary paths to love"
 created: "22 December 2026"
-updated: "22 December 2026"
+updated: "25 December 2026"
 topics: [fiction and the novel, reading, eugene vodolazkin, leo tolstoy]
 related:
   - title: "Hospitality as a framework for receiving art"
@@ -18,7 +18,7 @@ related:
     url: "/critical-communication-by-arnold-isenberg/"
 ---
 
-What started as a theme I explored for a book review turned into the seed of a pattern I’m now spotting out in the wild. Common occurrence. Notice something, then start seeing it all around.
+What started as a theme I explored for a [book review](https://www.strangeclarity.com/p/a-novel-by-a-masterful-russian-writer) turned into the seed of a pattern I’m now spotting out in the wild. Common occurrence. Notice something, then start seeing it all around.
 
 The book was *The Aviator* by Eugene Vodolazkin. Its protagonist, Innokenty, ventures an unusual theory: “When you describe a person in a genuine way, you cannot help but love him. Even the very worst person becomes your composition: you accept him into yourself and begin feeling responsibility for him and his sins — yes, for his sins in some sense, too.”
 

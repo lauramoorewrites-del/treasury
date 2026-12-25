@@ -7,7 +7,7 @@ description: "Character, truth, and the novel's claims on reality."
 notes:
   - title: "Attention and description as involuntary paths to love"
     url: "/attention-and-description-as-involuntary-paths-to-love/"
-    date: "22 Dec"
+    date: "25 Dec"
   - title: "The idea that certain writing is constrained by gender"
     url: "/the-idea-that-certain-writing-is-constrained-by-gender/"
     date: "22 Dec"
