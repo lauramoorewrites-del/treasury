@@ -47,3 +47,13 @@ Virginia Woolf knew the role of sensibility in determining our reactions as read
 > Not surprisingly, people vary in their ability to detect ambiguity, and this ability is reliable across levels as Kess and Hoppe (in preparation) have pointed out in a re-analysis of their data for English and Japanese. Some individuals are simply more competent than others. While this may offer problems for some linguistic approaches, it is consistent with the consideration that the detection of ambiguity is just like any other psychological ability—some people are better than others.
 
 — Joseph F. Kess and Ronald A. Hoppe, *Ambiguity in Psycholinguistics* (John Benjamins, 1981), p. 39.
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+### Does sensibility change?
+
+Hermione Lee on Woolf’s trip to Bayreuth in 1909:
+
+> Virginia was stirred by Wagner (music which a few years later she would find oppressive and sentimental, and which she would use in *The Years* to illustrate dictatorship and aggression).
+
+— Hermione Lee, *Virginia Woolf* (Chatto & Windus, 1996), p. 344.
