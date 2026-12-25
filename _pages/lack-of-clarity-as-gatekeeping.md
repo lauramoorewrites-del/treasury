@@ -3,7 +3,7 @@ layout: default
 id: 19
 title: "List of essays where lack of clarity is argued as gatekeeping"
 created: "27 June 2026"
-updated: "26 October 2026"
+updated: "25 December 2026"
 topics: [the essay, philosophy, reading lists, zadie smith]
 related:
   - title: "On the failure of language to describe certain art forms"
@@ -26,3 +26,7 @@ related:
 > The only purpose of philosophical style is to make our meaning clear to the mind of another.
 
 — Christian Wolff, *Preliminary Discourse on Philosophy in General* (1728), §141, trans. Richard J. Blackwell (Bobbs-Merrill, 1963); via [Virginia Karnstein](https://substack.com/@virginiawkarnstein/note/c-280752610), *Overlong Memories* (2026).
+
+> Rancière is ultimately able to show us that, in political philosophy, what always had to be defended, in the most different times and places, was the position of the philosopher himself, as bearer of a knowledge inaccessible to people outside specific pedagogical situations. For Rancière, this presupposed inaccessibility is not only a conceptual blind spot but also a historical fallacy.
+
+— Giuseppina Mecchia, “Philosophy and Its Poor: Rancière’s Critique of Philosophy,” in Jean-Philippe Deranty, ed., [*Jacques Rancière: Key Concepts*](https://bookshop.org/a/113685/9781844652334) (Acumen, 2010), p. 61.
