@@ -3,7 +3,7 @@ layout: default
 id: 56
 title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
 created: "29 July 2026"
-updated: "16 December 2026"
+updated: "25 December 2026"
 topics: [taste and judgment, criticism, george eliot, zadie smith, somerset maugham]
 related:
   - title: "Epidemic of suggestion of the literary kind"
@@ -47,3 +47,17 @@ Negative reviews, what I call door-slams, hold persuasive power too:
 > “In my own experience, dishing out grief has been a lot more fun than taking it,” wrote Clive James in a recent Times Op-Ed article, chewing over the Peck Problem. James insisted that he has learned to shake off bad reviews. “They tend to arouse sympathy for the victim, and might even help sell the book.” This has not been my experience. Negative reviews cause a ripple effect that can transform the critical response to a book in short order. A reviewer who dares to throw the first stone emboldens the timid to pile on like the villagers in Shirley Jackson’s story “The Lottery.”
 
 — James Atlas, [“The Takedown Artist,”](https://www.nytimes.com/2003/10/26/magazine/the-takedown-artist.html) *The New York Times Magazine* (2003).
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+There’s an interesting analogy to vision that is literally borrowed: research on children being unable to perceive certain images until they are shown to them. Perhaps this persists beyond the developmental milestones of childhood. We can’t perceive something that’s immediately before our eyes (or our mind’s eye) until someone points it out to us.
+
+> Children until the age of five are only able to reverse an ambiguous figure when they are informed about the second interpretation.
+
+— Eva Rafetseder et al., [“Children Struggle Beyond Preschool-Age in a Continuous Version of the Ambiguous Figures Task,”](https://doi.org/10.1007/s00426-019-01278-z) *Psychological Research* 85 (2021), p. 828.
+
+As well, not all children can see the thing being pointed out to them.
+
+> There was also a developmental effect: even after the ambiguity had been clearly demonstrated to them, informed younger children were particularly unlikely to reverse. This suggests that either the necessary conceptual framework or the ability to bring about reversal arises during the preschool period.
+
+— Martin J. Doherty and Marina C. Wimmer, [“Children’s Understanding of Ambiguous Figures: Which Cognitive Developments Are Necessary to Experience Reversal?”](https://doi.org/10.1016/j.cogdev.2005.05.003) *Cognitive Development* 20, no. 3 (2005), p. 409.

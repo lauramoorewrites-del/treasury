@@ -9,7 +9,7 @@ notes:
     date: "25 Dec"
   - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"
-    date: "16 Dec"
+    date: "25 Dec"
   - title: "On philosophy as motivated reasoning"
     url: "/on-philosophy-as-motivated-reasoning/"
     date: "20 Oct"

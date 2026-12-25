@@ -6,7 +6,7 @@ permalink: /topics/george-eliot/
 notes:
   - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
     url: "/radiation-from-that-narrow-circle/"
-    date: "16 Dec"
+    date: "25 Dec"
   - title: "The novel as a source of truth"
     url: "/the-novel-as-a-source-of-truth/"
     date: "26 Oct"
