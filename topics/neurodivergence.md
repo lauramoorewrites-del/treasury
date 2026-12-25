@@ -7,7 +7,7 @@ description: "Sensory sensitivity, cognitive difference, and how such traits hav
 notes:
   - title: "List of people with sensitivity to sound"
     url: "/people-with-sensitivity-to-sound/"
-    date: "1 Dec"
+    date: "25 Dec"
   - title: "How nonconforming adults’ behaviors are infantilized"
     url: "/how-nonconforming-adults-behaviors-are-infantilized/"
     date: "26 Oct"

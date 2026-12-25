@@ -3,7 +3,7 @@ layout: default
 id: 21
 title: "List of people with sensitivity to sound"
 created: "27 June 2026"
-updated: "1 December 2026"
+updated: "25 December 2026"
 topics: [neurodivergence, perception]
 related:
   - title: "List of people who spoke flatly, in monotone"
@@ -55,6 +55,18 @@ Duncan Grant recalled:
 > She was very sensitive to sound, and the noise from the mews and street was severe.
 
 — Duncan Grant, in *Recollections of Virginia Woolf by Her Contemporaries*, ed. Joan Russell Noble (William Morrow, 1972).
+
+In late 1904, recovering from a breakdown, Woolf stayed with Madge and Will Vaughan at Giggleswick School in Yorkshire, where Will was headmaster:
+
+> She noted the frustratedly busy life of the headmaster’s wife, played with the children, was driven to despair by the noise of the Giggleswick church bells and took walks from the school buildings, straight up on to the freezing cold grey moors, with their wide, silent views right across to Ingleborough.
+
+— Hermione Lee, *Virginia Woolf* (Chatto & Windus, 1996), p. 290.
+
+In 1907 she and her brother Adrian moved to 29 Fitzroy Square:
+
+> All around, the square’s grand houses had been turned into nursing homes and artisans’ workshops. The traffic of carts and railway vans was noisy and continuous (Virginia suffered from the noise even after putting in double windows).
+
+— Hermione Lee, *Virginia Woolf* (Chatto & Windus, 1996), p. 337.
 
 ---
 
