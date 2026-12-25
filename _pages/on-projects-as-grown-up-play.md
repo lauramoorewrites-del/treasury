@@ -3,7 +3,7 @@ layout: default
 id: 97
 title: "On projects as grown-up play"
 created: "22 October 2026"
-updated: "26 October 2026"
+updated: "25 December 2026"
 topics: [drive and compulsion, craft and practice]
 related:
   - title: "How creative expression extinguishes pressure"
@@ -27,3 +27,7 @@ related:
 > Seeing how much Maud’s mood has improved since makes me wonder how many adults are out of sorts because they are project-deprived.
 
 — Henrik Karlsson, [“A Project of One’s Own,”](https://www.henrikkarlsson.xyz/p/a-project-of-ones-own) *Escaping Flatland* (2026).
+
+> Writes the biographer of a tailor—poet: “In his long breaks he took special delight in executing little products of fantasy that were good for nothing.… Thousands of pieces of wood endured the whims of his childlike imagination and were turned into essentially hieroglyphic shapes by his hatchet or his plane.”
+
+— Jacques Rancière, [*Proletarian Nights: The Workers’ Dream in Nineteenth-Century France*](https://bookshop.org/a/113685/9781844677788), trans. John Drury (Verso, 2012), p. 53.

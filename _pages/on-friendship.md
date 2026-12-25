@@ -3,7 +3,7 @@ layout: default
 id: 92
 title: "On friendship"
 created: "20 October 2026"
-updated: "26 October 2026"
+updated: "25 December 2026"
 topics: [writers’ lives, virginia woolf, somerset maugham]
 related:
   - title: "Famous collections of private correspondence"
@@ -39,6 +39,10 @@ related:
 > But driving home, I realize this: it is when we want to reimagine ourselves, or when we are forced to, that our hunger for friendship becomes most urgent.
 
 — Tiffany Watt Smith, *Bad Friend*, p. 34.
+
+> One of the revolutionary achievements on which her circle prided itself was that this friendly intimacy was developed, later, between men and women and between heterosexuals and homosexuals. And most of Virginia Stephen’s early friendships with older women were sacrificed to these later relationships. She put them behind her, sometimes ruthlessly. She came to think of her early friendships as of her early writings, something to be grown out of and be somewhat embarrassed by: ‘and I dont want immaturities, things torn out of time, preserved, unless in some strong casket, with one key only’.
+
+— Hermione Lee, *Virginia Woolf* (Chatto & Windus, 1996), p. 234.
 
 > Every dream of friendship deserves to be shattered . . . Friendship is not to be sought, not to be dreamed, not to be desired; it is to be exercised.
 
