@@ -5,6 +5,9 @@ topic: "memory and the commonplace"
 permalink: /topics/memory-and-the-commonplace/
 description: "Memory, notebooks, and the commonplace tradition this site belongs to."
 notes:
+  - title: "How to imprint things into your memory"
+    url: "/how-to-imprint-things-into-your-memory/"
+    date: "25 Dec"
   - title: "What this is"
     url: "/what-this-is/"
     date: "25 Dec"

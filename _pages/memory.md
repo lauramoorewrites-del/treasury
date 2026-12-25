@@ -14,6 +14,8 @@ related:
     url: "/the-practice-of-keeping-notebooks/"
   - title: "An inability to remember the specifics of books and movies and other forms of narrative"
     url: "/an-inability-to-remember-the-specifics/"
+  - title: "How to imprint things into your memory"
+    url: "/how-to-imprint-things-into-your-memory/"
 ---
 
 ---

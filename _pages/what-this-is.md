@@ -16,6 +16,8 @@ related:
     url: "/books-that-makes-connections/"
   - title: "On hevel and vanity"
     url: "/on-hevel-and-vanity/"
+  - title: "How to imprint things into your memory"
+    url: "/how-to-imprint-things-into-your-memory/"
 ---
 
 I’m reading Mary Carruthers’s [*The Book of Memory: A Study of Memory in Medieval Culture*](https://bookshop.org/a/113685/9780521716314) (1990). She contends that the faculty we currently understand as *imagination*, the ancients attributed to *memory*.
