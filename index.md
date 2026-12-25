@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "How self-interested motives can lead to negative judgments about a work"
+    url: "/how-self-interested-motives-can-lead-to-negative-judgments-about-a-work/"
+    date: "25 Dec"
   - title: "Tolstoy against Shakespeare"
     url: "/tolstoy-against-shakespeare/"
     date: "25 Dec"

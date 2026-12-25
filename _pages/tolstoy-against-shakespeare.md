@@ -12,6 +12,8 @@ related:
     url: "/novelists-on-works-they-dislike/"
   - title: "Critics calling characters unreal, untrue, and unconvincing"
     url: "/critics-calling-characters-unreal/"
+  - title: "How self-interested motives can lead to negative judgments about a work"
+    url: "/how-self-interested-motives-can-lead-to-negative-judgments-about-a-work/"
 ---
 
 *This is a stub to fill in with one of my favorite pieces of criticism ever, which is* [*Tolstoy’s pamphlet against Shakespeare*](https://www.gutenberg.org/files/27726/27726-h/27726-h.htm)*. Favorite not because I agree with his claims, but the fact of them — and that Tolstoy is the one making them — are so interesting.*

@@ -5,6 +5,9 @@ topic: "taste and judgment"
 permalink: /topics/taste-and-judgment/
 description: "How aesthetic judgments form, spread, and are shared."
 notes:
+  - title: "How self-interested motives can lead to negative judgments about a work"
+    url: "/how-self-interested-motives-can-lead-to-negative-judgments-about-a-work/"
+    date: "25 Dec"
   - title: "On changing my mind about good taste"
     url: "/on-changing-my-mind-about-good-taste/"
     date: "23 Dec"

@@ -4,6 +4,9 @@ title: "Leo Tolstoy"
 topic: "leo tolstoy"
 permalink: /topics/leo-tolstoy/
 notes:
+  - title: "How self-interested motives can lead to negative judgments about a work"
+    url: "/how-self-interested-motives-can-lead-to-negative-judgments-about-a-work/"
+    date: "25 Dec"
   - title: "Tolstoy against Shakespeare"
     url: "/tolstoy-against-shakespeare/"
     date: "25 Dec"
