@@ -3,7 +3,7 @@ layout: default
 id: 79
 title: "Epidemic of suggestion of the literary kind"
 created: "17 September 2026"
-updated: "14 December 2026"
+updated: "25 December 2026"
 topics: [taste and judgment, criticism, leo tolstoy, virginia woolf]
 related:
   - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
@@ -37,3 +37,15 @@ Early in her essay on Edward Gibbon, Woolf credits his reputation to "those vagu
 > Walt Whitman has somewhere a fine and just distinction between “loving by allowance” and “loving with personal love.” This distinction applies to books as well as to men and women; and in the case of the not very numerous authors who are the objects of the personal affection, it brings a curious consequence with it. There is much more difference as to their best work than in the case of those others who are loved “by allowance” by convention, and because it is felt to be the right and proper thing to love them.
 
 — George Saintsbury, Preface to Jane Austen, [*Pride and Prejudice*](https://www.gutenberg.org/ebooks/1342), illus. Hugh Thomson (George Allen, 1894).
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+A precedent-by-analogy for Tolstoy’s epidemic of suggestions comes from research on humor, and specifically on the reactions of people who don’t get the joke. If your reputation for literary discernment matters to you, then you don’t want to be “exposed as having missed the joke,” so to speak. You’ll pretend to share the judgments of everyone else (contributing to the overall impression that “everyone” does indeed share them).
+
+> The findings of Sacks’ (1974) study, as well as the already discussed positive value that is placed on humor as a personal characteristic, suggest that hearers will be motivated to hide their inability to make sense of the joke. Furthermore, this concealment can be easily accomplished as, unlike with other types of narratives, “there is available a general way to appropriately respond which can be used whether one understands or not, i.e., laughter produced at the recognized completion.”
+>
+> […]
+>
+> The strategy of feigning appreciation risks placing hearers in a doubly humiliating position should their ruse be uncovered: Not only will they have been caught lying, but they will also be exposed as having missed the joke.
+
+— Nancy D. Bell, [“Responses to Incomprehensible Humor,”](https://doi.org/10.1016/j.pragma.2013.08.019) *Journal of Pragmatics* 57 (2013), p. 178.
