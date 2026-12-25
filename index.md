@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "Tolstoy against Shakespeare"
+    url: "/tolstoy-against-shakespeare/"
+    date: "25 Dec"
   - title: "How to imprint things into your memory"
     url: "/how-to-imprint-things-into-your-memory/"
     date: "25 Dec"

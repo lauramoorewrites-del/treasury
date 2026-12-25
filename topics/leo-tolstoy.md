@@ -4,6 +4,9 @@ title: "Leo Tolstoy"
 topic: "leo tolstoy"
 permalink: /topics/leo-tolstoy/
 notes:
+  - title: "Tolstoy against Shakespeare"
+    url: "/tolstoy-against-shakespeare/"
+    date: "25 Dec"
   - title: "Attention and description as involuntary paths to love"
     url: "/attention-and-description-as-involuntary-paths-to-love/"
     date: "25 Dec"

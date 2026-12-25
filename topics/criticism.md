@@ -5,6 +5,9 @@ topic: "criticism"
 permalink: /topics/criticism/
 description: "What critics do, how judgment is communicated, and the forms criticism takes."
 notes:
+  - title: "Tolstoy against Shakespeare"
+    url: "/tolstoy-against-shakespeare/"
+    date: "25 Dec"
   - title: "Academic articles on Virginia Woolf’s A Room of One’s Own"
     url: "/academic-articles-on-virginia-woolfs-a-room-of-ones-own/"
     date: "24 Dec"

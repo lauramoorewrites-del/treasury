@@ -14,6 +14,8 @@ related:
     url: "/the-novel-as-a-source-of-truth/"
   - title: "On the critical form of the takedown"
     url: "/the-literary-takedown/"
+  - title: "Tolstoy against Shakespeare"
+    url: "/tolstoy-against-shakespeare/"
 ---
 
 > Bennett produced an essay of his own ("Is the Novel Decaying?" Cassell's Weekly, March 28, 1923) stating that "the foundation of good fiction is character-creating and nothing else" and also—in Woolf's paraphrase—that "we have no young novelists of first-rate importance at the present moment, because they are unable to create characters that are real, true, and convincing" (quoted and paraphrased in Woolf E 3: 421).
