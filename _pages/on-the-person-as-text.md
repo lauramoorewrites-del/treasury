@@ -16,6 +16,8 @@ related:
     url: "/books-of-collected-recollections/"
   - title: "Epidemic of suggestion of the literary kind"
     url: "/epidemic-of-suggestion-of-the-literary-kind/"
+  - title: "How idolization flattens a life"
+    url: "/how-idolization-flattens-a-life/"
 ---
 
 > This [late-career writing by Sartre] fruitfully bolsters my sense that how we live our life is itself a work of creative expression, a text to be read by those who come after (with all the attendant complexities inherent in compiling texts and interpreting them). I hadn’t made a connection with Sartre’s work until reading your Introduction, and I’m certain I’ll be making something of it moving forward.

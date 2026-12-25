@@ -5,6 +5,9 @@ topic: "writers’ lives"
 permalink: /topics/writers-lives/
 description: "Biography, livelihoods, friendships, and the material conditions of writing."
 notes:
+  - title: "How idolization flattens a life"
+    url: "/how-idolization-flattens-a-life/"
+    date: "25 Dec"
   - title: "On friendship"
     url: "/on-friendship/"
     date: "25 Dec"

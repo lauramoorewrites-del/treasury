@@ -5,6 +5,9 @@ topic: "criticism"
 permalink: /topics/criticism/
 description: "What critics do, how judgment is communicated, and the forms criticism takes."
 notes:
+  - title: "How idolization flattens a life"
+    url: "/how-idolization-flattens-a-life/"
+    date: "25 Dec"
   - title: "How self-interested motives can lead to negative judgments about a work"
     url: "/how-self-interested-motives-can-lead-to-negative-judgments-about-a-work/"
     date: "25 Dec"
