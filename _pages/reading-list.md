@@ -3,7 +3,7 @@ layout: default
 id: 9
 title: "Reading list"
 created: "26 June 2026"
-updated: "30 November 2026"
+updated: "25 December 2026"
 topics: [reading lists, reading]
 related:
   - title: "My favorite essays"
@@ -37,3 +37,4 @@ Running list of texts to read, with source and date recorded.
 - John Dewey, [*Art as Experience*](https://bookshop.org/a/113685/9780399531972) (1934; TarcherPerigee, 2005). Dewey argues that aesthetic experience is continuous with ordinary life rather than confined to museums and books, and he finds it in the tense grace of a ballplayer, a mechanic absorbed in his work, a person tending a fire. That offers a theory of how the purposes art serves for some people might be served by other things for others, which is an idle belief I’ve come to, and relates to [“Artists’ belief in their own primacy”](/artists-belief-in-their-own-primacy/). Recorded 23 November 2026.
 - Gal Beckerman, [“What If Our Ancestors Didn’t Feel Anything Like We Do?”](https://www.theatlantic.com/magazine/2026/01/human-ancestors-emotion-history/684959/) *The Atlantic* (January 2026; in print as “You Had to Be There”). A profile of the historian of emotions Rob Boddice and his argument that people in the past did not feel as we do. Recorded 30 November 2026.
 - Jordan Lee Borgman, [“Do You Have a Selkie or a Seal in the Family?”](https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family) *Aeon* (November 2026). On Irish families who believed they descended from selkies, and what those stories reveal about violence and grief in our kinship with nature. Recorded 30 November 2026.
+- María Angélica Thumala Olave, [*The Love of Books: Attachment to a Changing Cultural Object*](https://bookshop.org/a/113685/9781526158888) (Manchester University Press, 2026). Source: Rita Felski’s [review](https://thesociologicalreview.org/reviews/the-love-of-books-by-maria-angelica-thumala-olave/) in *The Sociological Review* (December 2026). Recorded 25 December 2026.
