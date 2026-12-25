@@ -7,7 +7,7 @@ description: "What individual style consists of, and how it forms, constrains, a
 notes:
   - title: "The sensibilities of writers and readers"
     url: "/the-sensibilities-of-writers-and-readers/"
-    date: "18 Dec"
+    date: "25 Dec"
   - title: "Digital design and typesetting inspiration"
     url: "/digital-design-and-typesetting-inspiration/"
     date: "13 Dec"

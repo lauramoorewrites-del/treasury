@@ -3,7 +3,7 @@ layout: default
 id: 52
 title: "The sensibilities of writers and readers"
 created: "24 July 2026"
-updated: "18 December 2026"
+updated: "25 December 2026"
 topics: [style, taste and judgment, reading, zadie smith, virginia woolf]
 related:
   - title: "What individual literary style consists of"
@@ -41,3 +41,9 @@ Virginia Woolf knew the role of sensibility in determining our reactions as read
 > Besides, everyone is born with a natural bias of his own in one direction rather than in another. He instinctively accepts Hardy’s vision rather than Jane Austen’s, and, reading with the current and not against it, is carried on easily and swiftly by the impetus of his own bent to the heart of his author’s genius. But then Jane Austen is repulsive to him. He can scarcely stagger through the desert of her novels. Sometimes this natural antagonism is too great to be overcome, but trial is always worth making.
 
 — Virginia Woolf, “How Should One Read a Book?,” *The Yale Review* 16, no. 1 (October 1926). Woolf cut this passage when she revised the essay for [*The Common Reader: Second Series*](https://gutenberg.net.au/ebooks03/0301251h.html) (Hogarth Press, 1932).
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+> Not surprisingly, people vary in their ability to detect ambiguity, and this ability is reliable across levels as Kess and Hoppe (in preparation) have pointed out in a re-analysis of their data for English and Japanese. Some individuals are simply more competent than others. While this may offer problems for some linguistic approaches, it is consistent with the consideration that the detection of ambiguity is just like any other psychological ability—some people are better than others.
+
+— Joseph F. Kess and Ronald A. Hoppe, *Ambiguity in Psycholinguistics* (John Benjamins, 1981), p. 39.
