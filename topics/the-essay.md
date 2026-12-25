@@ -5,6 +5,9 @@ topic: "the essay"
 permalink: /topics/the-essay/
 description: "The essay as a form, and essays worth returning to."
 notes:
+  - title: "Academic articles on Virginia Woolf’s A Room of One’s Own"
+    url: "/academic-articles-on-virginia-woolfs-a-room-of-ones-own/"
+    date: "24 Dec"
   - title: "On the essay as a form"
     url: "/on-the-essay-as-a-form/"
     date: "24 Dec"

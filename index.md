@@ -8,6 +8,9 @@ recent_exclude:
   - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "Academic articles on Virginia Woolf’s A Room of One’s Own"
+    url: "/academic-articles-on-virginia-woolfs-a-room-of-ones-own/"
+    date: "24 Dec"
   - title: "How emotion is (to be) used in the creation of art"
     url: "/how-emotion-is-to-be-used-in-the-creation-of-art/"
     date: "24 Dec"

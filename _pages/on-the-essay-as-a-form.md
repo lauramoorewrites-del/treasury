@@ -12,6 +12,8 @@ related:
     url: "/zadie-smiths-rectangle-essays/"
   - title: "Zadie Smith’s theories of fiction and writing"
     url: "/zadie-smiths-theories-of-fiction-and-writing/"
+  - title: "Academic articles on Virginia Woolf’s A Room of One’s Own"
+    url: "/academic-articles-on-virginia-woolfs-a-room-of-ones-own/"
 ---
 
 > This is quintessentially the essayist’s point of view: to convert the world and everything in it to a species of thinking.

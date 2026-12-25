@@ -4,6 +4,9 @@ title: "Virginia Woolf"
 topic: "virginia woolf"
 permalink: /topics/virginia-woolf/
 notes:
+  - title: "Academic articles on Virginia Woolf’s A Room of One’s Own"
+    url: "/academic-articles-on-virginia-woolfs-a-room-of-ones-own/"
+    date: "24 Dec"
   - title: "My theory of art and craft"
     url: "/my-theory-of-art-and-craft/"
     date: "21 Dec"
