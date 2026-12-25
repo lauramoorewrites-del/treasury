@@ -3,7 +3,7 @@ layout: default
 id: 87
 title: "Virginia Woolf’s real-life rooms"
 created: "3 October 2026"
-updated: "3 October 2026"
+updated: "25 December 2026"
 topics: [writers’ lives, gender, virginia woolf]
 related:
   - title: "The historical ability of writers to support themselves by writing"
@@ -112,6 +112,24 @@ related:
 
 > This is written at Rodmell; oh yes, & it is the best, the freest, the comfortablest summer we have ever had. Figure to yourself feet swollen in boots. One takes them off—that is my state without poor dear Nelly; with nice bright Annie. The rain pelts—look at it (as the people in The Waves are always saying) now. My dinner is cooking. I have so many rooms to sit in, I scarcely know which to choose. And new chairs. And comfort everywhere, & some beginnings of beauty. But it is the freedom from servants that is the groundwork & bedrock of all this expansion. After lunch we are alone till Breakfast. I say, as I walk the downs, never again never again. Cost what it may, I will never put my head into that noose again.
 
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+Katie da Cunha Lewin on Woolf’s writing lodge at Monk’s House:
+
+> […] but also as a way for her to signal her removal from the household: ‘writing outside the house was a way to isolate herself from interruption’. Or, as the British writer Jeanette Winterson neatly describes, it was a kind of ‘divorce from domesticity’; Woolf’s journey elsewhere, even only a few metres, allowed her an important psychological distance from the rules of home.
+
+— Katie da Cunha Lewin, [*The Writer’s Room: The Hidden Worlds That Shape the Books We Love*](https://bookshop.org/a/113685/9780691283838) (Princeton University Press, 2026).
+
+> It may be, then, that the room of one’s own does not have quite the straightforward relationship to female creativity that Woolf imagined. She, after all, had by dint of circumstance always had a room and money of her own, and perhaps being the eternal conditions of her own writing they seemed to her indispensable. Yet she admits that the two female writers she unequivocally admired – Jane Austen and Emily Brontë – wrote in shared domestic space. The room, or the lack of it, doesn’t necessarily have anything to do with writing at all. It could be said that every woman should have a room of her own. But it may equally be the case that a room of her own enables the woman writer to shed her links with femininity and commit herself to the reiteration of ‘masculine values’. The room itself may be the embodiment of those values, a conception of ‘property’ that is at base unrelated to female nature.
+
+— Rachel Cusk, “Shakespeare’s Sisters,” in [*Coventry: Essays*](https://bookshop.org/a/113685/9780374126773) (Farrar, Straus and Giroux, 2019).
+
+Cusk’s twist: the room of one’s own is an embodiment of men’s values and doesn’t lead to “women’s writing” … of course, since Woolf always had them and valued them, does that mean (in Cusk’s view) that Woolf herself only wrote toward men’s values?
+
+> Until Woolf read Montaigne, his comments on the necessity of one’s own room had, to the best of my knowledge, lain dormant. They were not seen as particularly interesting, for the simple reason that they were usually read by gentlemen who already possessed such a space.
+
+— Stephen Leach, “A Back Shop All Our Own: Montaigne as a Possible Source for *A Room of One’s Own*,” *Woolf Studies Annual* (2022), p. 102.
 ---
 
 Reference:
