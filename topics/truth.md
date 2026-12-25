@@ -7,7 +7,7 @@ description: "What truth is, and how disclosure, fiction, and the mind bend it."
 notes:
   - title: "On who gets to write history"
     url: "/on-who-gets-to-write-history/"
-    date: "8 Dec"
+    date: "25 Dec"
   - title: "Artists’ belief in their own primacy"
     url: "/artists-belief-in-their-own-primacy/"
     date: "23 Nov"
