@@ -274,6 +274,13 @@ def main():
     if errors:
         print("Fix the errors above; topic pages were not rebuilt." if not check_only else "")
         sys.exit(1)
+    if not check_only:
+        try:  # keep the record of every update date current (_data/update_history.json)
+            sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+            import update_history
+            update_history.build()
+        except Exception as ex:  # noqa: BLE001
+            print("WARN  update history not rebuilt: " + str(ex))
     print("OK")
 
 
