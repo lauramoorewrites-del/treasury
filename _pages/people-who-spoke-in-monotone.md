@@ -4,7 +4,7 @@ id: 20
 title: "List of people who spoke flatly, in monotone"
 created: "27 June 2026"
 updated: "26 December 2026"
-topics: [neurodivergence]
+topics: [the other arts]
 related:
   - title: "List of people with sensitivity to sound"
     url: "/people-with-sensitivity-to-sound/"

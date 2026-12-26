@@ -5,6 +5,9 @@ topic: "the other arts"
 permalink: /topics/the-other-arts/
 description: "Painting, music, photography, and film."
 notes:
+  - title: "List of people who spoke flatly, in monotone"
+    url: "/people-who-spoke-in-monotone/"
+    date: "26 Dec"
   - title: "Collage of Ali Smith’s Autumn"
     url: "/collage-of-ali-smiths-autumn/"
     date: "13 Dec"
