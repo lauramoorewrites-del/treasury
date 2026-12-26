@@ -5,7 +5,6 @@ intro: What you see is an experiment I began in June 2026, inspired by the digit
 intro2: "You'll find all manner of lists, loose assocations, sketched ideas, and brief reactions. These entries are a complement to my more fully-realized thinking expressed in my essays, collected here:"
 recent_exclude:
   - "/what-this-is/"
-  - "/memory/"
   - "/on-hevel-and-vanity/"
 recent:
   - title: "Reading list"
