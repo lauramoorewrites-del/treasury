@@ -60,6 +60,8 @@ def build():
         cur = iso(field(text, "updated"))
         if cur:
             dates.add(cur)
+            # a later date that was rolled back (a correction wrongly marked as an update) doesn't count
+            dates = {d for d in dates if d <= cur}
         created = iso(field(text, "created"))
         title = field(text, "title").strip().strip('"')
         data[slug] = {"title": title, "created": created, "updates": sorted(dates)}

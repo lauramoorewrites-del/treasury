@@ -5,9 +5,6 @@ topic: "the other arts"
 permalink: /topics/the-other-arts/
 description: "Painting, music, photography, and film."
 notes:
-  - title: "List of people who spoke flatly, in monotone"
-    url: "/people-who-spoke-in-monotone/"
-    date: "26 Dec"
   - title: "Collage of Ali Smith’s Autumn"
     url: "/collage-of-ali-smiths-autumn/"
     date: "13 Dec"
@@ -35,6 +32,9 @@ notes:
   - title: "The style of portrait artist Michael Shane Neal"
     url: "/the-style-of-portrait-artist-michael-shane-neal/"
     date: "19 Aug"
+  - title: "List of people who spoke flatly, in monotone"
+    url: "/people-who-spoke-in-monotone/"
+    date: "27 Jun"
 see_also:
   - title: "writers’ lives"
     url: "/topics/writers-lives/"
