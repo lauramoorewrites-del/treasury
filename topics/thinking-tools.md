@@ -5,6 +5,9 @@ topic: "thinking tools"
 permalink: /topics/thinking-tools/
 description: "Frameworks and concepts that help in thinking about other things."
 notes:
+  - title: "List of my personal touchstones"
+    url: "/on-my-personal-touchstones/"
+    date: "26 Dec"
   - title: "Donna Haraway’s god trick"
     url: "/donna-haraways-god-trick/"
     date: "25 Dec"
@@ -16,9 +19,6 @@ notes:
     date: "16 Sep"
   - title: "Averted vision, a technique for seeing in astronomy"
     url: "/averted-vision/"
-    date: "27 Jun"
-  - title: "List of my personal touchstones"
-    url: "/on-my-personal-touchstones/"
     date: "27 Jun"
 see_also:
   - title: "ways of knowing"
