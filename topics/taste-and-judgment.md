@@ -5,6 +5,9 @@ topic: "taste and judgment"
 permalink: /topics/taste-and-judgment/
 description: "How aesthetic judgments form, spread, and are shared."
 notes:
+  - title: "The historical confession album"
+    url: "/the-historical-confession-album/"
+    date: "26 Dec"
   - title: "How self-interested motives can lead to negative judgments about a work"
     url: "/how-self-interested-motives-can-lead-to-negative-judgments-about-a-work/"
     date: "25 Dec"

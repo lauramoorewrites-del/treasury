@@ -5,6 +5,9 @@ topic: "memory and the commonplace"
 permalink: /topics/memory-and-the-commonplace/
 description: "Memory, notebooks, and the commonplace tradition this site belongs to."
 notes:
+  - title: "The historical confession album"
+    url: "/the-historical-confession-album/"
+    date: "26 Dec"
   - title: "List of my personal touchstones"
     url: "/on-my-personal-touchstones/"
     date: "26 Dec"

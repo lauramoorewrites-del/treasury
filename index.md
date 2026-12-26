@@ -7,6 +7,9 @@ recent_exclude:
   - "/what-this-is/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "The historical confession album"
+    url: "/the-historical-confession-album/"
+    date: "26 Dec"
   - title: "Reading list"
     url: "/reading-list/"
     date: "26 Dec"

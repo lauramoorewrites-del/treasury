@@ -5,6 +5,9 @@ topic: "self-knowledge"
 permalink: /topics/self-knowledge/
 description: "The difficulty of seeing and knowing oneself."
 notes:
+  - title: "The historical confession album"
+    url: "/the-historical-confession-album/"
+    date: "26 Dec"
   - title: "On changing my mind about good taste"
     url: "/on-changing-my-mind-about-good-taste/"
     date: "23 Dec"

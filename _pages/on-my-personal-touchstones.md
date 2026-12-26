@@ -6,6 +6,8 @@ created: "23 June 2026"
 updated: "26 December 2026"
 topics: [thinking tools, memory and the commonplace]
 related:
+  - title: "The historical confession album"
+    url: "/the-historical-confession-album/"
   - title: "What this is"
     url: "/what-this-is/"
   - title: "Donna Haraway’s god trick"
