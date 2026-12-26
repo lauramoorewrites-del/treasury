@@ -20,9 +20,6 @@ notes:
   - title: "The medieval anchorhold at Disibodenberg"
     url: "/the-medieval-anchorhold-at-disibodenberg/"
     date: "28 Jun"
-  - title: "Memory"
-    url: "/memory/"
-    date: "18 Jun"
 see_also:
   - title: "language and translation"
     url: "/topics/language-and-translation/"

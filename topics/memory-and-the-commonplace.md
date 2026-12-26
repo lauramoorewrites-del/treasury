@@ -29,9 +29,6 @@ notes:
   - title: "Books that unfold through connection-making"
     url: "/books-that-makes-connections/"
     date: "25 Jun"
-  - title: "Memory"
-    url: "/memory/"
-    date: "18 Jun"
 see_also:
   - title: "language and translation"
     url: "/topics/language-and-translation/"

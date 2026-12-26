@@ -6,8 +6,6 @@ created: "18 June 2026"
 updated: "25 December 2026"
 topics: [memory and the commonplace, the medieval]
 related:
-  - title: "Memory"
-    url: "/memory/"
   - title: "The practice of keeping notebooks"
     url: "/the-practice-of-keeping-notebooks/"
   - title: "List of my personal touchstones"

@@ -10,8 +10,6 @@ related:
     url: "/what-this-is/"
   - title: "Collected reflections on cross-language literary translating"
     url: "/cross-language-literary-translating/"
-  - title: "Memory"
-    url: "/memory/"
 figuring_out:
   - "Was Jerome's choice of vanitas a genuine mistranslation, or a deliberate interpretive move?"
   - "What other biblical concepts drifted this far through successive translation?"

@@ -12,8 +12,6 @@ related:
     url: "/writing-as-a-physical-practice/"
   - title: "An inability to remember the specifics of books and movies and other forms of narrative"
     url: "/an-inability-to-remember-the-specifics/"
-  - title: "Memory"
-    url: "/memory/"
   - title: "On writing as a way of learning"
     url: "/on-writing-as-a-way-of-learning/"
 ---

@@ -6,8 +6,6 @@ created: "6 August 2026"
 updated: "6 August 2026"
 topics: [memory and the commonplace, reading]
 related:
-  - title: "Memory"
-    url: "/memory/"
   - title: "The practice of keeping notebooks"
     url: "/the-practice-of-keeping-notebooks/"
   - title: "Unconscious thought and creativity"
