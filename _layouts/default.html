@@ -179,6 +179,11 @@
   document.querySelectorAll('.body-content blockquote + p').forEach(function(p){
     if(/^\s*[\u2014\u2013]/.test(p.textContent)) p.classList.add('attribution');
   });
+  /* The same style for a dash line right after an image (citation of a pictured source). */
+  document.querySelectorAll('.body-content p').forEach(function(p){
+    var prev=p.previousElementSibling;
+    if(prev&&prev.tagName==='P'&&prev.querySelector('img')&&!prev.textContent.trim()&&/^\s*[\u2014\u2013]/.test(p.textContent)&&!p.closest('.gallery-grid')) p.classList.add('attribution');
+  });
   </script>
   <script>
   /* Footnotes to sidenotes: copy each kramdown footnote beside its reference. CSS shows them in the margin on
