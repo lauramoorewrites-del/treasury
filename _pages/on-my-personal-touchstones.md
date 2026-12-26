@@ -20,11 +20,15 @@ Every so often, I encounter an idea that embeds in my mind and becomes a durable
 
 ### [Donna Haraway’s god trick](/donna-haraways-god-trick/)
 
-Or the fact that certain speakers pretend to a “view from nowhere,” to an inhuman objectivity.
+Donna Haraway deconstructed an implicit stance of certain writing, wherein speakers pretend to a “view from nowhere,” to an inhuman objectivity.
 
-This grates on me very much; I’ve found over time that the deployment of such a trick bothers me more than the average bear (I realized this without knowing how to articulate the concept).
+The stance she describes grates on me very much. Without knowing how to articulate the concept, I’ve known for a long time that the use of this trick bothers me more than most other people.
 
-But the concept isn’t just useful for naming a personal aversion. It’s also a useful frame for distinguishing claims of authority that are embedded in the style or voice of a text.
+But the concept isn’t just useful for naming a personal aversion. It’s also a useful frame for distinguishing claims of authority that are embedded in the style or voice of a text. That’s how I used it in my *Electric Literature* piece, [“Nonfiction Isn’t False, but Who Says It’s True?,”](https://electricliterature.com/nonfiction-isnt-false-but-who-says-its-true/) where I brought in real-life encounters with that assumption of authority:
+
+> The “god trick” names a tone that has always bothered me—one I recognized instantly but never had words for. It’s that because-I-said-so voice in the literary criticism I read in college—a tone that brooked no dissent, couldn’t even imagine it. It’s less prevalent now but hasn’t disappeared. A recent Emily Dickinson biographer wrote from on high even as he made wildly subjective judgments, like his observation (in reference to Dickinson’s esteem for a Longfellow poem) that the “quantity of mediocre writing she took seriously can be alarming.” (Passive voice—the preferred style of gods.) I recognized it too in some partners I worked for as a young lawyer, who would never concede any limit to their understanding. If they saw something a certain way, well that was the only way to see it.
+
+— Laura Cecile Moore, [“Nonfiction Isn’t False, but Who Says It’s True?”](https://electricliterature.com/nonfiction-isnt-false-but-who-says-its-true/) *Electric Literature* (2025).
 
 <p class="fleuron" aria-hidden="true">❧</p>
 
