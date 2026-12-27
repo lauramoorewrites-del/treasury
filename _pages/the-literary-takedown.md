@@ -3,7 +3,7 @@ layout: default
 id: 84
 title: "On the critical form of the takedown"
 created: "29 September 2026"
-updated: "26 October 2026"
+updated: "27 December 2026"
 topics: [criticism, reading lists, virginia woolf]
 related:
   - title: "The job of criticism"
@@ -29,6 +29,10 @@ related:
 > And who is Dale Peck? the reader may legitimately ask. Peck is a 36-year-old novelist and critic who has created a furor in the literary world by lobbing grenades in the back pages of *The New Republic* intended not to disparage, not to bring down a peg, but to destroy his victims—usually established writers whom Peck deems a threat to literature.
 
 — James Atlas, [“The Takedown Artist,”](https://www.nytimes.com/2003/10/26/magazine/the-takedown-artist.html) *The New York Times Magazine* (2003).
+
+> In my capacity of critic I never stab anybody, for I know how life-denying it is to be stabbed. Writing a book is damned difficult work, and you ought to praise any book if you can. But praise is a bland commodity and readers don’t like to read it.
+
+— Anthony Burgess, “The Anachronist Strikes Back,” *The Times Literary Supplement*, 2 August 1985, p. 850, answering the reviewers of his novel *The Kingdom of the Wicked*. Quoted in Anthony Brandt’s introduction to [*Pushcart’s Complete Rotten Reviews & Rejections*](https://bookshop.org/a/113685/9781888889048), ed. Bill Henderson and André Bernard (Pushcart Press, 1998), pp. 14–15.
 
 ## Examples
 
