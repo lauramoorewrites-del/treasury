@@ -5,6 +5,9 @@ topic: "philosophy"
 permalink: /topics/philosophy/
 description: "Entries drawing directly on philosophers and philosophical arguments."
 notes:
+  - title: "What is the nature of art?"
+    url: "/what-is-the-nature-of-art/"
+    date: "28 Dec"
   - title: "Jacques Rancière’s critiques of labor history and their broader applicability"
     url: "/jacques-rancieres-critiques-of-labor-history-and-their-broader-applicability/"
     date: "25 Dec"

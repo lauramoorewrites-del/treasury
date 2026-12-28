@@ -6,6 +6,8 @@ created: "28 December 2026"
 updated: "28 December 2026"
 topics: [the other arts, reading]
 related:
+  - title: "What is the nature of art?"
+    url: "/what-is-the-nature-of-art/"
   - title: "The novel as a source of truth"
     url: "/the-novel-as-a-source-of-truth/"
   - title: "Hospitality as a framework for receiving art"

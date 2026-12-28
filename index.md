@@ -7,6 +7,9 @@ recent_exclude:
   - "/what-this-is/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "What is the nature of art?"
+    url: "/what-is-the-nature-of-art/"
+    date: "28 Dec"
   - title: "What do we seek from art?"
     url: "/what-do-we-seek-from-art/"
     date: "28 Dec"
