@@ -3,9 +3,11 @@ layout: default
 id: 118
 title: "On the difference between explication and emancipation (à la Rancière)"
 created: "1 December 2026"
-updated: "1 December 2026"
+updated: "28 December 2026"
 topics: [philosophy, ways of knowing]
 related:
+  - title: "The work of art exists in the encounter, not the object"
+    url: "/the-work-of-art-exists-in-the-encounter/"
   - title: "Jacques Rancière’s critiques of labor history and their broader applicability"
     url: "/jacques-rancieres-critiques-of-labor-history-and-their-broader-applicability/"
   - title: "On writing as a way of learning"
@@ -55,3 +57,9 @@ This is centrally what Rancière’s *The Ignorant Schoolmaster* is about. Again
 Each time the teacher instructs the student, they are reinforcing the lesson that the student is intrinsically incapable and must depend on the teacher for knowledge, keeping them subjugated to the teacher. The reversal of that scenario is emancipation: a state in which the individual is freed from intellectual dependency and passive obedience.
 
 It’s an interesting idea, albeit taken to an extreme degree. I’m not inclined to say that the “disturbing corollary” noted by Rancière *always* holds true for teaching-by-explication, but I believe it holds true far more than we realize or would like to admit.
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+> A successful work has the strange power to teach its own lesson.
+
+— Maurice Merleau-Ponty, “Cézanne’s Doubt,” in [*Sense and Non-Sense*](https://bookshop.org/a/113685/9780810101661), trans. Hubert L. Dreyfus and Patricia Allen Dreyfus (Northwestern University Press, 1964), p. 19.

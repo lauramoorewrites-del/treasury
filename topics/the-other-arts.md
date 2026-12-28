@@ -5,6 +5,9 @@ topic: "the other arts"
 permalink: /topics/the-other-arts/
 description: "Painting, music, photography, and film."
 notes:
+  - title: "On the idea that different art forms are simply different channels for expressing an unformed idea"
+    url: "/art-forms-as-channels-for-an-unformed-idea/"
+    date: "28 Dec"
   - title: "The work of art exists in the encounter, not the object"
     url: "/the-work-of-art-exists-in-the-encounter/"
     date: "28 Dec"

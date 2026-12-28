@@ -3,9 +3,11 @@ layout: default
 id: 128
 title: "The reader creates the author"
 created: "23 December 2026"
-updated: "23 December 2026"
+updated: "28 December 2026"
 topics: [reading, writers’ lives, criticism]
 related:
+  - title: "The work of art exists in the encounter, not the object"
+    url: "/the-work-of-art-exists-in-the-encounter/"
   - title: "On how readers make the book"
     url: "/on-how-readers-make-the-book/"
   - title: "The sensibilities of writers and readers"
@@ -39,3 +41,11 @@ I’m not the first to wonder at this, of course.
 > As we saw in the previous chapter, writer’s houses have always been a source of fascination as well as a popular tourist destination; people were heading to the site of the Italian poet Petrarch’s house in the fourteenth century and looking for evidence of the life of Shakespeare in Stratford-upon-Avon not long after he died in 1616. This interest in writers’ origins was echoed and extended when, around the mid-nineteenth century, it became possible to read the writer in interview, and celebrity culture as we would recognise it today began in earnest, the first celebrity writers in the Western world commonly thought to be Romantic poets such as Lord Byron.
 
 — Katie da Cunha Lewin, [*The Writer’s Room: The Hidden Worlds That Shape the Books We Love*](https://bookshop.org/a/113685/9780691283838) (Princeton University Press, 2026).
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+In the below passage, we can take Merleau-Ponty literally, to be assigning full authority to the artist’s intent. Or we can view his “artist” as a constructed entity — a being inferred by the person reading (viewing) the work.
+
+> The reader or spectator who follows the clues of the book or painting, by setting up stepping stones and rebounding from side to side guided by the obscure clarity of a particular style, will end by discovering what the artist wanted to communicate.
+
+— Maurice Merleau-Ponty, “Cézanne’s Doubt,” in [*Sense and Non-Sense*](https://bookshop.org/a/113685/9780810101661), trans. Hubert L. Dreyfus and Patricia Allen Dreyfus (Northwestern University Press, 1964), pp. 19–20.
