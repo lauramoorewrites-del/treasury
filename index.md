@@ -7,6 +7,9 @@ recent_exclude:
   - "/what-this-is/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "Meaning in a work that the writer didn’t consciously put there"
+    url: "/meaning-the-writer-didnt-consciously-put-there/"
+    date: "28 Dec"
   - title: "Creative works as an external encryption of the self"
     url: "/creative-works-as-a-physical-encryption-of-the-self/"
     date: "28 Dec"

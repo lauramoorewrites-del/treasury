@@ -5,6 +5,9 @@ topic: "reading"
 permalink: /topics/reading/
 description: "Habits of reading, forgetting, and reading other writers."
 notes:
+  - title: "Meaning in a work that the writer didn’t consciously put there"
+    url: "/meaning-the-writer-didnt-consciously-put-there/"
+    date: "28 Dec"
   - title: "Reading list"
     url: "/reading-list/"
     date: "26 Dec"

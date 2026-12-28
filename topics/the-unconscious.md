@@ -5,6 +5,9 @@ topic: "the unconscious"
 permalink: /topics/the-unconscious/
 description: "Thought that happens below awareness, and how it has been conceived."
 notes:
+  - title: "Meaning in a work that the writer didn’t consciously put there"
+    url: "/meaning-the-writer-didnt-consciously-put-there/"
+    date: "28 Dec"
   - title: "The unconscious mind at work when problems are set aside"
     url: "/the-unconscious-mind-at-work-when-problems-are-set-aside/"
     date: "18 Dec"

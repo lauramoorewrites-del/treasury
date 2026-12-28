@@ -5,6 +5,9 @@ topic: "criticism"
 permalink: /topics/criticism/
 description: "What critics do, how judgment is communicated, and the forms criticism takes."
 notes:
+  - title: "Meaning in a work that the writer didn’t consciously put there"
+    url: "/meaning-the-writer-didnt-consciously-put-there/"
+    date: "28 Dec"
   - title: "On the critical form of the takedown"
     url: "/the-literary-takedown/"
     date: "27 Dec"
