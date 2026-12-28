@@ -6,6 +6,8 @@ created: "28 December 2026"
 updated: "28 December 2026"
 topics: [reading, the unconscious, criticism]
 related:
+  - title: "The inherent tension in New Criticism’s position that the author is irrelevant but also the text reflects some latent pattern or design"
+    url: "/the-inherent-tension-in-new-criticism/"
   - title: "The reader creates the author"
     url: "/the-reader-creates-the-author/"
   - title: "Unconscious thought and creativity"

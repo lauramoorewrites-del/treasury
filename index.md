@@ -7,6 +7,9 @@ recent_exclude:
   - "/what-this-is/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "The inherent tension in New Criticism’s position that the author is irrelevant but also the text reflects some latent pattern or design"
+    url: "/the-inherent-tension-in-new-criticism/"
+    date: "28 Dec"
   - title: "Meaning in a work that the writer didn’t consciously put there"
     url: "/meaning-the-writer-didnt-consciously-put-there/"
     date: "28 Dec"
