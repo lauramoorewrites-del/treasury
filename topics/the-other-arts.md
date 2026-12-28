@@ -35,9 +35,6 @@ notes:
   - title: "The style of portrait artist Michael Shane Neal"
     url: "/the-style-of-portrait-artist-michael-shane-neal/"
     date: "19 Aug"
-  - title: "List of people who spoke flatly, in monotone"
-    url: "/people-who-spoke-in-monotone/"
-    date: "27 Jun"
 see_also:
   - title: "writers’ lives"
     url: "/topics/writers-lives/"
