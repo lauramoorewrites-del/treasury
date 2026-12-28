@@ -4,7 +4,7 @@ id: 61
 title: "Sensory sensitivity"
 created: "7 August 2026"
 updated: "28 December 2026"
-topics: [perception, neurodivergence, fiction and the novel, eugene vodolazkin]
+topics: [perception, neurodivergence, fiction and the novel]
 related:
   - title: "List of people with sensitivity to sound"
     url: "/people-with-sensitivity-to-sound/"

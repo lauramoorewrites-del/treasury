@@ -4,9 +4,6 @@ title: "Eugene Vodolazkin"
 topic: "eugene vodolazkin"
 permalink: /topics/eugene-vodolazkin/
 notes:
-  - title: "Sensory sensitivity"
-    url: "/sensory-sensitivity/"
-    date: "28 Dec"
   - title: "Attention and description as involuntary paths to love"
     url: "/attention-and-description-as-involuntary-paths-to-love/"
     date: "25 Dec"
