@@ -5,6 +5,9 @@ topic: "the other arts"
 permalink: /topics/the-other-arts/
 description: "Painting, music, photography, and film."
 notes:
+  - title: "The work of art exists in the encounter, not the object"
+    url: "/the-work-of-art-exists-in-the-encounter/"
+    date: "28 Dec"
   - title: "What do we seek from art?"
     url: "/what-do-we-seek-from-art/"
     date: "28 Dec"

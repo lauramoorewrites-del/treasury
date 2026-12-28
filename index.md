@@ -7,6 +7,9 @@ recent_exclude:
   - "/what-this-is/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "The work of art exists in the encounter, not the object"
+    url: "/the-work-of-art-exists-in-the-encounter/"
+    date: "28 Dec"
   - title: "What is the nature of art?"
     url: "/what-is-the-nature-of-art/"
     date: "28 Dec"
