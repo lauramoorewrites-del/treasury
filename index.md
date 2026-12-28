@@ -7,6 +7,9 @@ recent_exclude:
   - "/what-this-is/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "What do we seek from art?"
+    url: "/what-do-we-seek-from-art/"
+    date: "28 Dec"
   - title: "The inherent tension in New Criticism’s position that the author is irrelevant but also the text reflects some latent pattern or design"
     url: "/the-inherent-tension-in-new-criticism/"
     date: "28 Dec"

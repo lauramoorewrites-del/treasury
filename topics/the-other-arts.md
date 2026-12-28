@@ -5,6 +5,9 @@ topic: "the other arts"
 permalink: /topics/the-other-arts/
 description: "Painting, music, photography, and film."
 notes:
+  - title: "What do we seek from art?"
+    url: "/what-do-we-seek-from-art/"
+    date: "28 Dec"
   - title: "Collage of Ali Smith’s Autumn"
     url: "/collage-of-ali-smiths-autumn/"
     date: "13 Dec"
