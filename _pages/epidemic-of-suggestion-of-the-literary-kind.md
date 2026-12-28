@@ -3,7 +3,7 @@ layout: default
 id: 79
 title: "Epidemic of suggestion of the literary kind"
 created: "17 September 2026"
-updated: "25 December 2026"
+updated: "28 December 2026"
 topics: [taste and judgment, criticism, leo tolstoy, virginia woolf]
 related:
   - title: "‘Radiation from that narrow circle’ and other accounts of borrowed vision"
@@ -37,6 +37,16 @@ Early in her essay on Edward Gibbon, Woolf credits his reputation to "those vagu
 > Walt Whitman has somewhere a fine and just distinction between “loving by allowance” and “loving with personal love.” This distinction applies to books as well as to men and women; and in the case of the not very numerous authors who are the objects of the personal affection, it brings a curious consequence with it. There is much more difference as to their best work than in the case of those others who are loved “by allowance” by convention, and because it is felt to be the right and proper thing to love them.
 
 — George Saintsbury, Preface to Jane Austen, [*Pride and Prejudice*](https://www.gutenberg.org/ebooks/1342), illus. Hugh Thomson (George Allen, 1894).
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+> But people who think that they have a reputation to lose in the matter of knowledge, have looked into cyclopædias and histories of philosophy or literature, and possessed themselves of the duly balanced epithets concerning the immortals. They are not left to their own unguided rashness, or their own unguided pusillanimity. And it is this sheeplike flock who have no direct impressions, no spontaneous delight, no genuine objection or self-confessed neutrality in relation to the writers become classic—it is these who are incapable of passing a genuine judgment on the living. Necessarily. The susceptibility they have kept active is a susceptibility to their own reputation for passing the right judgment, not the susceptibility to qualities in the object of judgment. Who learns to discriminate shades of colour by considering what is expected of him? The habit of expressing borrowed judgments stupefies the sensibilities, which are the only foundation of genuine judgments.
+>
+> […]
+>
+> And certainly a man who dares to say that he finds an eminent classic feeble here, extravagant there, and in general overrated, may chance to give an opinion which has some genuine discrimination in it concerning a new work or a living thinker—an opinion such as can hardly ever be got from the reputed judge who is a correct echo of the most approved phrases concerning those who have been already canonised.
+
+— George Eliot, “Judgments on Authors,” in “Leaves from a Note-Book,” collected in [*Essays and Leaves from a Note-Book*](https://archive.org/details/cu31924012963512), ed. Charles Lee Lewes (William Blackwood and Sons, 1884), pp. 364–66.
 
 <p class="fleuron" aria-hidden="true">❧</p>
 
