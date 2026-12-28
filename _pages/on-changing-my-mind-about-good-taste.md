@@ -3,7 +3,7 @@ layout: default
 id: 129
 title: "On changing my mind about good taste"
 created: "23 December 2026"
-updated: "23 December 2026"
+updated: "28 December 2026"
 topics: [taste and judgment, self-knowledge, memory and the commonplace]
 related:
   - title: "On philosophy as motivated reasoning"
@@ -42,6 +42,12 @@ My April 2025 writing revealed some hesitation. It left open a crack that my min
 
 > The rest of us mostly just accept that these works are phenomenal because we’re told so (and because these works are put behind ropes in museums), without experiencing the phenomenal qualities firsthand. (Or, maybe I just have bad taste.)
 
-“Or, maybe I just have bad taste.” That possibility, which was needed to preserve my own agreement with Henry’s theory, is what I came to definitively reject in my 2026 version.
+“Or, maybe I just have bad taste.” That possibility, which was needed to fit my own views with Henry’s theory, is what I came to definitively reject in my 2026 version.
 
-And I developed this “behind ropes in museums” theory into a more detailed account of what leads to a vast mass of people agreeing on the greatness of a work — with cultural cues (like museum ropes) and other forms of influence playing a larger role than we might admit.
+Whatever thought was behind this “behind ropes in museums” theory, it remained in my mind and evolved into a more detailed account of what leads to consensus on the greatness of a work. I believe cultural cues (like metaphorical museum ropes) play a larger role than we might admit.
+
+[insert fleuron]
+
+Dialogue continues to be the most useful refining agent for my own thinking on this subject. So I don’t forget, I want to record here the thoughts I expressed in a [Substack Note exchange](https://substack.com/profile/24557150-laura-cecile-moore/note/c-424266953) on what I mean when I say canonical status is partly arbitrary:
+
+No, I wouldn’t say those are the implicit assumptions. My view is that any canonization is partly arbitrary, so rightness/wrongness doesn’t come into it. The utility of recognizing the arbitrariness is to see that the work’s inherent qualities didn’t necessitate canonical status. It’s not as though, in every alternate universe in which the work existed, it would have achieved such heights. In other universes, other works that are now obscure or middling to us would have taken the work’s place. Works that are canonical bear some aesthetic strength for enough people, which is a necessary but not sufficient condition for canonization. I would interpret the “three generations” delay differently from Bloom. Only works whose aesthetic strength can be seen outside their own historical settings will become canonical, and reputations need time to harden into something durable. Sort of like a temporal tipping point. A work that has only 15 minutes of fame doesn’t benefit from the broad network of publicly expressed regard that keeps a work in the societal consciousness for the generations needed to form an enduring monument that’s suspended across that societal consciousness, so to speak.
