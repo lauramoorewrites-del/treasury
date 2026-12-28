@@ -1,9 +1,9 @@
 ---
 layout: default
 id: 106
-title: "Creative works as a physical encryption of the self"
+title: "Creative works as an external encryption of the self"
 created: "26 October 2026"
-updated: "26 October 2026"
+updated: "28 December 2026"
 topics: [style, writers’ lives, zadie smith]
 related:
   - title: "On the person as text and a life as a person’s greatest creative work"
@@ -29,3 +29,11 @@ related:
 > And spend a little more time in that capacious mind that I never got to know very well in life but which is preserved for all eternity in words, thank God.
 
 — Zadie Smith, “What Lodged in Her Mind: Remembering Hilary Mantel,” in *Dead and Alive* (Penguin Press, 2025).
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+> *Interviewers: Is there a hidden pattern behind the whole of an author’s work, what Henry James called “a figure in the carpet”?*
+>
+> (He looked dubious.)
+
+— E. M. Forster, interviewed by P. N. Furbank and F. J. H. Haskell, [“E. M. Forster, The Art of Fiction No. 1,”](https://www.theparisreview.org/interviews/5219/the-art-of-fiction-no-1-e-m-forster) *The Paris Review* 1 (Spring 1953); collected in *Writers at Work: The Paris Review Interviews, First Series*, ed. Malcolm Cowley (Penguin, 1977), p. 33.

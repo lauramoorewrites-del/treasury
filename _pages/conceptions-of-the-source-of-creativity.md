@@ -14,7 +14,7 @@ related:
     url: "/unconscious-thought-and-creativity/"
   - title: "The apple tree as a metaphor for overflowing ideas"
     url: "/the-apple-tree-as-a-metaphor-for-overflowing-ideas/"
-  - title: "Creative works as a physical encryption of the self"
+  - title: "Creative works as an external encryption of the self"
     url: "/creative-works-as-a-physical-encryption-of-the-self/"
 ---
 

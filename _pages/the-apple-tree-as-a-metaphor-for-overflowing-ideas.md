@@ -10,7 +10,7 @@ related:
     url: "/the-self-imposed-pressure-to-create/"
   - title: "Conceptions of the source of creativity"
     url: "/conceptions-of-the-source-of-creativity/"
-  - title: "Creative works as a physical encryption of the self"
+  - title: "Creative works as an external encryption of the self"
     url: "/creative-works-as-a-physical-encryption-of-the-self/"
   - title: "On projects as grown-up play"
     url: "/on-projects-as-grown-up-play/"
