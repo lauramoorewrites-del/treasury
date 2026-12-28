@@ -5,6 +5,9 @@ topic: "craft and practice"
 permalink: /topics/craft-and-practice/
 description: "The deliberate side of making: routines, techniques, tools, and the work of shaping."
 notes:
+  - title: "On the theory that art necessitates a lack of forethought"
+    url: "/art-and-the-lack-of-forethought/"
+    date: "28 Dec"
   - title: "How emotion is (to be) used in the creation of art"
     url: "/how-emotion-is-to-be-used-in-the-creation-of-art/"
     date: "25 Dec"
