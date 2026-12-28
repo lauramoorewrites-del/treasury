@@ -37,3 +37,7 @@ related:
 > (He looked dubious.)
 
 — E. M. Forster, interviewed by P. N. Furbank and F. J. H. Haskell, [“E. M. Forster, The Art of Fiction No. 1,”](https://www.theparisreview.org/interviews/5219/the-art-of-fiction-no-1-e-m-forster) *The Paris Review* 1 (Spring 1953); collected in *Writers at Work: The Paris Review Interviews, First Series*, ed. Malcolm Cowley (Penguin, 1977), p. 33.
+
+> What was it Mahler said?—“anyone will sufficiently understand me who will trace my development through my nine symphonies.” This seems odd to me; I couldn’t imagine myself making such a remark; it seems too uncasual. Other authors find themselves much more an object of study. I am conceited, but not interested in myself in this particular way.
+
+— E. M. Forster, interviewed by P. N. Furbank and F. J. H. Haskell, [“E. M. Forster, The Art of Fiction No. 1,”](https://www.theparisreview.org/interviews/5219/the-art-of-fiction-no-1-e-m-forster) *The Paris Review* 1 (Spring 1953); collected in *Writers at Work: The Paris Review Interviews, First Series*, ed. Malcolm Cowley (Penguin, 1977), pp. 24–25.
