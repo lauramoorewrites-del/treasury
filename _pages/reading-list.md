@@ -3,7 +3,7 @@ layout: default
 id: 9
 title: "Reading list"
 created: "26 June 2026"
-updated: "26 December 2026"
+updated: "28 December 2026"
 topics: [reading lists, reading]
 related:
   - title: "My favorite essays"
@@ -39,3 +39,4 @@ Running list of texts to read, with source and date recorded.
 - Jordan Lee Borgman, [“Do You Have a Selkie or a Seal in the Family?”](https://aeon.co/essays/do-you-have-a-selkie-or-a-seal-in-the-family) *Aeon* (November 2026). Recorded 30 November 2026.
 - María Angélica Thumala Olave, [*The Love of Books: Attachment to a Changing Cultural Object*](https://bookshop.org/a/113685/9781526158888) (Manchester University Press, 2026). Source: Rita Felski’s [review](https://thesociologicalreview.org/reviews/the-love-of-books-by-maria-angelica-thumala-olave/) in *The Sociological Review* (December 2026). Recorded 25 December 2026.
 - Andrew Holleran, [*Dancer from the Dance*](https://bookshop.org/a/113685/9780060937065) (1978). Personal recommendation from CD. Recorded 26 December 2026.
+- George Washington Cable (1844–1925), fiction of New Orleans and the South, e.g. *Old Creole Days* (1879) and *The Grandissimes* (1880). Recommended by Rebecca West: “There really were beautiful writers in America like G. W. Cable, who wrote about the South in the middle of last century. It’s very rich, rather Balzacian sort of stuff about the South, New Orleans and so on. But nobody reads him now.” Rebecca West, interviewed by Marina Warner, [“The Art of Fiction No. 65,”](https://www.theparisreview.org/interviews/3249/the-art-of-fiction-no-65-rebecca-west) *The Paris Review* 79 (Spring 1981); collected in *Writers at Work: The Paris Review Interviews, Sixth Series*, ed. George Plimpton (Viking, 1984), p. 31. Recorded 28 December 2026.
