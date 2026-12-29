@@ -3,7 +3,7 @@ layout: default
 id: 95
 title: "On the value of ignorance"
 created: "20 October 2026"
-updated: "31 October 2026"
+updated: "29 December 2026"
 topics: [ways of knowing, philosophy, inspiration]
 related:
   - title: "Averted vision, a technique for seeing in astronomy"
@@ -33,3 +33,9 @@ related:
 > What you don’t know about something is also a form of knowledge, though much harder to understand. In many ways, making art is like blindly trying to see the shape of what you don’t know yet. Whenever you catch a little glimpse of your blind spot, of your ignorance, of your vulnerability, of that unknown, don’t be afraid or embarrassed to stare at it. Instead, try to relish in its profound mystery. Art is about taking the risk of engaging in something somewhat ridiculous and irrational simply because you need to get a closer look at it.
 
 — Teresita Fernández, [commencement address](https://speakola.com/grad/teresita-fernndez-vcu-school-of-the-arts-2013), Virginia Commonwealth University School of the Arts (2013).
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+> … at once it struck me, what quality went to form a Man of Achievement especially in Literature & which Shakespeare possessed so enormously — I mean Negative Capability, that is when man is capable of being in uncertainties, Mysteries, doubts, without any irritable reaching after fact & reason — Coleridge, for instance, would let go by a fine isolated verisimilitude caught from the Penetralium of mystery, from being incapable of remaining content with half knowledge.
+
+— John Keats, letter to George and Tom Keats, 21, 27 (?) December 1817, in [*The Letters of John Keats, 1814–1821*](https://archive.org/details/lettersofjohnkea0001unse), ed. Hyder Edward Rollins, vol. 1 (Harvard University Press, 1958), p. 193.
