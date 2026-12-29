@@ -7,7 +7,7 @@ description: "Lists, bibliographies, and reference works."
 notes:
   - title: "Reading list"
     url: "/reading-list/"
-    date: "28 Dec"
+    date: "29 Dec"
   - title: "On the critical form of the takedown"
     url: "/the-literary-takedown/"
     date: "27 Dec"

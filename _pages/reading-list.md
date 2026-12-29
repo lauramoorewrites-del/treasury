@@ -3,7 +3,7 @@ layout: default
 id: 9
 title: "Reading list"
 created: "26 June 2026"
-updated: "28 December 2026"
+updated: "29 December 2026"
 topics: [reading lists, reading]
 related:
   - title: "My favorite essays"
@@ -40,3 +40,8 @@ Running list of texts to read, with source and date recorded.
 - María Angélica Thumala Olave, [*The Love of Books: Attachment to a Changing Cultural Object*](https://bookshop.org/a/113685/9781526158888) (Manchester University Press, 2026). Source: Rita Felski’s [review](https://thesociologicalreview.org/reviews/the-love-of-books-by-maria-angelica-thumala-olave/) in *The Sociological Review* (December 2026). Recorded 25 December 2026.
 - Andrew Holleran, [*Dancer from the Dance*](https://bookshop.org/a/113685/9780060937065) (1978). Personal recommendation from CD. Recorded 26 December 2026.
 - George Washington Cable (1844–1925), fiction of New Orleans and the South, e.g. *Old Creole Days* (1879) and *The Grandissimes* (1880). Recommended by Rebecca West: “There really were beautiful writers in America like G. W. Cable, who wrote about the South in the middle of last century. It’s very rich, rather Balzacian sort of stuff about the South, New Orleans and so on. But nobody reads him now.” Rebecca West, interviewed by Marina Warner, [“The Art of Fiction No. 65,”](https://www.theparisreview.org/interviews/3249/the-art-of-fiction-no-65-rebecca-west) *The Paris Review* 79 (Spring 1981); collected in *Writers at Work: The Paris Review Interviews, Sixth Series*, ed. George Plimpton (Viking, 1984), p. 31. Recorded 28 December 2026.
+- Henry James, [*The Figure in the Carpet*](https://www.gutenberg.org/ebooks/645) (1896). Added because its themes relate to my interests: the hidden pattern in an author’s work, and meaning the writer may or may not have put there. Recorded 29 December 2026.
+- Henry James, [*The Aspern Papers*](https://www.gutenberg.org/ebooks/211) (1888). Added because its themes relate to my interests: the pursuit of a dead writer through letters and relics. Recorded 29 December 2026.
+- Honoré de Balzac, [*The Unknown Masterpiece*](https://www.gutenberg.org/ebooks/23060) (1831). Added because its themes relate to my interests: the artist, expression, and the work no one else can see. Recorded 29 December 2026.
+- W. Somerset Maugham, [*Cakes and Ale*](https://bookshop.org/a/113685/9780375725029) (1930). Added because its themes relate to my interests: how a writer’s reputation and biography are made after the fact. Recorded 29 December 2026.
+- Ben Lerner, [*Leaving the Atocha Station*](https://bookshop.org/a/113685/9781566892742) (2011). Added because its themes relate to my interests: taste, authenticity, and how we respond to art. Recorded 29 December 2026.
