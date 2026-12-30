@@ -7,6 +7,9 @@ recent_exclude:
   - "/what-this-is/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "Holding conflict in the mind without resolving it"
+    url: "/holding-conflict-in-the-mind/"
+    date: "30 Dec"
   - title: "On the value of uncertainty"
     url: "/on-the-value-of-uncertainty/"
     date: "30 Dec"

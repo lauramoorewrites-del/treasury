@@ -6,6 +6,8 @@ created: "30 December 2026"
 updated: "30 December 2026"
 topics: [ways of knowing, philosophy, virginia woolf]
 related:
+  - title: "Holding conflict in the mind without resolving it"
+    url: "/holding-conflict-in-the-mind/"
   - title: "On the value of ignorance"
     url: "/on-the-value-of-ignorance/"
   - title: "On the difficulty of knowing oneself"
