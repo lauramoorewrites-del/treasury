@@ -4,6 +4,9 @@ title: "Virginia Woolf"
 topic: "virginia woolf"
 permalink: /topics/virginia-woolf/
 notes:
+  - title: "On the value of uncertainty"
+    url: "/on-the-value-of-uncertainty/"
+    date: "30 Dec"
   - title: "Unconscious thought and creativity"
     url: "/unconscious-thought-and-creativity/"
     date: "28 Dec"
