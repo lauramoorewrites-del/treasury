@@ -63,6 +63,9 @@ def build():
             # a later date that was rolled back (a correction wrongly marked as an update) doesn't count
             dates = {d for d in dates if d <= cur}
         created = iso(field(text, "created"))
+        if created:
+            # dates before creation are leftovers from date corrections at first publication
+            dates = {d for d in dates if d >= created}
         title = field(text, "title").strip().strip('"')
         data[slug] = {"title": title, "created": created, "updates": sorted(dates)}
     os.makedirs(os.path.dirname(OUT), exist_ok=True)

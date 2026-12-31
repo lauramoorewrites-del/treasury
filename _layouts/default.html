@@ -39,7 +39,8 @@
       {% if page.updated %}
       <div class="fm-cell">
         <span class="fm-label">Updated</span>
-        <span class="fm-value">{{ page.updated }}</span>
+        {% assign entry_slug = page.slug %}{% assign history = site.data.update_history[entry_slug] %}
+        <span class="fm-value">{% if history and history.updates.size > 0 %}{% assign shown = 0 %}{% assign ups = history.updates | reverse %}{% for d in ups %}{% if d != history.created %}{% if shown > 0 %}, {% endif %}{{ d | date: "%-d %B %Y" }}{% assign shown = shown | plus: 1 %}{% endif %}{% endfor %}{% if shown == 0 %}{{ page.updated }}{% endif %}{% else %}{{ page.updated }}{% endif %}</span>
       </div>
       {% endif %}
       {% if page.topics %}
