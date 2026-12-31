@@ -7,6 +7,9 @@ recent_exclude:
   - "/what-this-is/"
   - "/on-hevel-and-vanity/"
 recent:
+  - title: "Canonical works endure because they are susceptible to reinvention"
+    url: "/canonical-works-endure-through-reinvention/"
+    date: "31 Dec"
   - title: "Hospitality as a framework for receiving art"
     url: "/hospitality-as-a-framework-for-receiving-art/"
     date: "31 Dec"

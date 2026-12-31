@@ -5,6 +5,9 @@ topic: "taste and judgment"
 permalink: /topics/taste-and-judgment/
 description: "How aesthetic judgments form, spread, and are shared."
 notes:
+  - title: "Canonical works endure because they are susceptible to reinvention"
+    url: "/canonical-works-endure-through-reinvention/"
+    date: "31 Dec"
   - title: "How self-interested motives can lead to negative judgments about a work"
     url: "/how-self-interested-motives-can-lead-to-negative-judgments-about-a-work/"
     date: "31 Dec"

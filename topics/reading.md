@@ -5,6 +5,9 @@ topic: "reading"
 permalink: /topics/reading/
 description: "Habits of reading, forgetting, and reading other writers."
 notes:
+  - title: "Canonical works endure because they are susceptible to reinvention"
+    url: "/canonical-works-endure-through-reinvention/"
+    date: "31 Dec"
   - title: "The work of art exists in the encounter, not the object"
     url: "/the-work-of-art-exists-in-the-encounter/"
     date: "31 Dec"
