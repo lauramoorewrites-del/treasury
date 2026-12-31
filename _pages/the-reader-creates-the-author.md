@@ -54,10 +54,14 @@ In the below passage, we can take Merleau-Ponty literally, to be assigning full 
 
 In her posthumously published essay “Reading,” Virginia Woolf digresses into a lengthy reflection on how readers imagine, infer, and invent authors:
 
+> He is hospitable to everything and tastes freely of whatever is set before him. For upon this sublime prospect of time and eternity, the cloudy vapours which his imagination conjures up, there is cast the figure of the author.
+>
+> […]
+>
 > In short Sir Thomas Browne brings in the whole question, which is afterwards to become of such importance, of knowing one’s author. Somewhere, everywhere, now hidden, now apparent in whatever is written down is the form of a human being. If we seek to know him, are we idly occupied, as when, listening to a speaker, we begin to speculate about his age and habits, whether he is married, has children, and lives in Hampstead? It is a question to be asked, and not one to be answered. It will be answered, that is to say, in an instinctive and irrational manner, as our disposition inclines us.
 >
 > […]
 >
 > The poet gives us his essence, but prose takes the mould of the body and mind entire.
 
-— Virginia Woolf, “Reading,” in *The Captain’s Death Bed and Other Essays*, ed. Leonard Woolf (Hogarth Press, 1950), p. 161.
+— Virginia Woolf, “Reading,” in *The Captain’s Death Bed and Other Essays*, ed. Leonard Woolf (Hogarth Press, 1950), pp. 160–61.
