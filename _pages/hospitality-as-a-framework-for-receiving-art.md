@@ -3,7 +3,7 @@ layout: default
 id: 48
 title: "Hospitality as a framework for receiving art"
 created: "22 July 2026"
-updated: "22 December 2026"
+updated: "31 December 2026"
 topics: [taste and judgment, thinking tools, religion]
 related:
   - title: "The permission to criticize"
@@ -61,3 +61,15 @@ No, what’s really happening is that Kang took the roof scenes as evidence that
 ![Elizabeth Bennet (Emma Corrin) sits on the pale green metal roof of Longbourn at dusk, wrapped in a grey shawl, looking out past a brick chimney toward the treeline.]({{ "/assets/images/hospitality-as-a-framework-for-receiving-art-734eb265.jpg" | relative_url }})
 
 Emma Corrin as Elizabeth Bennet in *Pride & Prejudice* (Netflix, 2026).
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+Virginia Woolf’s theory of reading also requires the reader to be hospitable to the author’s intent and creation:
+
+> Do not dictate to your author; try to become him.
+>
+> […]
+>
+> The first process, to receive impressions with the utmost understanding, is only half the process of reading; it must be completed, if we are to get the whole pleasure from a book, by another. We must pass judgment upon these multitudinous impressions; we must make of these fleeting shapes one that is hard and lasting.
+
+— Virginia Woolf, [“How Should One Read a Book?,”](https://gutenberg.net.au/ebooks03/0301251h.html) in *The Common Reader: Second Series* (Hogarth Press, 1932).
