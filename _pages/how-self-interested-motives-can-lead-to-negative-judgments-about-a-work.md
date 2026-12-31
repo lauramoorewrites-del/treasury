@@ -3,7 +3,7 @@ layout: default
 id: 135
 title: "How self-interested motives can lead to negative judgments about a work"
 created: "25 December 2026"
-updated: "25 December 2026"
+updated: "31 December 2026"
 topics: [criticism, taste and judgment, virginia woolf, leo tolstoy]
 related:
   - title: "Tolstoy against Shakespeare"
@@ -29,3 +29,10 @@ related:
 > If we are to believe what he says in his pamphlet, Tolstoy has never been able to see any merit in Shakespeare, and was always astonished to find that his fellow-writers, Turgenev, Fet and others thought differently. We may be sure that in his unregenerate days Tolstoy’s conclusion would have been: “You like Shakespeare—I don’t. Let’s leave it at that.” Later, when his perception that it takes all sorts to make a world had deserted him, he came to think of Shakespeare’s writings as something dangerous to himself. The more pleasure people took in Shakespeare, the less they would listen to Tolstoy. Therefore nobody must be *allowed* to enjoy Shakespeare, just as nobody must be allowed to drink alcohol or smoke tobacco. True, Tolstoy would not prevent them by force. He is not demanding that the police shall impound every copy of Shakespeare’s works. But he will do dirt on Shakespeare, if he can. He will try to get inside the mind of every lover of Shakespeare and kill his enjoyment by every trick he can think of, including—as I have shown in my summary of his pamphlet—arguments which are self-contradictory or even doubtfully honest.
 
 — George Orwell, [“Lear, Tolstoy and the Fool,”](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/lear-tolstoy-and-the-fool/) *Polemic* (March 1947), collected in *Shooting an Elephant and Other Essays* (1950).
+
+<p class="fleuron" aria-hidden="true">❧</p>
+
+> But literature does not have to be foreign or historically remote to be alien. The literature of one’s own period and country can be so in different ways: lack of sympathy rather than lack of understanding might be the problem here. With a writer, there might be rivalry with contemporaries, and also a sense of generational solidarity against other living generations; both these are evident in Woolf’s assessments of twentieth-century English literature.
+
+— Graham Good, “Virginia Woolf: Angles of Vision,” in *The Observing Self: Rediscovering the Essay* (Routledge, 1988), pp. 117–18.
+
