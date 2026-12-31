@@ -20,7 +20,7 @@ related:
     url: "/how-idolization-flattens-a-life/"
 ---
 
-> This [late-career writing by Sartre] fruitfully bolsters my sense that how we live our life is itself a work of creative expression, a text to be read by those who come after (with all the attendant complexities inherent in compiling texts and interpreting them). I hadn’t made a connection with Sartre’s work until reading your Introduction, and I’m certain I’ll be making something of it moving forward.
+> This [late-career writing by Sartre] fruitfully bolsters my sense that how we live our life is itself a work of creative expression, a text to be read by those who come after (with all the attendant complexities inherent in compiling texts and interpreting them).
 
 — Laura Cecile Moore, private correspondence (2026).
 
