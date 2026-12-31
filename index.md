@@ -433,6 +433,7 @@ recent:
 topic_groups:
   - name: "Making"
     topics:
+      - "artistic expression"
       - "inspiration"
       - "craft and practice"
       - "drive and compulsion"

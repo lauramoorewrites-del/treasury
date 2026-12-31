@@ -4,7 +4,7 @@ id: 99
 title: "On the person as text and a life as a person’s greatest creative work"
 created: "22 October 2026"
 updated: "26 October 2026"
-topics: [writers’ lives, reading, taste and judgment, zadie smith, virginia woolf]
+topics: [artistic expression, writers’ lives, reading, taste and judgment, zadie smith, virginia woolf]
 related:
   - title: "The limits of the biography form"
     url: "/the-limits-of-the-biography-form/"
