@@ -7,7 +7,7 @@ description: "Biography, livelihoods, friendships, and the material conditions o
 notes:
   - title: "The reader creates the author"
     url: "/the-reader-creates-the-author/"
-    date: "28 Dec"
+    date: "31 Dec"
   - title: "Creative works as an external encryption of the self"
     url: "/creative-works-as-a-physical-encryption-of-the-self/"
     date: "28 Dec"
